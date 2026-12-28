@@ -1,0 +1,585 @@
+{
+  "asOfSharesDate": "2026-12-03",
+  "priorSharesDate": "2026-12-02",
+  "label": "Thursday 3 Dec (issuer data)",
+  "banner": "Figures are Thursday's (3 Dec). Friday's (4 Dec) flows will be updated on Monday or Tuesday.",
+  "fetchedAtIST": "5 Dec 2026, 10:22 IST",
+  "fetchedAt": "2026-12-05T10:22:29.961107+05:30",
+  "convention": {
+    "formula": "(shares outstanding as of 3 Dec \u2212 shares outstanding as of 2 Dec) \u00d7 NAV as of 2 Dec",
+    "label": "Thursday 3 Dec, per issuer shares outstanding",
+    "note": "Issuer shares outstanding for date T usually reflect creations/redemptions from orders placed on T-1. The change in Thursday's (3 Dec) official shares outstanding is therefore typically Wednesday's (2 Dec) creation/redemption orders, valued here at Wednesday's NAV. That matches ETFIQ's published convention (flow date T uses navDate T-1). Figures are labelled 'Thursday 3 Dec, per issuer shares outstanding' \u2014 not as a Friday 4 Dec reading, and not as a same-day Thursday trade-date NAV flow."
+  },
+  "fridayPending": {
+    "date": "2026-12-04",
+    "note": "Friday 4 Dec flows are held as pending and will be updated on Monday or Tuesday. Some issuer files already list 4 Dec shares outstanding (iShares Data Download workbooks and SSGA's GLD NAV history), but Friday is not published here until the set can be updated together."
+  },
+  "etfiqCrossCheck": {
+    "asOf": "2026-12-02",
+    "hasDec3": false,
+    "url": "https://etfiq.com/data/flows/funds/spy.json",
+    "note": "Checked on 5 Dec 2026, 10:17 IST. ETFIQ had not published 3 Dec flows yet (asOf still 2026-12-02), so no same-day cross-check was possible. A prior-day check held: SSGA SPY shares 2 Dec vs 1 Dec, times 1 Dec NAV 738.86044, equals ETFIQ\u2019s 2 Dec SPY flow of $5,319,795,168 exactly, confirming the \u0394shares \u00d7 prior-day NAV convention."
+  },
+  "funds": [
+    {
+      "ticker": "SPY",
+      "issuer": "State Street (SSGA)",
+      "issuerShort": "SSGA",
+      "status": "ok",
+      "group": "US stocks",
+      "country": null,
+      "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-spy.xlsx",
+      "sourceName": "SSGA NAV history (Date, NAV, Shares Outstanding)",
+      "productPage": "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 1069432116.0,
+      "sharesPrev": 1068382116.0,
+      "nav": 739.188209,
+      "navPrev": 738.667937,
+      "deltaShares": 1050000.0,
+      "flow": 775601334,
+      "flowIfNavT": 776147619,
+      "fileLatestDate": "2026-12-03"
+    },
+    {
+      "ticker": "IVV",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "US stocks",
+      "country": null,
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239726&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet (As Of, NAV per Share, Shares Outstanding)",
+      "productPage": "https://www.ishares.com/us/products/239726/ishares-core-s-p-500-etf",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 1148700000.0,
+      "sharesPrev": 1149850000.0,
+      "nav": 742.510799,
+      "navPrev": 741.986646,
+      "deltaShares": -1150000.0,
+      "flow": -853284643,
+      "flowIfNavT": -853887419,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "QQQ",
+      "issuer": "Invesco",
+      "issuerShort": "Invesco",
+      "status": "unavailable",
+      "group": "US stocks",
+      "country": null,
+      "reason": "Invesco\u2019s fundDetails API published shares outstanding and NAV as of 3 Dec 2026 (695,900,000 shares, NAV 672.101433), but no fetchable daily history included 2 Dec shares outstanding, so the Thursday flow could not be computed. The navHistory variation of the API returned HTTP 400; other Invesco pages returned HTTP 406 from this environment.",
+      "source": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/QQQ?idType=ticker&productType=ETF&variationType=fundDetails",
+      "sourceName": "Invesco fundDetails API",
+      "productPage": "https://www.invesco.com/qqq-etf/en/about.html",
+      "sharesAsOf": "2026-12-03",
+      "shares": 695900000,
+      "nav": 672.101433,
+      "flow": null
+    },
+    {
+      "ticker": "QQQM",
+      "issuer": "Invesco",
+      "issuerShort": "Invesco",
+      "status": "unavailable",
+      "group": "US stocks",
+      "country": null,
+      "reason": "The Invesco fundDetails API for QQQM could not be fetched (empty or blocked response). No official 2 Dec or 3 Dec shares-outstanding series was obtained. Flow not computed.",
+      "source": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/QQQM?idType=ticker&productType=ETF&variationType=fundDetails",
+      "sourceName": "Invesco fundDetails API (unsuccessful fetch)",
+      "productPage": "https://www.invesco.com/us/financial-products/etfs/product-detail?ticker=QQQM",
+      "flow": null
+    },
+    {
+      "ticker": "VOO",
+      "issuer": "Vanguard",
+      "issuerShort": "Vanguard",
+      "status": "unavailable",
+      "group": "US stocks",
+      "country": null,
+      "reason": "Vanguard\u2019s public ETF profile pages were fetched, but they do not publish a daily shares-outstanding history. The ETF portal API (etfportal.vanguard.com) returned HTTP 401 without a login. Daily 3 Dec flow is therefore unavailable, as is typical for Vanguard ETFs.",
+      "source": "https://investor.vanguard.com/investment-products/etfs/profile/voo",
+      "sourceName": "Vanguard investor ETF profile (no daily shares outstanding history)",
+      "productPage": "https://investor.vanguard.com/investment-products/etfs/profile/voo",
+      "flow": null
+    },
+    {
+      "ticker": "BIL",
+      "issuer": "State Street (SSGA)",
+      "issuerShort": "SSGA",
+      "status": "ok",
+      "group": "Cash (T-bills)",
+      "country": null,
+      "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-bil.xlsx",
+      "sourceName": "SSGA NAV history (Date, NAV, Shares Outstanding)",
+      "productPage": "https://www.ssga.com/us/en/intermediary/etfs/spdr-bloomberg-1-3-month-t-bill-etf-bil",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 563424503.0,
+      "sharesPrev": 563204503.0,
+      "nav": 91.404773,
+      "navPrev": 91.393168,
+      "deltaShares": 220000.0,
+      "flow": 20106497,
+      "flowIfNavT": 20109050,
+      "fileLatestDate": "2026-12-03"
+    },
+    {
+      "ticker": "SGOV",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "Cash (T-bills)",
+      "country": null,
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=314116&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet",
+      "productPage": "https://www.ishares.com/us/products/314116/ishares-0-3-month-treasury-bond-etf",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 1209650000.0,
+      "sharesPrev": 1211300000.0,
+      "nav": 100.429798,
+      "navPrev": 100.417127,
+      "deltaShares": -1650000.0,
+      "flow": -165688260,
+      "flowIfNavT": -165709167,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "SHV",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "Cash (T-bills)",
+      "country": null,
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239466&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet",
+      "productPage": "https://www.ishares.com/us/products/239466/ishares-short-treasury-bond-etf",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 189130000.0,
+      "sharesPrev": 189200000.0,
+      "nav": 110.020218,
+      "navPrev": 110.006001,
+      "deltaShares": -70000.0,
+      "flow": -7700420,
+      "flowIfNavT": -7701415,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "TLT",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "US bonds",
+      "country": null,
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239454&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet",
+      "productPage": "https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 618200000.0,
+      "sharesPrev": 614400000.0,
+      "nav": 79.848126,
+      "navPrev": 79.760009,
+      "deltaShares": 3800000.0,
+      "flow": 303088034,
+      "flowIfNavT": 303422879,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "AGG",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "US bonds",
+      "country": null,
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239458&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet",
+      "productPage": "https://www.ishares.com/us/products/239458/ishares-core-us-aggregate-bond-etf",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 1443000000.0,
+      "sharesPrev": 1444300000.0,
+      "nav": 95.211177,
+      "navPrev": 95.167926,
+      "deltaShares": -1300000.0,
+      "flow": -123718304,
+      "flowIfNavT": -123774530,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "BND",
+      "issuer": "Vanguard",
+      "issuerShort": "Vanguard",
+      "status": "unavailable",
+      "group": "US bonds",
+      "country": null,
+      "reason": "Vanguard\u2019s public ETF profile pages were fetched, but they do not publish a daily shares-outstanding history. The ETF portal API (etfportal.vanguard.com) returned HTTP 401 without a login. Daily 3 Dec flow is therefore unavailable, as is typical for Vanguard ETFs.",
+      "source": "https://investor.vanguard.com/investment-products/etfs/profile/bnd",
+      "sourceName": "Vanguard investor ETF profile (no daily shares outstanding history)",
+      "productPage": "https://investor.vanguard.com/investment-products/etfs/profile/bnd",
+      "flow": null
+    },
+    {
+      "ticker": "GLD",
+      "issuer": "State Street (SSGA) / SPDR Gold",
+      "issuerShort": "SSGA",
+      "status": "ok",
+      "group": "Gold",
+      "country": null,
+      "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-gld.xlsx",
+      "sourceName": "SSGA NAV history (Date, NAV, Shares Outstanding)",
+      "productPage": "https://www.ssga.com/us/en/intermediary/etfs/spdr-gold-shares-gld",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 362300000.0,
+      "sharesPrev": 361300000.0,
+      "nav": 344.922423,
+      "navPrev": 334.955182,
+      "deltaShares": 1000000.0,
+      "flow": 334955182,
+      "flowIfNavT": 344922423,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "IAU",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "Gold",
+      "country": null,
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239561&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet",
+      "productPage": "https://www.ishares.com/us/products/239561/ishares-gold-trust",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 787250000.0,
+      "sharesPrev": 786050000.0,
+      "nav": 70.735122,
+      "navPrev": 68.691493,
+      "deltaShares": 1200000.0,
+      "flow": 82429792,
+      "flowIfNavT": 84882146,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "FXI",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "Abroad",
+      "country": "China",
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239536&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet",
+      "productPage": "https://www.ishares.com/us/products/239536/ishares-china-large-cap-etf",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 114300000.0,
+      "sharesPrev": 114300000.0,
+      "nav": 31.32248,
+      "navPrev": 31.772974,
+      "deltaShares": 0.0,
+      "flow": 0,
+      "flowIfNavT": 0,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "MCHI",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "Abroad",
+      "country": "China",
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239619&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet",
+      "productPage": "https://www.ishares.com/us/products/239619/ishares-msci-china-etf",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 113400000.0,
+      "sharesPrev": 113400000.0,
+      "nav": 47.152043,
+      "navPrev": 47.655577,
+      "deltaShares": 0.0,
+      "flow": 0,
+      "flowIfNavT": 0,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "KWEB",
+      "issuer": "KraneShares",
+      "issuerShort": "KraneShares",
+      "status": "ok",
+      "group": "Abroad",
+      "country": "China",
+      "source": "https://kraneshares.com/csv/2026_12_03_product_overview.csv",
+      "sourcePrior": "https://kraneshares.com/csv/2026_12_02_product_overview.csv",
+      "sourceName": "KraneShares daily product overview CSV (NAV, Shares Outstanding)",
+      "productPage": "https://kraneshares.com/etf/kweb/",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 197900000.0,
+      "sharesPrev": 197900000.0,
+      "nav": 21.48,
+      "navPrev": 21.7,
+      "deltaShares": 0.0,
+      "flow": 0,
+      "flowIfNavT": 0,
+      "fileLatestDate": "2026-12-03"
+    },
+    {
+      "ticker": "EWY",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "Abroad",
+      "country": "Korea",
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239681&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet",
+      "productPage": "https://www.ishares.com/us/products/239681/ishares-msci-south-korea-etf",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 145900000.0,
+      "sharesPrev": 145900000.0,
+      "nav": 154.511755,
+      "navPrev": 148.817178,
+      "deltaShares": 0.0,
+      "flow": 0,
+      "flowIfNavT": 0,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "EWU",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "Abroad",
+      "country": "UK",
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239690&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet",
+      "productPage": "https://www.ishares.com/us/products/239690/ishares-msci-united-kingdom-etf",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 77400000.0,
+      "sharesPrev": 77400000.0,
+      "nav": 47.247641,
+      "navPrev": 47.295292,
+      "deltaShares": 0.0,
+      "flow": 0,
+      "flowIfNavT": 0,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "INDA",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "Abroad",
+      "country": "India",
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239659&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet",
+      "productPage": "https://www.ishares.com/us/products/239659/ishares-msci-india-etf",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 142350000.0,
+      "sharesPrev": 142350000.0,
+      "nav": 52.412948,
+      "navPrev": 52.755878,
+      "deltaShares": 0.0,
+      "flow": 0,
+      "flowIfNavT": 0,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "EWJ",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "Abroad",
+      "country": "Japan",
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239665&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet",
+      "productPage": "https://www.ishares.com/us/products/239665/ishares-msci-japan-etf",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 258300000.0,
+      "sharesPrev": 258300000.0,
+      "nav": 92.010243,
+      "navPrev": 91.043014,
+      "deltaShares": 0.0,
+      "flow": 0,
+      "flowIfNavT": 0,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "EWT",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "Abroad",
+      "country": "Taiwan",
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239686&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet",
+      "productPage": "https://www.ishares.com/us/products/239686/ishares-msci-taiwan-etf",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 93200000.0,
+      "sharesPrev": 93300000.0,
+      "nav": 94.178947,
+      "navPrev": 91.495948,
+      "deltaShares": -100000.0,
+      "flow": -9149595,
+      "flowIfNavT": -9417895,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "EZU",
+      "issuer": "iShares / BlackRock",
+      "issuerShort": "iShares",
+      "status": "ok",
+      "group": "Abroad",
+      "country": "Europe",
+      "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239644&component=fundDownload&userType=individual",
+      "sourceName": "iShares Data Download, Historical sheet",
+      "productPage": "https://www.ishares.com/us/products/239644/ishares-msci-eurozone-etf",
+      "sharesAsOf": "2026-12-03",
+      "sharesPrior": "2026-12-02",
+      "shares": 138600000.0,
+      "sharesPrev": 138600000.0,
+      "nav": 64.46468,
+      "navPrev": 64.455574,
+      "deltaShares": 0.0,
+      "flow": 0,
+      "flowIfNavT": 0,
+      "fileLatestDate": "2026-12-04"
+    },
+    {
+      "ticker": "VGK",
+      "issuer": "Vanguard",
+      "issuerShort": "Vanguard",
+      "status": "unavailable",
+      "group": "Abroad",
+      "country": "Europe",
+      "reason": "Vanguard\u2019s public ETF profile pages were fetched, but they do not publish a daily shares-outstanding history. The ETF portal API (etfportal.vanguard.com) returned HTTP 401 without a login. Daily 3 Dec flow is therefore unavailable, as is typical for Vanguard ETFs.",
+      "source": "https://investor.vanguard.com/investment-products/etfs/profile/vgk",
+      "sourceName": "Vanguard investor ETF profile (no daily shares outstanding history)",
+      "productPage": "https://investor.vanguard.com/investment-products/etfs/profile/vgk",
+      "flow": null
+    }
+  ],
+  "groups": {
+    "US stocks": {
+      "flow": -77683309,
+      "used": [
+        "SPY",
+        "IVV"
+      ],
+      "unavailable": [
+        "QQQ",
+        "QQQM",
+        "VOO"
+      ]
+    },
+    "Cash (T-bills)": {
+      "flow": -153282183,
+      "used": [
+        "BIL",
+        "SGOV",
+        "SHV"
+      ],
+      "unavailable": []
+    },
+    "US bonds": {
+      "flow": 179369730,
+      "used": [
+        "TLT",
+        "AGG"
+      ],
+      "unavailable": [
+        "BND"
+      ]
+    },
+    "Gold": {
+      "flow": 417384974,
+      "used": [
+        "GLD",
+        "IAU"
+      ],
+      "unavailable": []
+    },
+    "Abroad": {
+      "flow": -9149595,
+      "used": [
+        "FXI",
+        "MCHI",
+        "KWEB",
+        "EWY",
+        "EWU",
+        "INDA",
+        "EWJ",
+        "EWT",
+        "EZU"
+      ],
+      "unavailable": [
+        "VGK"
+      ]
+    }
+  },
+  "countries": {
+    "China": {
+      "flow": 0,
+      "used": [
+        "FXI",
+        "MCHI",
+        "KWEB"
+      ],
+      "unavailable": []
+    },
+    "Korea": {
+      "flow": 0,
+      "used": [
+        "EWY"
+      ],
+      "unavailable": []
+    },
+    "UK": {
+      "flow": 0,
+      "used": [
+        "EWU"
+      ],
+      "unavailable": []
+    },
+    "India": {
+      "flow": 0,
+      "used": [
+        "INDA"
+      ],
+      "unavailable": []
+    },
+    "Japan": {
+      "flow": 0,
+      "used": [
+        "EWJ"
+      ],
+      "unavailable": []
+    },
+    "Taiwan": {
+      "flow": -9149595,
+      "used": [
+        "EWT"
+      ],
+      "unavailable": []
+    },
+    "Europe": {
+      "flow": 0,
+      "used": [
+        "EZU"
+      ],
+      "unavailable": [
+        "VGK"
+      ]
+    }
+  }
+}

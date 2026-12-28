@@ -1,0 +1,222 @@
+[
+ {
+  "id": "us_overlap",
+  "label": "US - Overlap (S&P 500 and Nasdaq)",
+  "country": "United States",
+  "source": "us",
+  "bucket": "overlap",
+  "proxy": "^IXIC",
+  "desc": "S&P 500 members whose shares are listed on Nasdaq (Apple, Nvidia, Microsoft, Alphabet, Amazon, Meta, Broadcom, Tesla...). Counted once."
+ },
+ {
+  "id": "us_sp_only",
+  "label": "US - S&P 500 only (not Nasdaq-listed)",
+  "country": "United States",
+  "source": "us",
+  "bucket": "sp_only",
+  "proxy": "^NYA",
+  "desc": "S&P 500 members listed on NYSE or Cboe, not on Nasdaq (Eli Lilly, Berkshire, JPMorgan, Walmart, Visa...)."
+ },
+ {
+  "id": "us_nasdaq_only",
+  "label": "US - Nasdaq only (not in S&P 500)",
+  "country": "United States",
+  "source": "us",
+  "bucket": "nasdaq_only",
+  "proxy": "^IXIC",
+  "desc": "US companies listed on Nasdaq that are not S&P 500 members (incl. 2026 listings such as SpaceX and Anthropic, plus thousands of small caps)."
+ },
+ {
+  "id": "us_other",
+  "label": "US - NYSE & others not in S&P 500",
+  "country": "United States",
+  "source": "us",
+  "bucket": "other",
+  "proxy": "^NYA",
+  "desc": "US companies on NYSE / NYSE American not in the S&P 500. Shown so the US total is complete; not part of the 3-way S&P/Nasdaq split."
+ },
+ {
+  "id": "cn_sh",
+  "label": "China - Shanghai (SSE Composite)",
+  "country": "China",
+  "source": "wfe",
+  "exchanges": [
+   "Shanghai Stock Exchange"
+  ],
+  "proxy": "000001.SS",
+  "fx": "CNYUSD=X"
+ },
+ {
+  "id": "cn_sz",
+  "label": "China - Shenzhen (SZSE Component)",
+  "country": "China",
+  "source": "wfe",
+  "exchanges": [
+   "Shenzhen Stock Exchange"
+  ],
+  "proxy": "399001.SZ",
+  "fx": "CNYUSD=X"
+ },
+ {
+  "id": "jp",
+  "label": "Japan - Tokyo (TOPIX / Nikkei 225)",
+  "country": "Japan",
+  "source": "wfe",
+  "exchanges": [
+   "Japan Exchange Group"
+  ],
+  "proxy": "^N225",
+  "fx": "JPYUSD=X"
+ },
+ {
+  "id": "eu_next",
+  "label": "Euro area - Euronext (CAC 40 / AEX / MIB)",
+  "country": "Euro area",
+  "source": "wfe",
+  "exchanges": [
+   "Euronext"
+  ],
+  "proxy": "^N100",
+  "fx": "EURUSD=X"
+ },
+ {
+  "id": "hk",
+  "label": "Hong Kong - HKEX (Hang Seng)",
+  "country": "Hong Kong",
+  "source": "wfe",
+  "exchanges": [
+   "Hong Kong Exchanges and Clearing"
+  ],
+  "proxy": "^HSI",
+  "fx": "HKDUSD=X"
+ },
+ {
+  "id": "ca",
+  "label": "Canada - TMX (S&P/TSX)",
+  "country": "Canada",
+  "source": "wfe",
+  "exchanges": [
+   "TMX Group"
+  ],
+  "proxy": "^GSPTSE",
+  "fx": "CADUSD=X"
+ },
+ {
+  "id": "in",
+  "label": "India - NSE (Nifty 50 / Nifty 500)",
+  "country": "India",
+  "source": "wfe",
+  "exchanges": [
+   "National Stock Exchange of India"
+  ],
+  "proxy": "^CRSLDX",
+  "fx": "INRUSD=X"
+ },
+ {
+  "id": "tw",
+  "label": "Taiwan - TWSE (TAIEX)",
+  "country": "Taiwan",
+  "source": "wfe",
+  "exchanges": [
+   "Taiwan Stock Exchange"
+  ],
+  "proxy": "^TWII",
+  "fx": "TWDUSD=X"
+ },
+ {
+  "id": "uk",
+  "label": "UK - LSE (FTSE 100 / All-Share)",
+  "country": "United Kingdom",
+  "source": "lse",
+  "proxy": "^FTAS",
+  "fx": "GBPUSD=X"
+ },
+ {
+  "id": "kr",
+  "label": "South Korea - KRX (KOSPI / KOSDAQ)",
+  "country": "South Korea",
+  "source": "wfe",
+  "exchanges": [
+   "Korea Exchange"
+  ],
+  "proxy": "^KS11",
+  "fx": "KRWUSD=X"
+ },
+ {
+  "id": "de",
+  "label": "Germany - Deutsche Börse (DAX)",
+  "country": "Germany",
+  "source": "wfe",
+  "exchanges": [
+   "Deutsche Boerse AG"
+  ],
+  "proxy": "^GDAXI",
+  "fx": "EURUSD=X"
+ },
+ {
+  "id": "ch",
+  "label": "Switzerland - SIX (SMI)",
+  "country": "Switzerland",
+  "source": "wfe",
+  "exchanges": [
+   "SIX Swiss Exchange"
+  ],
+  "proxy": "^SSMI",
+  "fx": "CHFUSD=X"
+ },
+ {
+  "id": "sa",
+  "label": "Saudi Arabia - Tadawul (TASI)",
+  "country": "Saudi Arabia",
+  "source": "wfe",
+  "exchanges": [
+   "Saudi Exchange (Tadawul)"
+  ],
+  "fx": "SARUSD=X",
+  "note": "No Yahoo history for TASI; live view keeps the Oct-26 WFE value"
+ },
+ {
+  "id": "nordic",
+  "label": "Nordics - Nasdaq Nordic & Baltic (OMX)",
+  "country": "Nordics",
+  "source": "wfe",
+  "exchanges": [
+   "Nasdaq Nordic and Baltics"
+  ],
+  "proxy": "^OMX",
+  "fx": "SEKUSD=X"
+ },
+ {
+  "id": "au",
+  "label": "Australia - ASX (S&P/ASX 200)",
+  "country": "Australia",
+  "source": "wfe",
+  "exchanges": [
+   "ASX Australian Securities Exchange"
+  ],
+  "proxy": "^AXJO",
+  "fx": "AUDUSD=X"
+ },
+ {
+  "id": "za",
+  "label": "South Africa - JSE (Top 40)",
+  "country": "South Africa",
+  "source": "wfe",
+  "exchanges": [
+   "Johannesburg Stock Exchange"
+  ],
+  "proxy": "^J203.JO",
+  "fx": "ZARUSD=X"
+ },
+ {
+  "id": "es",
+  "label": "Spain - BME (IBEX 35)",
+  "country": "Spain",
+  "source": "wfe",
+  "exchanges": [
+   "BME Spanish Exchanges"
+  ],
+  "proxy": "^IBEX",
+  "fx": "EURUSD=X"
+ }
+]

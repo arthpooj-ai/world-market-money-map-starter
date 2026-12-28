@@ -1,0 +1,5968 @@
+{
+ "fetchedAt": "2026-12-24T10:01:46+05:30",
+ "fetchedAtIST": "24 Dec 2026, 10:01 IST",
+ "convention": "Flow(date T) = (shares outstanding on T - shares outstanding on previous trading day) x NAV on previous trading day. Identical to ETFIQ (flow date T uses navDate T-1); checked to the dollar against ETFIQ for SPY and TLT.",
+ "etfiqCrossCheck": {
+  "overlappingFundDays": 628,
+  "mismatches": 0,
+  "etfiqAsOf": "2026-12-21",
+  "url": "https://etfiq.com/data/flows/funds/{ticker}.json"
+ },
+ "funds": {
+  "IVV": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239726&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 72169282,
+     "shares": 1157650000.0,
+     "sharesPrev": 1157550000.0,
+     "navPrev": 721.692815,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 575899899,
+     "shares": 1158450000.0,
+     "sharesPrev": 1157650000.0,
+     "navPrev": 719.874874,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 585111068,
+     "shares": 1159250000.0,
+     "sharesPrev": 1158450000.0,
+     "navPrev": 731.388835,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 809759965,
+     "shares": 1160350000.0,
+     "sharesPrev": 1159250000.0,
+     "navPrev": 736.145423,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": -7792887984,
+     "shares": 1149850000.0,
+     "sharesPrev": 1160350000.0,
+     "navPrev": 742.179808,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": -853284643,
+     "shares": 1148700000.0,
+     "sharesPrev": 1149850000.0,
+     "navPrev": 741.986646,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": -1188017278,
+     "shares": 1147100000.0,
+     "sharesPrev": 1148700000.0,
+     "navPrev": 742.510799,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": -1463411678,
+     "shares": 1145100000.0,
+     "sharesPrev": 1147100000.0,
+     "navPrev": 731.705839,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 2752307677,
+     "shares": 1148900000.0,
+     "sharesPrev": 1145100000.0,
+     "navPrev": 724.291494,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": -5385485353,
+     "shares": 1141500000.0,
+     "sharesPrev": 1148900000.0,
+     "navPrev": 727.768291,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": -3784953468,
+     "shares": 1136300000.0,
+     "sharesPrev": 1141500000.0,
+     "navPrev": 727.875667,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": -5794902977,
+     "shares": 1128100000.0,
+     "sharesPrev": 1136300000.0,
+     "navPrev": 706.695485,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": -8575312362,
+     "shares": 1116000000.0,
+     "sharesPrev": 1128100000.0,
+     "navPrev": 708.703501,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": -2486927384,
+     "shares": 1112450000.0,
+     "sharesPrev": 1116000000.0,
+     "navPrev": 700.542925,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 10158666300,
+     "shares": 1127200000.0,
+     "sharesPrev": 1112450000.0,
+     "navPrev": 688.723139,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 22960396897,
+     "shares": 1160150000.0,
+     "sharesPrev": 1127200000.0,
+     "navPrev": 696.825399,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 8736639325,
+     "shares": 1172300000.0,
+     "sharesPrev": 1160150000.0,
+     "navPrev": 719.064965,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 11235086278,
+     "shares": 1187700000.0,
+     "sharesPrev": 1172300000.0,
+     "navPrev": 729.551057,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": -1982810281,
+     "shares": 1185000000.0,
+     "sharesPrev": 1187700000.0,
+     "navPrev": 734.374178,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": -2047562745,
+     "shares": 1182200000.0,
+     "sharesPrev": 1185000000.0,
+     "navPrev": 731.272409,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "SGOV": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=314116&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 543525584,
+     "shares": 1198700000.0,
+     "sharesPrev": 1193300000.0,
+     "navPrev": 100.652886,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 936282587,
+     "shares": 1208000000.0,
+     "sharesPrev": 1198700000.0,
+     "navPrev": 100.675547,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": -216523987,
+     "shares": 1205850000.0,
+     "sharesPrev": 1208000000.0,
+     "navPrev": 100.708831,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": -1344591815,
+     "shares": 1192500000.0,
+     "sharesPrev": 1205850000.0,
+     "navPrev": 100.718488,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 1887615786,
+     "shares": 1211300000.0,
+     "sharesPrev": 1192500000.0,
+     "navPrev": 100.405095,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": -165688260,
+     "shares": 1209650000.0,
+     "sharesPrev": 1211300000.0,
+     "navPrev": 100.417127,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 451934091,
+     "shares": 1214150000.0,
+     "sharesPrev": 1209650000.0,
+     "navPrev": 100.429798,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 658025746,
+     "shares": 1220700000.0,
+     "sharesPrev": 1214150000.0,
+     "navPrev": 100.461946,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 823878567,
+     "shares": 1228900000.0,
+     "sharesPrev": 1220700000.0,
+     "navPrev": 100.472996,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 356715431,
+     "shares": 1232450000.0,
+     "sharesPrev": 1228900000.0,
+     "navPrev": 100.48322,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 221088591,
+     "shares": 1234650000.0,
+     "sharesPrev": 1232450000.0,
+     "navPrev": 100.494814,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 211065196,
+     "shares": 1236750000.0,
+     "sharesPrev": 1234650000.0,
+     "navPrev": 100.507236,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 477566064,
+     "shares": 1241500000.0,
+     "sharesPrev": 1236750000.0,
+     "navPrev": 100.540224,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 517840807,
+     "shares": 1246650000.0,
+     "sharesPrev": 1241500000.0,
+     "navPrev": 100.551613,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 382135296,
+     "shares": 1250450000.0,
+     "sharesPrev": 1246650000.0,
+     "navPrev": 100.56192,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 120688813,
+     "shares": 1251650000.0,
+     "sharesPrev": 1250450000.0,
+     "navPrev": 100.574011,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": -311811070,
+     "shares": 1248550000.0,
+     "sharesPrev": 1251650000.0,
+     "navPrev": 100.584216,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 706993232,
+     "shares": 1255600000.0,
+     "sharesPrev": 1248550000.0,
+     "navPrev": 100.282728,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 471383835,
+     "shares": 1260300000.0,
+     "sharesPrev": 1255600000.0,
+     "navPrev": 100.294433,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 170519426,
+     "shares": 1262000000.0,
+     "sharesPrev": 1260300000.0,
+     "navPrev": 100.305545,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "SHV": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239466&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": -31981485,
+     "shares": 192920000.0,
+     "sharesPrev": 193210000.0,
+     "navPrev": 110.280983,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": -257017442,
+     "shares": 190590000.0,
+     "sharesPrev": 192920000.0,
+     "navPrev": 110.307915,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": -112545670,
+     "shares": 189570000.0,
+     "sharesPrev": 190590000.0,
+     "navPrev": 110.338892,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": -154488114,
+     "shares": 188170000.0,
+     "sharesPrev": 189570000.0,
+     "navPrev": 110.348653,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 113295381,
+     "shares": 189200000.0,
+     "sharesPrev": 188170000.0,
+     "navPrev": 109.995516,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": -7700420,
+     "shares": 189130000.0,
+     "sharesPrev": 189200000.0,
+     "navPrev": 110.006001,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": -106719611,
+     "shares": 188160000.0,
+     "sharesPrev": 189130000.0,
+     "navPrev": 110.020218,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 188160000.0,
+     "sharesPrev": 188160000.0,
+     "navPrev": 110.05855,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 118877128,
+     "shares": 189240000.0,
+     "sharesPrev": 188160000.0,
+     "navPrev": 110.071415,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": -40729866,
+     "shares": 188870000.0,
+     "sharesPrev": 189240000.0,
+     "navPrev": 110.080718,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 45138083,
+     "shares": 189280000.0,
+     "sharesPrev": 188870000.0,
+     "navPrev": 110.092885,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 22021625,
+     "shares": 189480000.0,
+     "sharesPrev": 189280000.0,
+     "navPrev": 110.108127,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 93621690,
+     "shares": 190330000.0,
+     "sharesPrev": 189480000.0,
+     "navPrev": 110.143165,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 5507772,
+     "shares": 190380000.0,
+     "sharesPrev": 190330000.0,
+     "navPrev": 110.155432,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 124489754,
+     "shares": 191510000.0,
+     "sharesPrev": 190380000.0,
+     "navPrev": 110.167924,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 95856229,
+     "shares": 192380000.0,
+     "sharesPrev": 191510000.0,
+     "navPrev": 110.179573,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": -50685497,
+     "shares": 191920000.0,
+     "sharesPrev": 192380000.0,
+     "navPrev": 110.185864,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": -160390709,
+     "shares": 190460000.0,
+     "sharesPrev": 191920000.0,
+     "navPrev": 109.85665,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 32960642,
+     "shares": 190760000.0,
+     "sharesPrev": 190460000.0,
+     "navPrev": 109.868808,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 32964501,
+     "shares": 191060000.0,
+     "sharesPrev": 190760000.0,
+     "navPrev": 109.88167,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "TLT": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239454&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 211805030,
+     "shares": 602600000.0,
+     "sharesPrev": 600000000.0,
+     "navPrev": 81.463473,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 82193886,
+     "shares": 603600000.0,
+     "sharesPrev": 602600000.0,
+     "navPrev": 82.193886,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": -121977729,
+     "shares": 602100000.0,
+     "sharesPrev": 603600000.0,
+     "navPrev": 81.318486,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": -660059045,
+     "shares": 594000000.0,
+     "sharesPrev": 602100000.0,
+     "navPrev": 81.488771,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 1629192389,
+     "shares": 614400000.0,
+     "sharesPrev": 594000000.0,
+     "navPrev": 79.862372,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 303088034,
+     "shares": 618200000.0,
+     "sharesPrev": 614400000.0,
+     "navPrev": 79.760009,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": -23954438,
+     "shares": 617900000.0,
+     "sharesPrev": 618200000.0,
+     "navPrev": 79.848126,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": -128742595,
+     "shares": 616300000.0,
+     "sharesPrev": 617900000.0,
+     "navPrev": 80.464122,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": -209561534,
+     "shares": 613700000.0,
+     "sharesPrev": 616300000.0,
+     "navPrev": 80.60059,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 176757029,
+     "shares": 615900000.0,
+     "sharesPrev": 613700000.0,
+     "navPrev": 80.344104,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": -56721968,
+     "shares": 615200000.0,
+     "sharesPrev": 615900000.0,
+     "navPrev": 81.031383,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 668409872,
+     "shares": 623400000.0,
+     "sharesPrev": 615200000.0,
+     "navPrev": 81.513399,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 212427254,
+     "shares": 626000000.0,
+     "sharesPrev": 623400000.0,
+     "navPrev": 81.70279,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 32920475,
+     "shares": 626400000.0,
+     "sharesPrev": 626000000.0,
+     "navPrev": 82.301187,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 386757036,
+     "shares": 631100000.0,
+     "sharesPrev": 626400000.0,
+     "navPrev": 82.288731,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 228462584,
+     "shares": 633900000.0,
+     "sharesPrev": 631100000.0,
+     "navPrev": 81.59378,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 668580828,
+     "shares": 642200000.0,
+     "sharesPrev": 633900000.0,
+     "navPrev": 80.551907,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 851430107,
+     "shares": 652800000.0,
+     "sharesPrev": 642200000.0,
+     "navPrev": 80.323595,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": -175900848,
+     "shares": 650600000.0,
+     "sharesPrev": 652800000.0,
+     "navPrev": 79.954931,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 487152435,
+     "shares": 656700000.0,
+     "sharesPrev": 650600000.0,
+     "navPrev": 79.861055,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "IEF": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239456&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 412303900,
+     "shares": 496800000.0,
+     "sharesPrev": 492300000.0,
+     "navPrev": 91.623089,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 9202791,
+     "shares": 496900000.0,
+     "sharesPrev": 496800000.0,
+     "navPrev": 92.027914,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 54974855,
+     "shares": 497500000.0,
+     "sharesPrev": 496900000.0,
+     "navPrev": 91.624758,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 247367887,
+     "shares": 500200000.0,
+     "sharesPrev": 497500000.0,
+     "navPrev": 91.617736,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": -117659634,
+     "shares": 498900000.0,
+     "sharesPrev": 500200000.0,
+     "navPrev": 90.507411,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 298259138,
+     "shares": 502200000.0,
+     "sharesPrev": 498900000.0,
+     "navPrev": 90.381557,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": -243964275,
+     "shares": 499500000.0,
+     "sharesPrev": 502200000.0,
+     "navPrev": 90.357139,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": -63578508,
+     "shares": 498800000.0,
+     "sharesPrev": 499500000.0,
+     "navPrev": 90.82644,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": -354762872,
+     "shares": 494900000.0,
+     "sharesPrev": 498800000.0,
+     "navPrev": 90.964839,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 494900000.0,
+     "sharesPrev": 494900000.0,
+     "navPrev": 90.856854,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 45612618,
+     "shares": 495400000.0,
+     "sharesPrev": 494900000.0,
+     "navPrev": 91.225235,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 27445241,
+     "shares": 495700000.0,
+     "sharesPrev": 495400000.0,
+     "navPrev": 91.484136,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 311708923,
+     "shares": 499100000.0,
+     "sharesPrev": 495700000.0,
+     "navPrev": 91.679095,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 202429172,
+     "shares": 501300000.0,
+     "sharesPrev": 499100000.0,
+     "navPrev": 92.01326,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 147441822,
+     "shares": 502900000.0,
+     "sharesPrev": 501300000.0,
+     "navPrev": 92.151139,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": -55076960,
+     "shares": 502300000.0,
+     "sharesPrev": 502900000.0,
+     "navPrev": 91.794934,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": -309872372,
+     "shares": 498900000.0,
+     "sharesPrev": 502300000.0,
+     "navPrev": 91.138933,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": -9089488,
+     "shares": 498800000.0,
+     "sharesPrev": 498900000.0,
+     "navPrev": 90.894883,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": -208587350,
+     "shares": 496500000.0,
+     "sharesPrev": 498800000.0,
+     "navPrev": 90.690152,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": -199596355,
+     "shares": 494300000.0,
+     "sharesPrev": 496500000.0,
+     "navPrev": 90.725616,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "SHY": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239452&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 106003282,
+     "shares": 328800000.0,
+     "sharesPrev": 327500000.0,
+     "navPrev": 81.540986,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 261138803,
+     "shares": 332000000.0,
+     "sharesPrev": 328800000.0,
+     "navPrev": 81.605876,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": -24465245,
+     "shares": 331700000.0,
+     "sharesPrev": 332000000.0,
+     "navPrev": 81.550818,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": -24453401,
+     "shares": 331400000.0,
+     "sharesPrev": 331700000.0,
+     "navPrev": 81.511338,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": -8112256,
+     "shares": 331300000.0,
+     "sharesPrev": 331400000.0,
+     "navPrev": 81.12256,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 40547368,
+     "shares": 331800000.0,
+     "sharesPrev": 331300000.0,
+     "navPrev": 81.094737,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": -8109646,
+     "shares": 331700000.0,
+     "sharesPrev": 331800000.0,
+     "navPrev": 81.096463,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": -40606993,
+     "shares": 331200000.0,
+     "sharesPrev": 331700000.0,
+     "navPrev": 81.213986,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": -154380890,
+     "shares": 329300000.0,
+     "sharesPrev": 331200000.0,
+     "navPrev": 81.2531,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": -40609878,
+     "shares": 328800000.0,
+     "sharesPrev": 329300000.0,
+     "navPrev": 81.219756,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": -32509520,
+     "shares": 328400000.0,
+     "sharesPrev": 328800000.0,
+     "navPrev": 81.273799,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": -73189402,
+     "shares": 327500000.0,
+     "sharesPrev": 328400000.0,
+     "navPrev": 81.321558,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": -113898723,
+     "shares": 326100000.0,
+     "sharesPrev": 327500000.0,
+     "navPrev": 81.356231,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 114019212,
+     "shares": 327500000.0,
+     "sharesPrev": 326100000.0,
+     "navPrev": 81.442294,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": -32600519,
+     "shares": 327100000.0,
+     "sharesPrev": 327500000.0,
+     "navPrev": 81.501297,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 32588154,
+     "shares": 327500000.0,
+     "sharesPrev": 327100000.0,
+     "navPrev": 81.470384,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": -48796353,
+     "shares": 326900000.0,
+     "sharesPrev": 327500000.0,
+     "navPrev": 81.327255,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 24322534,
+     "shares": 327200000.0,
+     "sharesPrev": 326900000.0,
+     "navPrev": 81.075114,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 56726844,
+     "shares": 327900000.0,
+     "sharesPrev": 327200000.0,
+     "navPrev": 81.038348,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": -397220612,
+     "shares": 323000000.0,
+     "sharesPrev": 327900000.0,
+     "navPrev": 81.065431,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "GOVT": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239468&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": -33393636,
+     "shares": 1729600000.0,
+     "sharesPrev": 1731100000.0,
+     "navPrev": 22.262424,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": -91567116,
+     "shares": 1725500000.0,
+     "sharesPrev": 1729600000.0,
+     "navPrev": 22.333443,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": -44508880,
+     "shares": 1723500000.0,
+     "sharesPrev": 1725500000.0,
+     "navPrev": 22.25444,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 51182875,
+     "shares": 1725800000.0,
+     "sharesPrev": 1723500000.0,
+     "navPrev": 22.253424,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": -114592395,
+     "shares": 1720600000.0,
+     "sharesPrev": 1725800000.0,
+     "navPrev": 22.036999,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 72660374,
+     "shares": 1723900000.0,
+     "sharesPrev": 1720600000.0,
+     "navPrev": 22.018295,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 151930576,
+     "shares": 1730800000.0,
+     "sharesPrev": 1723900000.0,
+     "navPrev": 22.018924,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": -223230887,
+     "shares": 1720700000.0,
+     "sharesPrev": 1730800000.0,
+     "navPrev": 22.102068,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 64163956,
+     "shares": 1723600000.0,
+     "sharesPrev": 1720700000.0,
+     "navPrev": 22.125502,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 37569912,
+     "shares": 1725300000.0,
+     "sharesPrev": 1723600000.0,
+     "navPrev": 22.099948,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 11083832,
+     "shares": 1725800000.0,
+     "sharesPrev": 1725300000.0,
+     "navPrev": 22.167665,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": -37764619,
+     "shares": 1724100000.0,
+     "sharesPrev": 1725800000.0,
+     "navPrev": 22.214482,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": -4448812,
+     "shares": 1723900000.0,
+     "sharesPrev": 1724100000.0,
+     "navPrev": 22.244062,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 1723900000.0,
+     "sharesPrev": 1723900000.0,
+     "navPrev": 22.310431,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 15631082,
+     "shares": 1724600000.0,
+     "sharesPrev": 1723900000.0,
+     "navPrev": 22.330117,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 40079905,
+     "shares": 1726400000.0,
+     "sharesPrev": 1724600000.0,
+     "navPrev": 22.266614,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 37651102,
+     "shares": 1728100000.0,
+     "sharesPrev": 1726400000.0,
+     "navPrev": 22.147707,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": -13251220,
+     "shares": 1727500000.0,
+     "sharesPrev": 1728100000.0,
+     "navPrev": 22.085367,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 57322197,
+     "shares": 1730100000.0,
+     "sharesPrev": 1727500000.0,
+     "navPrev": 22.046999,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 8820160,
+     "shares": 1730500000.0,
+     "sharesPrev": 1730100000.0,
+     "navPrev": 22.050399,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "AGG": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239458&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 1444300000.0,
+     "sharesPrev": 1444300000.0,
+     "navPrev": 96.184188,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 1444300000.0,
+     "sharesPrev": 1444300000.0,
+     "navPrev": 96.496537,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 1444300000.0,
+     "sharesPrev": 1444300000.0,
+     "navPrev": 96.18689,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 1444300000.0,
+     "sharesPrev": 1444300000.0,
+     "navPrev": 96.204477,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 1444300000.0,
+     "sharesPrev": 1444300000.0,
+     "navPrev": 95.224713,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": -123718304,
+     "shares": 1443000000.0,
+     "sharesPrev": 1444300000.0,
+     "navPrev": 95.167926,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 0,
+     "shares": 1443000000.0,
+     "sharesPrev": 1443000000.0,
+     "navPrev": 95.211177,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 1443000000.0,
+     "sharesPrev": 1443000000.0,
+     "navPrev": 95.56668,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 1443000000.0,
+     "sharesPrev": 1443000000.0,
+     "navPrev": 95.637115,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 143292921,
+     "shares": 1444500000.0,
+     "sharesPrev": 1443000000.0,
+     "navPrev": 95.528614,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 47929249,
+     "shares": 1445000000.0,
+     "sharesPrev": 1444500000.0,
+     "navPrev": 95.858498,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 1445000000.0,
+     "sharesPrev": 1445000000.0,
+     "navPrev": 96.037496,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 346151581,
+     "shares": 1448600000.0,
+     "sharesPrev": 1445000000.0,
+     "navPrev": 96.153217,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 163882013,
+     "shares": 1450300000.0,
+     "sharesPrev": 1448600000.0,
+     "navPrev": 96.401184,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 106120128,
+     "shares": 1451400000.0,
+     "sharesPrev": 1450300000.0,
+     "navPrev": 96.472844,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 201985627,
+     "shares": 1453500000.0,
+     "sharesPrev": 1451400000.0,
+     "navPrev": 96.183632,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 1453500000.0,
+     "sharesPrev": 1453500000.0,
+     "navPrev": 95.740095,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 334161194,
+     "shares": 1457000000.0,
+     "sharesPrev": 1453500000.0,
+     "navPrev": 95.474627,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 0,
+     "shares": 1457000000.0,
+     "sharesPrev": 1457000000.0,
+     "navPrev": 95.298182,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 1457000000.0,
+     "sharesPrev": 1457000000.0,
+     "navPrev": 95.305747,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "TIP": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239467&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 135100000.0,
+     "sharesPrev": 135100000.0,
+     "navPrev": 105.383399,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 135100000.0,
+     "sharesPrev": 135100000.0,
+     "navPrev": 105.759717,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 31655356,
+     "shares": 135400000.0,
+     "sharesPrev": 135100000.0,
+     "navPrev": 105.517855,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 158389598,
+     "shares": 136900000.0,
+     "sharesPrev": 135400000.0,
+     "navPrev": 105.593065,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": -20852019,
+     "shares": 136700000.0,
+     "sharesPrev": 136900000.0,
+     "navPrev": 104.260093,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": -20813484,
+     "shares": 136500000.0,
+     "sharesPrev": 136700000.0,
+     "navPrev": 104.067418,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": -124631388,
+     "shares": 135300000.0,
+     "sharesPrev": 136500000.0,
+     "navPrev": 103.85949,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": -41660983,
+     "shares": 134900000.0,
+     "sharesPrev": 135300000.0,
+     "navPrev": 104.152458,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": -31286966,
+     "shares": 134600000.0,
+     "sharesPrev": 134900000.0,
+     "navPrev": 104.289887,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 134600000.0,
+     "sharesPrev": 134600000.0,
+     "navPrev": 104.289178,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": -62780768,
+     "shares": 134000000.0,
+     "sharesPrev": 134600000.0,
+     "navPrev": 104.634613,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 10490942,
+     "shares": 134100000.0,
+     "sharesPrev": 134000000.0,
+     "navPrev": 104.909423,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 134100000.0,
+     "sharesPrev": 134100000.0,
+     "navPrev": 104.844809,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 134100000.0,
+     "sharesPrev": 134100000.0,
+     "navPrev": 105.08166,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 0,
+     "shares": 134100000.0,
+     "sharesPrev": 134100000.0,
+     "navPrev": 105.009746,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 10485382,
+     "shares": 134200000.0,
+     "sharesPrev": 134100000.0,
+     "navPrev": 104.853819,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 83586313,
+     "shares": 135000000.0,
+     "sharesPrev": 134200000.0,
+     "navPrev": 104.482891,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 135000000.0,
+     "sharesPrev": 135000000.0,
+     "navPrev": 104.176983,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": -20802975,
+     "shares": 134800000.0,
+     "sharesPrev": 135000000.0,
+     "navPrev": 104.014873,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": -52069498,
+     "shares": 134300000.0,
+     "sharesPrev": 134800000.0,
+     "navPrev": 104.138995,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "LQD": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239566&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": -197115031,
+     "shares": 319000000.0,
+     "sharesPrev": 320900000.0,
+     "navPrev": 103.744753,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 427208393,
+     "shares": 323100000.0,
+     "sharesPrev": 319000000.0,
+     "navPrev": 104.197169,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": -72695905,
+     "shares": 322400000.0,
+     "sharesPrev": 323100000.0,
+     "navPrev": 103.851293,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 447180396,
+     "shares": 326700000.0,
+     "sharesPrev": 322400000.0,
+     "navPrev": 103.995441,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 61659221,
+     "shares": 327300000.0,
+     "sharesPrev": 326700000.0,
+     "navPrev": 102.765368,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 411195832,
+     "shares": 331300000.0,
+     "sharesPrev": 327300000.0,
+     "navPrev": 102.798958,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": -113203542,
+     "shares": 330200000.0,
+     "sharesPrev": 331300000.0,
+     "navPrev": 102.912311,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 154857104,
+     "shares": 331700000.0,
+     "sharesPrev": 330200000.0,
+     "navPrev": 103.238069,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 113529656,
+     "shares": 332800000.0,
+     "sharesPrev": 331700000.0,
+     "navPrev": 103.208778,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": -175438837,
+     "shares": 331100000.0,
+     "sharesPrev": 332800000.0,
+     "navPrev": 103.199316,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": -51818218,
+     "shares": 330600000.0,
+     "sharesPrev": 331100000.0,
+     "navPrev": 103.636436,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": -93397185,
+     "shares": 329700000.0,
+     "sharesPrev": 330600000.0,
+     "navPrev": 103.77465,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 539657690,
+     "shares": 334900000.0,
+     "sharesPrev": 329700000.0,
+     "navPrev": 103.780325,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": -197684592,
+     "shares": 333000000.0,
+     "sharesPrev": 334900000.0,
+     "navPrev": 104.044522,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 83231175,
+     "shares": 333800000.0,
+     "sharesPrev": 333000000.0,
+     "navPrev": 104.038969,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 113944214,
+     "shares": 334900000.0,
+     "sharesPrev": 333800000.0,
+     "navPrev": 103.585649,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 444277810,
+     "shares": 339200000.0,
+     "sharesPrev": 334900000.0,
+     "navPrev": 103.320421,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 195976059,
+     "shares": 341100000.0,
+     "sharesPrev": 339200000.0,
+     "navPrev": 103.145294,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": -298528323,
+     "shares": 338200000.0,
+     "sharesPrev": 341100000.0,
+     "navPrev": 102.940801,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 216003241,
+     "shares": 340300000.0,
+     "sharesPrev": 338200000.0,
+     "navPrev": 102.858686,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "HYG": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239565&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 129752966,
+     "shares": 222300000.0,
+     "sharesPrev": 220600000.0,
+     "navPrev": 76.325274,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 183107071,
+     "shares": 224700000.0,
+     "sharesPrev": 222300000.0,
+     "navPrev": 76.294613,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 160741877,
+     "shares": 226800000.0,
+     "sharesPrev": 224700000.0,
+     "navPrev": 76.543751,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 38324662,
+     "shares": 227300000.0,
+     "sharesPrev": 226800000.0,
+     "navPrev": 76.649325,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": -579006129,
+     "shares": 219700000.0,
+     "sharesPrev": 227300000.0,
+     "navPrev": 76.185017,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 129573196,
+     "shares": 221400000.0,
+     "sharesPrev": 219700000.0,
+     "navPrev": 76.219527,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 251453037,
+     "shares": 224700000.0,
+     "sharesPrev": 221400000.0,
+     "navPrev": 76.19789,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 259135808,
+     "shares": 228100000.0,
+     "sharesPrev": 224700000.0,
+     "navPrev": 76.216414,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": -60881168,
+     "shares": 227300000.0,
+     "sharesPrev": 228100000.0,
+     "navPrev": 76.10146,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": -91399843,
+     "shares": 226100000.0,
+     "sharesPrev": 227300000.0,
+     "navPrev": 76.166536,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 266654707,
+     "shares": 229600000.0,
+     "sharesPrev": 226100000.0,
+     "navPrev": 76.187059,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 243279133,
+     "shares": 232800000.0,
+     "sharesPrev": 229600000.0,
+     "navPrev": 76.024729,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": -53223269,
+     "shares": 232100000.0,
+     "sharesPrev": 232800000.0,
+     "navPrev": 76.033241,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 250895677,
+     "shares": 235400000.0,
+     "sharesPrev": 232100000.0,
+     "navPrev": 76.028993,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 212719377,
+     "shares": 238200000.0,
+     "sharesPrev": 235400000.0,
+     "navPrev": 75.971206,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 106281696,
+     "shares": 239600000.0,
+     "sharesPrev": 238200000.0,
+     "navPrev": 75.915497,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": -266417326,
+     "shares": 236100000.0,
+     "sharesPrev": 239600000.0,
+     "navPrev": 76.119236,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 515806670,
+     "shares": 242900000.0,
+     "sharesPrev": 236100000.0,
+     "navPrev": 75.853922,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 281160384,
+     "shares": 246600000.0,
+     "sharesPrev": 242900000.0,
+     "navPrev": 75.989293,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 303880604,
+     "shares": 250600000.0,
+     "sharesPrev": 246600000.0,
+     "navPrev": 75.970151,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EMB": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239572&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 147100000.0,
+     "sharesPrev": 147100000.0,
+     "navPrev": 90.349213,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": -27082504,
+     "shares": 146800000.0,
+     "sharesPrev": 147100000.0,
+     "navPrev": 90.275014,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 90978973,
+     "shares": 147800000.0,
+     "sharesPrev": 146800000.0,
+     "navPrev": 90.978973,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": -136373859,
+     "shares": 146300000.0,
+     "sharesPrev": 147800000.0,
+     "navPrev": 90.915906,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": -71972326,
+     "shares": 145500000.0,
+     "sharesPrev": 146300000.0,
+     "navPrev": 89.965408,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": -71846722,
+     "shares": 144700000.0,
+     "sharesPrev": 145500000.0,
+     "navPrev": 89.808402,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 26908035,
+     "shares": 145000000.0,
+     "sharesPrev": 144700000.0,
+     "navPrev": 89.693451,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": -197842117,
+     "shares": 142800000.0,
+     "sharesPrev": 145000000.0,
+     "navPrev": 89.928235,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": -224677995,
+     "shares": 140300000.0,
+     "sharesPrev": 142800000.0,
+     "navPrev": 89.871198,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 140300000.0,
+     "sharesPrev": 140300000.0,
+     "navPrev": 90.005101,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 140300000.0,
+     "sharesPrev": 140300000.0,
+     "navPrev": 90.188123,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 9020075,
+     "shares": 140400000.0,
+     "sharesPrev": 140300000.0,
+     "navPrev": 90.20075,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 140400000.0,
+     "sharesPrev": 140400000.0,
+     "navPrev": 90.07619,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 140400000.0,
+     "sharesPrev": 140400000.0,
+     "navPrev": 90.121638,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": -225229470,
+     "shares": 137900000.0,
+     "sharesPrev": 140400000.0,
+     "navPrev": 90.091788,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": -207072383,
+     "shares": 135600000.0,
+     "sharesPrev": 137900000.0,
+     "navPrev": 90.031471,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": -135015784,
+     "shares": 134100000.0,
+     "sharesPrev": 135600000.0,
+     "navPrev": 90.010523,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": -44804453,
+     "shares": 133600000.0,
+     "sharesPrev": 134100000.0,
+     "navPrev": 89.608906,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 0,
+     "shares": 133600000.0,
+     "sharesPrev": 133600000.0,
+     "navPrev": 89.675376,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": -134556332,
+     "shares": 132100000.0,
+     "sharesPrev": 133600000.0,
+     "navPrev": 89.704221,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "IGOV": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239830&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 25600000.0,
+     "sharesPrev": 25600000.0,
+     "navPrev": 39.697654,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": -25872935,
+     "shares": 24950000.0,
+     "sharesPrev": 25600000.0,
+     "navPrev": 39.804516,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.716904,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.644237,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.41974,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.390696,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.323025,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.486983,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.649762,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.750435,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.814833,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.467822,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.648617,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.526016,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.53171,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 24950000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.246993,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": -7855342,
+     "shares": 24750000.0,
+     "sharesPrev": 24950000.0,
+     "navPrev": 39.276708,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 24750000.0,
+     "sharesPrev": 24750000.0,
+     "navPrev": 37.856632,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 0,
+     "shares": 24750000.0,
+     "sharesPrev": 24750000.0,
+     "navPrev": 37.911204,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 24750000.0,
+     "sharesPrev": 24750000.0,
+     "navPrev": 37.864206,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "IAU": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239561&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": -34039932,
+     "shares": 786100000.0,
+     "sharesPrev": 786600000.0,
+     "navPrev": 68.079863,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": -32563136,
+     "shares": 785600000.0,
+     "sharesPrev": 786100000.0,
+     "navPrev": 65.126272,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": -20485564,
+     "shares": 785300000.0,
+     "sharesPrev": 785600000.0,
+     "navPrev": 68.285213,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": -48044650,
+     "shares": 784600000.0,
+     "sharesPrev": 785300000.0,
+     "navPrev": 68.635215,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 98934547,
+     "shares": 786050000.0,
+     "sharesPrev": 784600000.0,
+     "navPrev": 68.230722,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 82429792,
+     "shares": 787250000.0,
+     "sharesPrev": 786050000.0,
+     "navPrev": 68.691493,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": -63661610,
+     "shares": 786350000.0,
+     "sharesPrev": 787250000.0,
+     "navPrev": 70.735122,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": -20998039,
+     "shares": 786050000.0,
+     "sharesPrev": 786350000.0,
+     "navPrev": 69.993463,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 92390346,
+     "shares": 787350000.0,
+     "sharesPrev": 786050000.0,
+     "navPrev": 71.069497,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 787350000.0,
+     "sharesPrev": 787350000.0,
+     "navPrev": 71.151677,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 787350000.0,
+     "sharesPrev": 787350000.0,
+     "navPrev": 71.22728,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": -56257732,
+     "shares": 786550000.0,
+     "sharesPrev": 787350000.0,
+     "navPrev": 70.322165,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 786550000.0,
+     "sharesPrev": 786550000.0,
+     "navPrev": 69.349421,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": -41498890,
+     "shares": 785950000.0,
+     "sharesPrev": 786550000.0,
+     "navPrev": 69.164816,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 0,
+     "shares": 785950000.0,
+     "sharesPrev": 785950000.0,
+     "navPrev": 69.42643,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 785950000.0,
+     "sharesPrev": 785950000.0,
+     "navPrev": 68.266755,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 785950000.0,
+     "sharesPrev": 785950000.0,
+     "navPrev": 68.778252,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 785950000.0,
+     "sharesPrev": 785950000.0,
+     "navPrev": 68.161545,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": -27193792,
+     "shares": 785550000.0,
+     "sharesPrev": 785950000.0,
+     "navPrev": 67.98448,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 785550000.0,
+     "sharesPrev": 785550000.0,
+     "navPrev": 67.767956,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "FXI": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239536&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 31.384322,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 31.251855,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 32.053724,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 31.940678,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 31.846506,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 31.772974,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 31.32248,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 31.178618,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 31.357129,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 31.379444,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 31.323353,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 30.89071,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 31.586601,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 31.215078,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 30.34173,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 114300000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 30.397018,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": -165298369,
+     "shares": 108900000.0,
+     "sharesPrev": 114300000.0,
+     "navPrev": 30.610809,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 108900000.0,
+     "sharesPrev": 108900000.0,
+     "navPrev": 30.706928,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 0,
+     "shares": 108900000.0,
+     "sharesPrev": 108900000.0,
+     "navPrev": 31.024247,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": -182612565,
+     "shares": 103050000.0,
+     "sharesPrev": 108900000.0,
+     "navPrev": 31.215823,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "MCHI": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239619&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 113000000.0,
+     "sharesPrev": 113000000.0,
+     "navPrev": 46.435008,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 113000000.0,
+     "sharesPrev": 113000000.0,
+     "navPrev": 46.277434,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 113000000.0,
+     "sharesPrev": 113000000.0,
+     "navPrev": 47.858664,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 19164047,
+     "shares": 113400000.0,
+     "sharesPrev": 113000000.0,
+     "navPrev": 47.910117,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 113400000.0,
+     "sharesPrev": 113400000.0,
+     "navPrev": 47.792322,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 113400000.0,
+     "sharesPrev": 113400000.0,
+     "navPrev": 47.655577,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 0,
+     "shares": 113400000.0,
+     "sharesPrev": 113400000.0,
+     "navPrev": 47.152043,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 113400000.0,
+     "sharesPrev": 113400000.0,
+     "navPrev": 46.651654,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 113400000.0,
+     "sharesPrev": 113400000.0,
+     "navPrev": 46.930147,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 113400000.0,
+     "sharesPrev": 113400000.0,
+     "navPrev": 47.226205,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 113400000.0,
+     "sharesPrev": 113400000.0,
+     "navPrev": 47.182561,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 113400000.0,
+     "sharesPrev": 113400000.0,
+     "navPrev": 46.527287,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 113400000.0,
+     "sharesPrev": 113400000.0,
+     "navPrev": 47.482188,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 113400000.0,
+     "sharesPrev": 113400000.0,
+     "navPrev": 46.911532,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 36666383,
+     "shares": 114200000.0,
+     "sharesPrev": 113400000.0,
+     "navPrev": 45.832979,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 114200000.0,
+     "sharesPrev": 114200000.0,
+     "navPrev": 46.051437,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 114200000.0,
+     "sharesPrev": 114200000.0,
+     "navPrev": 46.453489,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 114200000.0,
+     "sharesPrev": 114200000.0,
+     "navPrev": 46.505229,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 0,
+     "shares": 114200000.0,
+     "sharesPrev": 114200000.0,
+     "navPrev": 46.841866,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 114200000.0,
+     "sharesPrev": 114200000.0,
+     "navPrev": 46.876434,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EWY": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239681&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 131742255,
+     "shares": 145950000.0,
+     "sharesPrev": 144950000.0,
+     "navPrev": 131.742255,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": -6489077,
+     "shares": 145900000.0,
+     "sharesPrev": 145950000.0,
+     "navPrev": 129.781535,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 145900000.0,
+     "sharesPrev": 145900000.0,
+     "navPrev": 136.00495,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 145900000.0,
+     "sharesPrev": 145900000.0,
+     "navPrev": 145.228344,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 145900000.0,
+     "sharesPrev": 145900000.0,
+     "navPrev": 149.507745,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 145900000.0,
+     "sharesPrev": 145900000.0,
+     "navPrev": 148.817178,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 0,
+     "shares": 145900000.0,
+     "sharesPrev": 145900000.0,
+     "navPrev": 154.511755,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 145900000.0,
+     "sharesPrev": 145900000.0,
+     "navPrev": 147.033028,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 145900000.0,
+     "sharesPrev": 145900000.0,
+     "navPrev": 144.541048,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 145900000.0,
+     "sharesPrev": 145900000.0,
+     "navPrev": 147.515503,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 145900000.0,
+     "sharesPrev": 145900000.0,
+     "navPrev": 148.558643,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 145900000.0,
+     "sharesPrev": 145900000.0,
+     "navPrev": 142.876914,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 145900000.0,
+     "sharesPrev": 145900000.0,
+     "navPrev": 142.658408,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": -133163901,
+     "shares": 144950000.0,
+     "sharesPrev": 145900000.0,
+     "navPrev": 140.172527,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 360826129,
+     "shares": 148000000.0,
+     "sharesPrev": 144950000.0,
+     "navPrev": 118.303649,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": -12304189,
+     "shares": 147900000.0,
+     "sharesPrev": 148000000.0,
+     "navPrev": 123.041888,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 147900000.0,
+     "sharesPrev": 147900000.0,
+     "navPrev": 128.156759,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 18828765,
+     "shares": 148050000.0,
+     "sharesPrev": 147900000.0,
+     "navPrev": 125.525103,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 12731976,
+     "shares": 148150000.0,
+     "sharesPrev": 148050000.0,
+     "navPrev": 127.319762,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 148150000.0,
+     "sharesPrev": 148150000.0,
+     "navPrev": 124.300157,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EWU": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239690&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 18315378,
+     "shares": 77400000.0,
+     "sharesPrev": 77000000.0,
+     "navPrev": 45.788446,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 77400000.0,
+     "sharesPrev": 77400000.0,
+     "navPrev": 46.015151,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 77400000.0,
+     "sharesPrev": 77400000.0,
+     "navPrev": 46.74661,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 77400000.0,
+     "sharesPrev": 77400000.0,
+     "navPrev": 46.511751,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 77400000.0,
+     "sharesPrev": 77400000.0,
+     "navPrev": 46.664001,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 77400000.0,
+     "sharesPrev": 77400000.0,
+     "navPrev": 47.295292,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 0,
+     "shares": 77400000.0,
+     "sharesPrev": 77400000.0,
+     "navPrev": 47.247641,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 77400000.0,
+     "sharesPrev": 77400000.0,
+     "navPrev": 47.466488,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 77400000.0,
+     "sharesPrev": 77400000.0,
+     "navPrev": 47.578205,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 77400000.0,
+     "sharesPrev": 77400000.0,
+     "navPrev": 47.627322,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 210233615,
+     "shares": 81800000.0,
+     "sharesPrev": 77400000.0,
+     "navPrev": 47.780367,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 81800000.0,
+     "sharesPrev": 81800000.0,
+     "navPrev": 46.575461,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 81800000.0,
+     "sharesPrev": 81800000.0,
+     "navPrev": 46.201442,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 81800000.0,
+     "sharesPrev": 81800000.0,
+     "navPrev": 45.807613,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 40095852,
+     "shares": 82700000.0,
+     "sharesPrev": 81800000.0,
+     "navPrev": 44.550947,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 82700000.0,
+     "sharesPrev": 82700000.0,
+     "navPrev": 44.138747,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 82700000.0,
+     "sharesPrev": 82700000.0,
+     "navPrev": 44.677614,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 82700000.0,
+     "sharesPrev": 82700000.0,
+     "navPrev": 44.702287,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 0,
+     "shares": 82700000.0,
+     "sharesPrev": 82700000.0,
+     "navPrev": 45.222046,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 82700000.0,
+     "sharesPrev": 82700000.0,
+     "navPrev": 45.475242,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "INDA": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239659&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 140600000.0,
+     "sharesPrev": 140600000.0,
+     "navPrev": 52.46738,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 140600000.0,
+     "sharesPrev": 140600000.0,
+     "navPrev": 53.281579,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 63123917,
+     "shares": 141800000.0,
+     "sharesPrev": 140600000.0,
+     "navPrev": 52.603264,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 16087266,
+     "shares": 142100000.0,
+     "sharesPrev": 141800000.0,
+     "navPrev": 53.62422,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 13200088,
+     "shares": 142350000.0,
+     "sharesPrev": 142100000.0,
+     "navPrev": 52.800353,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 142350000.0,
+     "sharesPrev": 142350000.0,
+     "navPrev": 52.755878,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 7861942,
+     "shares": 142500000.0,
+     "sharesPrev": 142350000.0,
+     "navPrev": 52.412948,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 10509972,
+     "shares": 142700000.0,
+     "sharesPrev": 142500000.0,
+     "navPrev": 52.549861,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 142700000.0,
+     "sharesPrev": 142700000.0,
+     "navPrev": 53.000938,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 142700000.0,
+     "sharesPrev": 142700000.0,
+     "navPrev": 53.190781,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 13266336,
+     "shares": 142950000.0,
+     "sharesPrev": 142700000.0,
+     "navPrev": 53.065343,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 142950000.0,
+     "sharesPrev": 142950000.0,
+     "navPrev": 52.281626,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 10643928,
+     "shares": 143150000.0,
+     "sharesPrev": 142950000.0,
+     "navPrev": 53.219641,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 148947044,
+     "shares": 145950000.0,
+     "sharesPrev": 143150000.0,
+     "navPrev": 53.195373,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 0,
+     "shares": 145950000.0,
+     "sharesPrev": 145950000.0,
+     "navPrev": 52.946416,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 7918135,
+     "shares": 146100000.0,
+     "sharesPrev": 145950000.0,
+     "navPrev": 52.787564,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 7940645,
+     "shares": 146250000.0,
+     "sharesPrev": 146100000.0,
+     "navPrev": 52.937634,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 146250000.0,
+     "sharesPrev": 146250000.0,
+     "navPrev": 52.826101,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 10503193,
+     "shares": 146450000.0,
+     "sharesPrev": 146250000.0,
+     "navPrev": 52.515967,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 146450000.0,
+     "sharesPrev": 146450000.0,
+     "navPrev": 52.125137,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EWJ": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239665&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 258900000.0,
+     "sharesPrev": 258900000.0,
+     "navPrev": 86.413988,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 258900000.0,
+     "sharesPrev": 258900000.0,
+     "navPrev": 87.592212,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": -53350928,
+     "shares": 258300000.0,
+     "sharesPrev": 258900000.0,
+     "navPrev": 88.918213,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 258300000.0,
+     "sharesPrev": 258300000.0,
+     "navPrev": 90.134718,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 258300000.0,
+     "sharesPrev": 258300000.0,
+     "navPrev": 91.039957,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 258300000.0,
+     "sharesPrev": 258300000.0,
+     "navPrev": 91.043014,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": -220824583,
+     "shares": 255900000.0,
+     "sharesPrev": 258300000.0,
+     "navPrev": 92.010243,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 255900000.0,
+     "sharesPrev": 255900000.0,
+     "navPrev": 90.704982,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 255900000.0,
+     "sharesPrev": 255900000.0,
+     "navPrev": 89.405708,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 255900000.0,
+     "sharesPrev": 255900000.0,
+     "navPrev": 89.460831,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": -242738518,
+     "shares": 253200000.0,
+     "sharesPrev": 255900000.0,
+     "navPrev": 89.903155,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": -39190718,
+     "shares": 252750000.0,
+     "sharesPrev": 253200000.0,
+     "navPrev": 87.090484,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 252750000.0,
+     "sharesPrev": 252750000.0,
+     "navPrev": 87.291,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": -25860140,
+     "shares": 252450000.0,
+     "sharesPrev": 252750000.0,
+     "navPrev": 86.200468,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 25459607,
+     "shares": 252750000.0,
+     "sharesPrev": 252450000.0,
+     "navPrev": 84.865357,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 252750000.0,
+     "sharesPrev": 252750000.0,
+     "navPrev": 85.589022,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 252750000.0,
+     "sharesPrev": 252750000.0,
+     "navPrev": 88.472954,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 252750000.0,
+     "sharesPrev": 252750000.0,
+     "navPrev": 88.736814,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": -107325721,
+     "shares": 251550000.0,
+     "sharesPrev": 252750000.0,
+     "navPrev": 89.438101,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 251550000.0,
+     "sharesPrev": 251550000.0,
+     "navPrev": 89.166985,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EWT": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239686&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 97200000.0,
+     "sharesPrev": 97200000.0,
+     "navPrev": 84.752808,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": -208543028,
+     "shares": 94700000.0,
+     "sharesPrev": 97200000.0,
+     "navPrev": 83.417211,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 94700000.0,
+     "sharesPrev": 94700000.0,
+     "navPrev": 87.163251,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 94700000.0,
+     "sharesPrev": 94700000.0,
+     "navPrev": 91.81951,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": -132086158,
+     "shares": 93300000.0,
+     "sharesPrev": 94700000.0,
+     "navPrev": 94.347256,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": -9149595,
+     "shares": 93200000.0,
+     "sharesPrev": 93300000.0,
+     "navPrev": 91.495948,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 0,
+     "shares": 93200000.0,
+     "sharesPrev": 93200000.0,
+     "navPrev": 94.178947,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 93200000.0,
+     "sharesPrev": 93200000.0,
+     "navPrev": 90.313235,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": -59895796,
+     "shares": 92500000.0,
+     "sharesPrev": 93200000.0,
+     "navPrev": 85.565423,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 92500000.0,
+     "sharesPrev": 92500000.0,
+     "navPrev": 86.396791,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 92500000.0,
+     "sharesPrev": 92500000.0,
+     "navPrev": 87.851025,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": -8319786,
+     "shares": 92400000.0,
+     "sharesPrev": 92500000.0,
+     "navPrev": 83.197862,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 92400000.0,
+     "sharesPrev": 92400000.0,
+     "navPrev": 82.913522,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 92400000.0,
+     "sharesPrev": 92400000.0,
+     "navPrev": 80.165886,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 14076360,
+     "shares": 92600000.0,
+     "sharesPrev": 92400000.0,
+     "navPrev": 70.3818,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 15034635,
+     "shares": 92800000.0,
+     "sharesPrev": 92600000.0,
+     "navPrev": 75.173175,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 7976628,
+     "shares": 92900000.0,
+     "sharesPrev": 92800000.0,
+     "navPrev": 79.766281,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 31402109,
+     "shares": 93300000.0,
+     "sharesPrev": 92900000.0,
+     "navPrev": 78.505272,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 78712013,
+     "shares": 94300000.0,
+     "sharesPrev": 93300000.0,
+     "navPrev": 78.712013,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 30336353,
+     "shares": 94700000.0,
+     "sharesPrev": 94300000.0,
+     "navPrev": 75.840883,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EZU": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239644&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 63.315584,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 62.899828,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 63.94283,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 63.60999,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 63.958678,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 64.455574,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 64.46468,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 64.254924,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 64.714446,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 64.628955,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 64.849544,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 62.655376,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 62.828563,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 62.244446,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 61.707052,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 61.430392,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 62.352375,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 62.508475,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 63.296842,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 138600000.0,
+     "sharesPrev": 138600000.0,
+     "navPrev": 63.594561,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EWG": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239650&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 52200000.0,
+     "sharesPrev": 52200000.0,
+     "navPrev": 40.096461,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 52200000.0,
+     "sharesPrev": 52200000.0,
+     "navPrev": 39.926973,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 52200000.0,
+     "sharesPrev": 52200000.0,
+     "navPrev": 40.512482,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 52200000.0,
+     "sharesPrev": 52200000.0,
+     "navPrev": 40.204595,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 52200000.0,
+     "sharesPrev": 52200000.0,
+     "navPrev": 40.378455,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 52200000.0,
+     "sharesPrev": 52200000.0,
+     "navPrev": 40.542965,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 12144037,
+     "shares": 52500000.0,
+     "sharesPrev": 52200000.0,
+     "navPrev": 40.480123,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 52500000.0,
+     "sharesPrev": 52500000.0,
+     "navPrev": 40.589201,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 52500000.0,
+     "sharesPrev": 52500000.0,
+     "navPrev": 40.798299,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 52500000.0,
+     "sharesPrev": 52500000.0,
+     "navPrev": 40.872162,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 52500000.0,
+     "sharesPrev": 52500000.0,
+     "navPrev": 40.959526,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 52500000.0,
+     "sharesPrev": 52500000.0,
+     "navPrev": 39.564295,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 52500000.0,
+     "sharesPrev": 52500000.0,
+     "navPrev": 39.496733,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": -176281290,
+     "shares": 48000000.0,
+     "sharesPrev": 52500000.0,
+     "navPrev": 39.17362,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 0,
+     "shares": 48000000.0,
+     "sharesPrev": 48000000.0,
+     "navPrev": 38.899219,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 48000000.0,
+     "sharesPrev": 48000000.0,
+     "navPrev": 38.696128,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 48000000.0,
+     "sharesPrev": 48000000.0,
+     "navPrev": 39.20493,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 48000000.0,
+     "sharesPrev": 48000000.0,
+     "navPrev": 39.292977,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 0,
+     "shares": 48000000.0,
+     "sharesPrev": 48000000.0,
+     "navPrev": 39.949359,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 48000000.0,
+     "sharesPrev": 48000000.0,
+     "navPrev": 40.284249,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EWL": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239685&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 49250000.0,
+     "sharesPrev": 49250000.0,
+     "navPrev": 63.500673,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 49250000.0,
+     "sharesPrev": 49250000.0,
+     "navPrev": 63.855201,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 49250000.0,
+     "sharesPrev": 49250000.0,
+     "navPrev": 63.917189,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 49250000.0,
+     "sharesPrev": 49250000.0,
+     "navPrev": 63.505665,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 49250000.0,
+     "sharesPrev": 49250000.0,
+     "navPrev": 62.977909,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 49250000.0,
+     "sharesPrev": 49250000.0,
+     "navPrev": 63.713176,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 7954329,
+     "shares": 49375000.0,
+     "sharesPrev": 49250000.0,
+     "navPrev": 63.634632,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 23840032,
+     "shares": 49750000.0,
+     "sharesPrev": 49375000.0,
+     "navPrev": 63.573419,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 49750000.0,
+     "sharesPrev": 49750000.0,
+     "navPrev": 63.680008,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 15865910,
+     "shares": 50000000.0,
+     "sharesPrev": 49750000.0,
+     "navPrev": 63.463638,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 50000000.0,
+     "sharesPrev": 50000000.0,
+     "navPrev": 63.391617,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 50000000.0,
+     "sharesPrev": 50000000.0,
+     "navPrev": 61.36058,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 50000000.0,
+     "sharesPrev": 50000000.0,
+     "navPrev": 61.483266,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 22932981,
+     "shares": 50375000.0,
+     "sharesPrev": 50000000.0,
+     "navPrev": 61.154615,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 0,
+     "shares": 50375000.0,
+     "sharesPrev": 50375000.0,
+     "navPrev": 60.620471,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 50375000.0,
+     "sharesPrev": 50375000.0,
+     "navPrev": 60.336758,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 50375000.0,
+     "sharesPrev": 50375000.0,
+     "navPrev": 60.855402,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 50375000.0,
+     "sharesPrev": 50375000.0,
+     "navPrev": 60.943687,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 15379904,
+     "shares": 50625000.0,
+     "sharesPrev": 50375000.0,
+     "navPrev": 61.519614,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 50625000.0,
+     "sharesPrev": 50625000.0,
+     "navPrev": 62.079572,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EWC": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239615&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 28192067,
+     "shares": 131400000.0,
+     "sharesPrev": 130900000.0,
+     "navPrev": 56.384134,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 131400000.0,
+     "sharesPrev": 131400000.0,
+     "navPrev": 56.90427,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 131400000.0,
+     "sharesPrev": 131400000.0,
+     "navPrev": 57.785038,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 131400000.0,
+     "sharesPrev": 131400000.0,
+     "navPrev": 57.763623,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 131400000.0,
+     "sharesPrev": 131400000.0,
+     "navPrev": 57.850732,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 205591746,
+     "shares": 134900000.0,
+     "sharesPrev": 131400000.0,
+     "navPrev": 58.740499,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": -23455182,
+     "shares": 134500000.0,
+     "sharesPrev": 134900000.0,
+     "navPrev": 58.637955,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": -100006791,
+     "shares": 132800000.0,
+     "sharesPrev": 134500000.0,
+     "navPrev": 58.827524,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 52618160,
+     "shares": 133700000.0,
+     "sharesPrev": 132800000.0,
+     "navPrev": 58.464622,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 133700000.0,
+     "sharesPrev": 133700000.0,
+     "navPrev": 58.709257,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 133700000.0,
+     "sharesPrev": 133700000.0,
+     "navPrev": 58.894062,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 133700000.0,
+     "sharesPrev": 133700000.0,
+     "navPrev": 57.088645,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 5701648,
+     "shares": 133800000.0,
+     "sharesPrev": 133700000.0,
+     "navPrev": 57.016482,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 133800000.0,
+     "sharesPrev": 133800000.0,
+     "navPrev": 56.322454,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": -116834920,
+     "shares": 131700000.0,
+     "sharesPrev": 133800000.0,
+     "navPrev": 55.635676,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": -49900822,
+     "shares": 130800000.0,
+     "sharesPrev": 131700000.0,
+     "navPrev": 55.445358,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": -16806283,
+     "shares": 130500000.0,
+     "sharesPrev": 130800000.0,
+     "navPrev": 56.020942,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 130500000.0,
+     "sharesPrev": 130500000.0,
+     "navPrev": 56.48922,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 0,
+     "shares": 130500000.0,
+     "sharesPrev": 130500000.0,
+     "navPrev": 57.005914,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 130500000.0,
+     "sharesPrev": 130500000.0,
+     "navPrev": 57.180879,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EWZ": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239612&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 274350000.0,
+     "sharesPrev": 274350000.0,
+     "navPrev": 29.300135,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 274350000.0,
+     "sharesPrev": 274350000.0,
+     "navPrev": 30.169973,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": -49693938,
+     "shares": 272850000.0,
+     "sharesPrev": 274350000.0,
+     "navPrev": 33.129292,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": -148277240,
+     "shares": 268400000.0,
+     "sharesPrev": 272850000.0,
+     "navPrev": 33.320728,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 268400000.0,
+     "sharesPrev": 268400000.0,
+     "navPrev": 32.583983,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": -128710892,
+     "shares": 264400000.0,
+     "sharesPrev": 268400000.0,
+     "navPrev": 32.177723,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 0,
+     "shares": 264400000.0,
+     "sharesPrev": 264400000.0,
+     "navPrev": 31.413951,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": -7790017,
+     "shares": 264150000.0,
+     "sharesPrev": 264400000.0,
+     "navPrev": 31.160067,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": -46589594,
+     "shares": 262650000.0,
+     "sharesPrev": 264150000.0,
+     "navPrev": 31.059729,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 262650000.0,
+     "sharesPrev": 262650000.0,
+     "navPrev": 30.695809,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": -46875648,
+     "shares": 261150000.0,
+     "sharesPrev": 262650000.0,
+     "navPrev": 31.250432,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": -6035141,
+     "shares": 260950000.0,
+     "sharesPrev": 261150000.0,
+     "navPrev": 30.175703,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": -22698936,
+     "shares": 260200000.0,
+     "sharesPrev": 260950000.0,
+     "navPrev": 30.265248,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": -155238673,
+     "shares": 255000000.0,
+     "sharesPrev": 260200000.0,
+     "navPrev": 29.853591,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": -37239561,
+     "shares": 253700000.0,
+     "sharesPrev": 255000000.0,
+     "navPrev": 28.645816,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": -21604977,
+     "shares": 252950000.0,
+     "sharesPrev": 253700000.0,
+     "navPrev": 28.806636,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": -29616328,
+     "shares": 251950000.0,
+     "sharesPrev": 252950000.0,
+     "navPrev": 29.616328,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": -80027692,
+     "shares": 249250000.0,
+     "sharesPrev": 251950000.0,
+     "navPrev": 29.639886,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": -12062368,
+     "shares": 248850000.0,
+     "sharesPrev": 249250000.0,
+     "navPrev": 30.15592,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 248850000.0,
+     "sharesPrev": 248850000.0,
+     "navPrev": 29.992923,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EWA": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239607&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 43800000.0,
+     "sharesPrev": 43800000.0,
+     "navPrev": 27.313803,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 43800000.0,
+     "sharesPrev": 43800000.0,
+     "navPrev": 27.452777,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 43800000.0,
+     "sharesPrev": 43800000.0,
+     "navPrev": 27.890951,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 43800000.0,
+     "sharesPrev": 43800000.0,
+     "navPrev": 27.931874,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 43800000.0,
+     "sharesPrev": 43800000.0,
+     "navPrev": 28.2403,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 43800000.0,
+     "sharesPrev": 43800000.0,
+     "navPrev": 28.640703,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 0,
+     "shares": 43800000.0,
+     "sharesPrev": 43800000.0,
+     "navPrev": 28.654534,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 43800000.0,
+     "sharesPrev": 43800000.0,
+     "navPrev": 28.680744,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 43800000.0,
+     "sharesPrev": 43800000.0,
+     "navPrev": 28.549259,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 43800000.0,
+     "sharesPrev": 43800000.0,
+     "navPrev": 28.413334,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 5686033,
+     "shares": 44000000.0,
+     "sharesPrev": 43800000.0,
+     "navPrev": 28.430163,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 44000000.0,
+     "sharesPrev": 44000000.0,
+     "navPrev": 27.608901,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 44000000.0,
+     "sharesPrev": 44000000.0,
+     "navPrev": 27.366422,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 44000000.0,
+     "sharesPrev": 44000000.0,
+     "navPrev": 26.746632,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 10399269,
+     "shares": 44400000.0,
+     "sharesPrev": 44000000.0,
+     "navPrev": 25.998173,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 44400000.0,
+     "sharesPrev": 44400000.0,
+     "navPrev": 25.618027,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 44400000.0,
+     "sharesPrev": 44400000.0,
+     "navPrev": 26.004379,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 44400000.0,
+     "sharesPrev": 44400000.0,
+     "navPrev": 26.125044,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 0,
+     "shares": 44400000.0,
+     "sharesPrev": 44400000.0,
+     "navPrev": 26.48731,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 44400000.0,
+     "sharesPrev": 44400000.0,
+     "navPrev": 26.577051,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EWH": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239657&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 21647132,
+     "shares": 59550000.0,
+     "sharesPrev": 58575000.0,
+     "navPrev": 22.202187,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 59550000.0,
+     "sharesPrev": 59550000.0,
+     "navPrev": 22.127557,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 59550000.0,
+     "sharesPrev": 59550000.0,
+     "navPrev": 22.374601,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 59550000.0,
+     "sharesPrev": 59550000.0,
+     "navPrev": 22.38584,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 59550000.0,
+     "sharesPrev": 59550000.0,
+     "navPrev": 22.54807,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 59550000.0,
+     "sharesPrev": 59550000.0,
+     "navPrev": 22.644668,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 0,
+     "shares": 59550000.0,
+     "sharesPrev": 59550000.0,
+     "navPrev": 22.606838,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 59550000.0,
+     "sharesPrev": 59550000.0,
+     "navPrev": 22.52182,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 59550000.0,
+     "sharesPrev": 59550000.0,
+     "navPrev": 22.487298,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 59550000.0,
+     "sharesPrev": 59550000.0,
+     "navPrev": 22.649909,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 59550000.0,
+     "sharesPrev": 59550000.0,
+     "navPrev": 22.712396,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 59550000.0,
+     "sharesPrev": 59550000.0,
+     "navPrev": 22.000456,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 59550000.0,
+     "sharesPrev": 59550000.0,
+     "navPrev": 22.029492,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 14651867,
+     "shares": 60225000.0,
+     "sharesPrev": 59550000.0,
+     "navPrev": 21.70647,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 4774188,
+     "shares": 60450000.0,
+     "sharesPrev": 60225000.0,
+     "navPrev": 21.218615,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 60450000.0,
+     "sharesPrev": 60450000.0,
+     "navPrev": 21.204174,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 60450000.0,
+     "sharesPrev": 60450000.0,
+     "navPrev": 21.323892,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 60450000.0,
+     "sharesPrev": 60450000.0,
+     "navPrev": 21.371126,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 4826191,
+     "shares": 60675000.0,
+     "sharesPrev": 60450000.0,
+     "navPrev": 21.449739,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 9795604,
+     "shares": 61125000.0,
+     "sharesPrev": 60675000.0,
+     "navPrev": 21.768009,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EEM": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239637&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 463950000.0,
+     "sharesPrev": 463950000.0,
+     "navPrev": 56.46215,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 25280090,
+     "shares": 464400000.0,
+     "sharesPrev": 463950000.0,
+     "navPrev": 56.177977,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 464400000.0,
+     "sharesPrev": 464400000.0,
+     "navPrev": 57.987759,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 464400000.0,
+     "sharesPrev": 464400000.0,
+     "navPrev": 59.908258,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 464400000.0,
+     "sharesPrev": 464400000.0,
+     "navPrev": 60.411009,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 464400000.0,
+     "sharesPrev": 464400000.0,
+     "navPrev": 60.01001,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 0,
+     "shares": 464400000.0,
+     "sharesPrev": 464400000.0,
+     "navPrev": 60.519509,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 464400000.0,
+     "sharesPrev": 464400000.0,
+     "navPrev": 59.056577,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 464400000.0,
+     "sharesPrev": 464400000.0,
+     "navPrev": 58.101805,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 464400000.0,
+     "sharesPrev": 464400000.0,
+     "navPrev": 58.417941,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 464400000.0,
+     "sharesPrev": 464400000.0,
+     "navPrev": 58.865459,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 464400000.0,
+     "sharesPrev": 464400000.0,
+     "navPrev": 56.972192,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 464400000.0,
+     "sharesPrev": 464400000.0,
+     "navPrev": 57.37756,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 464400000.0,
+     "sharesPrev": 464400000.0,
+     "navPrev": 56.488385,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 221394408,
+     "shares": 468450000.0,
+     "sharesPrev": 464400000.0,
+     "navPrev": 54.665286,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 468450000.0,
+     "sharesPrev": 468450000.0,
+     "navPrev": 55.891422,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 468450000.0,
+     "sharesPrev": 468450000.0,
+     "navPrev": 57.511996,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 0,
+     "shares": 468450000.0,
+     "sharesPrev": 468450000.0,
+     "navPrev": 57.142828,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 0,
+     "shares": 468450000.0,
+     "sharesPrev": 468450000.0,
+     "navPrev": 57.538858,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 468450000.0,
+     "sharesPrev": 468450000.0,
+     "navPrev": 56.602894,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "EFA": {
+   "issuer": "iShares / BlackRock",
+   "sourceName": "iShares Data Download workbook, \"Historical\" sheet (NAV per Share, Shares Outstanding)",
+   "source": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?portfolioId=239623&component=fundDownload",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 591675330,
+     "shares": 748200000.0,
+     "sharesPrev": 742200000.0,
+     "navPrev": 98.612555,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 748200000.0,
+     "sharesPrev": 748200000.0,
+     "navPrev": 98.873621,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 748200000.0,
+     "sharesPrev": 748200000.0,
+     "navPrev": 100.314733,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 748200000.0,
+     "sharesPrev": 748200000.0,
+     "navPrev": 100.336798,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 748200000.0,
+     "sharesPrev": 748200000.0,
+     "navPrev": 100.870906,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 748200000.0,
+     "sharesPrev": 748200000.0,
+     "navPrev": 101.595545,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 0,
+     "shares": 748200000.0,
+     "sharesPrev": 748200000.0,
+     "navPrev": 101.891936,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 748200000.0,
+     "sharesPrev": 748200000.0,
+     "navPrev": 101.44527,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 0,
+     "shares": 748200000.0,
+     "sharesPrev": 748200000.0,
+     "navPrev": 101.32507,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 748200000.0,
+     "sharesPrev": 748200000.0,
+     "navPrev": 101.288052,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 426643652,
+     "shares": 752400000.0,
+     "sharesPrev": 748200000.0,
+     "navPrev": 101.581822,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 752400000.0,
+     "sharesPrev": 752400000.0,
+     "navPrev": 98.466699,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 752400000.0,
+     "sharesPrev": 752400000.0,
+     "navPrev": 98.42701,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 467436840,
+     "shares": 757200000.0,
+     "sharesPrev": 752400000.0,
+     "navPrev": 97.382675,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 344675218,
+     "shares": 760800000.0,
+     "sharesPrev": 757200000.0,
+     "navPrev": 95.743116,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 760800000.0,
+     "sharesPrev": 760800000.0,
+     "navPrev": 95.502819,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 760800000.0,
+     "sharesPrev": 760800000.0,
+     "navPrev": 97.206579,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 526200786,
+     "shares": 766200000.0,
+     "sharesPrev": 760800000.0,
+     "navPrev": 97.44459,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 0,
+     "shares": 766200000.0,
+     "sharesPrev": 766200000.0,
+     "navPrev": 98.47068,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 766200000.0,
+     "sharesPrev": 766200000.0,
+     "navPrev": 98.82584,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "SPY": {
+   "issuer": "State Street (SSGA)",
+   "sourceName": "SSGA NAV history xlsx (Date, NAV, Shares Outstanding)",
+   "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-spy.xlsx",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": -4814040718,
+     "shares": 1064582116.0,
+     "sharesPrev": 1071282116.0,
+     "navPrev": 718.51354,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 1505080565,
+     "shares": 1066682116.0,
+     "sharesPrev": 1064582116.0,
+     "navPrev": 716.705031,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 1856757915,
+     "shares": 1069232116.0,
+     "sharesPrev": 1066682116.0,
+     "navPrev": 728.140359,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": -5899578239,
+     "shares": 1061182116.0,
+     "sharesPrev": 1069232116.0,
+     "navPrev": 732.866862,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 5319795168,
+     "shares": 1068382116.0,
+     "sharesPrev": 1061182116.0,
+     "navPrev": 738.86044,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 775601334,
+     "shares": 1069432116.0,
+     "sharesPrev": 1068382116.0,
+     "navPrev": 738.667937,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": -4952561000,
+     "shares": 1062732116.0,
+     "sharesPrev": 1069432116.0,
+     "navPrev": 739.188209,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 2768109354,
+     "shares": 1066532116.0,
+     "sharesPrev": 1062732116.0,
+     "navPrev": 728.44983,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": -3749651745,
+     "shares": 1061332116.0,
+     "sharesPrev": 1066532116.0,
+     "navPrev": 721.086874,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": -1666438621,
+     "shares": 1059032116.0,
+     "sharesPrev": 1061332116.0,
+     "navPrev": 724.538531,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": -3442058083,
+     "shares": 1054282116.0,
+     "sharesPrev": 1059032116.0,
+     "navPrev": 724.643807,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": -5347459552,
+     "shares": 1046682116.0,
+     "sharesPrev": 1054282116.0,
+     "navPrev": 703.613099,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": -2751852320,
+     "shares": 1042782116.0,
+     "sharesPrev": 1046682116.0,
+     "navPrev": 705.603159,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 34875057,
+     "shares": 1042832116.0,
+     "sharesPrev": 1042782116.0,
+     "navPrev": 697.501132,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": -1927816044,
+     "shares": 1040032116.0,
+     "sharesPrev": 1042832116.0,
+     "navPrev": 688.50573,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": -5886113016,
+     "shares": 1031582116.0,
+     "sharesPrev": 1040032116.0,
+     "navPrev": 696.581422,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 5031236014,
+     "shares": 1038582116.0,
+     "sharesPrev": 1031582116.0,
+     "navPrev": 718.748002,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 29364904509,
+     "shares": 1078982116.0,
+     "sharesPrev": 1038582116.0,
+     "navPrev": 726.854072,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": -7462931480,
+     "shares": 1068782116.0,
+     "sharesPrev": 1078982116.0,
+     "navPrev": 731.659949,
+     "prevDate": "2026-12-21"
+    }
+   ],
+   "latest": "2026-12-22"
+  },
+  "BIL": {
+   "issuer": "State Street (SSGA)",
+   "sourceName": "SSGA NAV history xlsx (Date, NAV, Shares Outstanding)",
+   "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-bil.xlsx",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 149330142,
+     "shares": 564804503.0,
+     "sharesPrev": 563174503.0,
+     "navPrev": 91.613584,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 366530828,
+     "shares": 568804503.0,
+     "sharesPrev": 564804503.0,
+     "navPrev": 91.632707,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": -226408549,
+     "shares": 566334503.0,
+     "sharesPrev": 568804503.0,
+     "navPrev": 91.66338,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": -368521042,
+     "shares": 562314503.0,
+     "sharesPrev": 566334503.0,
+     "navPrev": 91.671901,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 81330796,
+     "shares": 563204503.0,
+     "sharesPrev": 562314503.0,
+     "navPrev": 91.382917,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 20106497,
+     "shares": 563424503.0,
+     "sharesPrev": 563204503.0,
+     "navPrev": 91.393168,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 105115489,
+     "shares": 564574503.0,
+     "sharesPrev": 563424503.0,
+     "navPrev": 91.404773,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 541294288,
+     "shares": 570494503.0,
+     "sharesPrev": 564574503.0,
+     "navPrev": 91.434846,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": 339258386,
+     "shares": 574204503.0,
+     "sharesPrev": 570494503.0,
+     "navPrev": 91.444309,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 96026465,
+     "shares": 575254503.0,
+     "sharesPrev": 574204503.0,
+     "navPrev": 91.453776,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": -278050761,
+     "shares": 572214503.0,
+     "sharesPrev": 575254503.0,
+     "navPrev": 91.464066,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 75010083,
+     "shares": 573034503.0,
+     "sharesPrev": 572214503.0,
+     "navPrev": 91.475711,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 804335296,
+     "shares": 581824503.0,
+     "sharesPrev": 573034503.0,
+     "navPrev": 91.505722,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 182116016,
+     "shares": 583814503.0,
+     "sharesPrev": 581824503.0,
+     "navPrev": 91.515586,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 351457294,
+     "shares": 587654503.0,
+     "sharesPrev": 583814503.0,
+     "navPrev": 91.525337,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 154694571,
+     "shares": 589344503.0,
+     "sharesPrev": 587654503.0,
+     "navPrev": 91.535249,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 99783054,
+     "shares": 590434503.0,
+     "sharesPrev": 589344503.0,
+     "navPrev": 91.544086,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": -160254761,
+     "shares": 588684503.0,
+     "sharesPrev": 590434503.0,
+     "navPrev": 91.574149,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": -494553681,
+     "shares": 583284503.0,
+     "sharesPrev": 588684503.0,
+     "navPrev": 91.584015,
+     "prevDate": "2026-12-21"
+    }
+   ],
+   "latest": "2026-12-22"
+  },
+  "GLD": {
+   "issuer": "State Street (SSGA)",
+   "sourceName": "SSGA NAV history xlsx (Date, NAV, Shares Outstanding)",
+   "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-gld.xlsx",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 66396560,
+     "shares": 360600000.0,
+     "sharesPrev": 360400000.0,
+     "navPrev": 331.982799,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 360600000.0,
+     "sharesPrev": 360600000.0,
+     "navPrev": 317.577231,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 532768280,
+     "shares": 362200000.0,
+     "sharesPrev": 360600000.0,
+     "navPrev": 332.980175,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": -100404894,
+     "shares": 361900000.0,
+     "sharesPrev": 362200000.0,
+     "navPrev": 334.68298,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": -199625375,
+     "shares": 361300000.0,
+     "sharesPrev": 361900000.0,
+     "navPrev": 332.708959,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 334955182,
+     "shares": 362300000.0,
+     "sharesPrev": 361300000.0,
+     "navPrev": 334.955182,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": 206953454,
+     "shares": 362900000.0,
+     "sharesPrev": 362300000.0,
+     "navPrev": 344.922423,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 362900000.0,
+     "sharesPrev": 362900000.0,
+     "navPrev": 341.303275,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": -173273926,
+     "shares": 362400000.0,
+     "sharesPrev": 362900000.0,
+     "navPrev": 346.547852,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 173473644,
+     "shares": 362900000.0,
+     "sharesPrev": 362400000.0,
+     "navPrev": 346.947289,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 362900000.0,
+     "sharesPrev": 362900000.0,
+     "navPrev": 347.314646,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": -68579634,
+     "shares": 362700000.0,
+     "sharesPrev": 362900000.0,
+     "navPrev": 342.898169,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": -608673278,
+     "shares": 360900000.0,
+     "sharesPrev": 362700000.0,
+     "navPrev": 338.151821,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 360900000.0,
+     "sharesPrev": 360900000.0,
+     "navPrev": 337.247172,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 0,
+     "shares": 360900000.0,
+     "sharesPrev": 360900000.0,
+     "navPrev": 338.521919,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": -399436490,
+     "shares": 359700000.0,
+     "sharesPrev": 360900000.0,
+     "navPrev": 332.863742,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 1676787040,
+     "shares": 364700000.0,
+     "sharesPrev": 359700000.0,
+     "navPrev": 335.357408,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": -166174416,
+     "shares": 364200000.0,
+     "sharesPrev": 364700000.0,
+     "navPrev": 332.348831,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 0,
+     "shares": 364200000.0,
+     "sharesPrev": 364200000.0,
+     "navPrev": 331.481327,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": -99127245,
+     "shares": 363900000.0,
+     "sharesPrev": 364200000.0,
+     "navPrev": 330.424149,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "JNK": {
+   "issuer": "State Street (SSGA)",
+   "sourceName": "SSGA NAV history xlsx (Date, NAV, Shares Outstanding)",
+   "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-jnk.xlsx",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": -183249608,
+     "shares": 66074605.0,
+     "sharesPrev": 68074605.0,
+     "navPrev": 91.624804,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 66074605.0,
+     "sharesPrev": 66074605.0,
+     "navPrev": 91.591295,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 66074605.0,
+     "sharesPrev": 66074605.0,
+     "navPrev": 91.817067,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 66074605.0,
+     "sharesPrev": 66074605.0,
+     "navPrev": 91.983185,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 66074605.0,
+     "sharesPrev": 66074605.0,
+     "navPrev": 91.391032,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 18284532,
+     "shares": 66274605.0,
+     "sharesPrev": 66074605.0,
+     "navPrev": 91.42266,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "flow": -73121433,
+     "shares": 65474605.0,
+     "sharesPrev": 66274605.0,
+     "navPrev": 91.401791,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 54846457,
+     "shares": 66074605.0,
+     "sharesPrev": 65474605.0,
+     "navPrev": 91.410761,
+     "prevDate": "2026-12-04"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": -18257722,
+     "shares": 65874605.0,
+     "sharesPrev": 66074605.0,
+     "navPrev": 91.28861,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": -219113803,
+     "shares": 63474605.0,
+     "sharesPrev": 65874605.0,
+     "navPrev": 91.297418,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 18260462,
+     "shares": 63674605.0,
+     "sharesPrev": 63474605.0,
+     "navPrev": 91.302311,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 63674605.0,
+     "sharesPrev": 63674605.0,
+     "navPrev": 91.085213,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 18219550,
+     "shares": 63874605.0,
+     "sharesPrev": 63674605.0,
+     "navPrev": 91.09775,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": -127485985,
+     "shares": 62474605.0,
+     "sharesPrev": 63874605.0,
+     "navPrev": 91.061418,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 163782972,
+     "shares": 64274605.0,
+     "sharesPrev": 62474605.0,
+     "navPrev": 90.99054,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 127257026,
+     "shares": 65674605.0,
+     "sharesPrev": 64274605.0,
+     "navPrev": 90.897876,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 182309662,
+     "shares": 67674605.0,
+     "sharesPrev": 65674605.0,
+     "navPrev": 91.154831,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": 18279196,
+     "shares": 67874605.0,
+     "sharesPrev": 67674605.0,
+     "navPrev": 91.395981,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": 54946079,
+     "shares": 68474605.0,
+     "sharesPrev": 67874605.0,
+     "navPrev": 91.576798,
+     "prevDate": "2026-12-21"
+    }
+   ],
+   "latest": "2026-12-22"
+  },
+  "KWEB": {
+   "issuer": "KraneShares",
+   "sourceName": "KraneShares daily product overview CSV (NAV, Shares Outstanding)",
+   "source": "https://kraneshares.com/csv/YYYY_MM_DD_product_overview.csv",
+   "status": "ok",
+   "rows": [
+    {
+     "d": "2026-11-25",
+     "flow": 0,
+     "shares": 197900000.0,
+     "sharesPrev": 197900000.0,
+     "navPrev": 21.01,
+     "prevDate": "2026-11-24"
+    },
+    {
+     "d": "2026-11-27",
+     "flow": 0,
+     "shares": 197900000.0,
+     "sharesPrev": 197900000.0,
+     "navPrev": 20.85,
+     "prevDate": "2026-11-25"
+    },
+    {
+     "d": "2026-11-30",
+     "flow": 0,
+     "shares": 197900000.0,
+     "sharesPrev": 197900000.0,
+     "navPrev": 22.0,
+     "prevDate": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "flow": 0,
+     "shares": 197900000.0,
+     "sharesPrev": 197900000.0,
+     "navPrev": 22.11,
+     "prevDate": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "flow": 0,
+     "shares": 197900000.0,
+     "sharesPrev": 197900000.0,
+     "navPrev": 21.79,
+     "prevDate": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "flow": 0,
+     "shares": 197900000.0,
+     "sharesPrev": 197900000.0,
+     "navPrev": 21.7,
+     "prevDate": "2026-12-02"
+    },
+    {
+     "d": "2026-12-07",
+     "flow": 0,
+     "shares": 197900000.0,
+     "sharesPrev": 197900000.0,
+     "navPrev": 21.48,
+     "prevDate": "2026-12-03"
+    },
+    {
+     "d": "2026-12-08",
+     "flow": -5357500,
+     "shares": 197650000.0,
+     "sharesPrev": 197900000.0,
+     "navPrev": 21.43,
+     "prevDate": "2026-12-07"
+    },
+    {
+     "d": "2026-12-09",
+     "flow": 0,
+     "shares": 197650000.0,
+     "sharesPrev": 197650000.0,
+     "navPrev": 21.85,
+     "prevDate": "2026-12-08"
+    },
+    {
+     "d": "2026-12-10",
+     "flow": 0,
+     "shares": 197650000.0,
+     "sharesPrev": 197650000.0,
+     "navPrev": 21.8,
+     "prevDate": "2026-12-09"
+    },
+    {
+     "d": "2026-12-11",
+     "flow": 0,
+     "shares": 197650000.0,
+     "sharesPrev": 197650000.0,
+     "navPrev": 21.9,
+     "prevDate": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "flow": 0,
+     "shares": 197650000.0,
+     "sharesPrev": 197650000.0,
+     "navPrev": 22.23,
+     "prevDate": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "flow": 0,
+     "shares": 197650000.0,
+     "sharesPrev": 197650000.0,
+     "navPrev": 22.32,
+     "prevDate": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "flow": 0,
+     "shares": 197650000.0,
+     "sharesPrev": 197650000.0,
+     "navPrev": 22.1,
+     "prevDate": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "flow": 0,
+     "shares": 197650000.0,
+     "sharesPrev": 197650000.0,
+     "navPrev": 21.85,
+     "prevDate": "2026-12-16"
+    },
+    {
+     "d": "2026-12-18",
+     "flow": 0,
+     "shares": 197650000.0,
+     "sharesPrev": 197650000.0,
+     "navPrev": 21.77,
+     "prevDate": "2026-12-17"
+    },
+    {
+     "d": "2026-12-21",
+     "flow": -6531000,
+     "shares": 197350000.0,
+     "sharesPrev": 197650000.0,
+     "navPrev": 21.77,
+     "prevDate": "2026-12-18"
+    },
+    {
+     "d": "2026-12-22",
+     "flow": -6690000,
+     "shares": 197050000.0,
+     "sharesPrev": 197350000.0,
+     "navPrev": 22.3,
+     "prevDate": "2026-12-21"
+    },
+    {
+     "d": "2026-12-23",
+     "flow": 0,
+     "shares": 197050000.0,
+     "sharesPrev": 197050000.0,
+     "navPrev": 22.03,
+     "prevDate": "2026-12-22"
+    }
+   ],
+   "latest": "2026-12-23"
+  },
+  "QQQ": {
+   "issuer": "Invesco",
+   "status": "unavailable",
+   "reason": "Invesco publishes only the current day shares outstanding, no history, so a daily change cannot be computed from the issuer",
+   "rows": []
+  },
+  "QQQM": {
+   "issuer": "Invesco",
+   "status": "unavailable",
+   "reason": "Invesco publishes only the current day shares outstanding, no history",
+   "rows": []
+  },
+  "VOO": {
+   "issuer": "Vanguard",
+   "status": "unavailable",
+   "reason": "Vanguard publishes no public daily shares-outstanding history",
+   "rows": []
+  },
+  "BND": {
+   "issuer": "Vanguard",
+   "status": "unavailable",
+   "reason": "Vanguard publishes no public daily shares-outstanding history",
+   "rows": []
+  },
+  "BNDX": {
+   "issuer": "Vanguard",
+   "status": "unavailable",
+   "reason": "Vanguard publishes no public daily shares-outstanding history",
+   "rows": []
+  },
+  "EDV": {
+   "issuer": "Vanguard",
+   "status": "unavailable",
+   "reason": "Vanguard publishes no public daily shares-outstanding history",
+   "rows": []
+  },
+  "VGK": {
+   "issuer": "Vanguard",
+   "status": "unavailable",
+   "reason": "Vanguard publishes no public daily shares-outstanding history",
+   "rows": []
+  },
+  "ASHR": {
+   "issuer": "Xtrackers (DWS)",
+   "status": "unavailable",
+   "reason": "Not fetched: no stable public shares-outstanding history file",
+   "rows": []
+  },
+  "TFLO": {
+   "issuer": "iShares",
+   "status": "unavailable",
+   "reason": "Portfolio id not located",
+   "rows": []
+  },
+  "IEUR": {
+   "issuer": "iShares",
+   "status": "unavailable",
+   "reason": "Portfolio id not located",
+   "rows": []
+  },
+  "IEMG": {
+   "issuer": "iShares",
+   "status": "unavailable",
+   "reason": "Portfolio id not located",
+   "rows": []
+  },
+  "KSA": {
+   "issuer": "iShares",
+   "status": "unavailable",
+   "reason": "Portfolio id not located",
+   "rows": []
+  }
+ }
+}

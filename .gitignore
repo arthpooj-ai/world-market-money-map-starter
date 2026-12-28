@@ -1,0 +1,18 @@
+node_modules/
+.next/
+.vercel/
+.env*
+out/
+*.log
+tsconfig.tsbuildinfo
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# downloaded pipeline caches (re-fetched by the scripts)
+pipeline/*.csv
+pipeline/*.html
+pipeline/*.xlsx
+pipeline/*.json.tmp
+pipeline/agg.json

@@ -1,0 +1,2014 @@
+{
+ "builtAtUtc": "2026-12-24T04:36:51+00:00",
+ "latestFlowDate": "2026-12-23",
+ "starts": {
+  "1W": "2026-12-16",
+  "1M": "2026-11-23",
+  "3M": "2026-09-23",
+  "6M": "2026-06-23",
+  "1Y": "2025-12-23",
+  "3Y": "2023-12-23"
+ },
+ "order": [
+  "3Y",
+  "1Y",
+  "6M",
+  "3M",
+  "1M",
+  "1W"
+ ],
+ "cross": [
+  {
+   "id": "stocks",
+   "label": "Stocks (all equity buckets)",
+   "cells": {
+    "3Y": {
+     "flow": 534306674963,
+     "status": "partial"
+    },
+    "1Y": {
+     "flow": 254385801260,
+     "status": "partial"
+    },
+    "6M": {
+     "flow": 182865827492,
+     "status": "partial"
+    },
+    "3M": {
+     "flow": 69376554739,
+     "status": "partial"
+    },
+    "1M": {
+     "flow": 33532028293,
+     "status": "partial"
+    },
+    "1W": {
+     "flow": 63388326305,
+     "status": "partial"
+    }
+   }
+  },
+  {
+   "id": "bonds",
+   "label": "Bonds (bond buckets excl. cash)",
+   "cells": {
+    "3Y": {
+     "flow": 94744755892,
+     "status": "partial"
+    },
+    "1Y": {
+     "flow": 27064059165,
+     "status": "partial"
+    },
+    "6M": {
+     "flow": 27375003222,
+     "status": "partial"
+    },
+    "3M": {
+     "flow": 22220982127,
+     "status": "partial"
+    },
+    "1M": {
+     "flow": 11189153926,
+     "status": "partial"
+    },
+    "1W": {
+     "flow": 2968341889,
+     "status": "partial"
+    }
+   }
+  },
+  {
+   "id": "cash",
+   "label": "Cash / T-bills",
+   "cells": {
+    "3Y": {
+     "flow": 127758680002,
+     "status": "partial"
+    },
+    "1Y": {
+     "flow": 71087622306,
+     "status": "partial"
+    },
+    "6M": {
+     "flow": 38298836803,
+     "status": "partial"
+    },
+    "3M": {
+     "flow": 20741293126,
+     "status": "partial"
+    },
+    "1M": {
+     "flow": 8217911669,
+     "status": "partial"
+    },
+    "1W": {
+     "flow": 708148585,
+     "status": "partial"
+    }
+   }
+  }
+ ],
+ "groups": {
+  "equity": {
+   "name": "Equity buckets",
+   "rows": [
+    {
+     "id": "us_large",
+     "label": "US large cap (SPY, IVV)",
+     "cells": {
+      "3Y": {
+       "flow": 289107642583,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 83553133938,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": 43062926428,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": 46537769874,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": 16401692067,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": 59948845501,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "us_tech",
+     "label": "US tech / growth (QQQ, QQQM)",
+     "cells": {
+      "3Y": {
+       "flow": 180592368606,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 137711540206,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": 124751016368,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": 15099371864,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": 10192296328,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": 3290433642,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "us_dow",
+     "label": "US Dow / value (DIA)",
+     "cells": {
+      "3Y": {
+       "flow": 2638568415,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": -110675182,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": 3090949749,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": 1299775667,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": 1022979510,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": -124466232,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "dev_exus",
+     "label": "Developed ex-US (EFA)",
+     "cells": {
+      "3Y": {
+       "flow": 8403664170,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 3372636780,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": 1978105897,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": 2668356666,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": 2356631826,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": 526200786,
+       "status": "ok"
+      }
+     }
+    },
+    {
+     "id": "europe",
+     "label": "Europe (EZU)",
+     "cells": {
+      "3Y": {
+       "flow": -210628405,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 90194653,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": 15462784,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": -113639755,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": 0,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": 0,
+       "status": "ok"
+      }
+     }
+    },
+    {
+     "id": "japan",
+     "label": "Japan (EWJ)",
+     "cells": {
+      "3Y": {
+       "flow": 3997008537,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 5643732780,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": 1041071720,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": 1213372606,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": -663831002,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": -107325721,
+       "status": "ok"
+      }
+     }
+    },
+    {
+     "id": "uk",
+     "label": "UK (EWU)",
+     "cells": {
+      "3Y": {
+       "flow": 142578393,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 816653341,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": 133655305,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": 238858283,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": 268644845,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": 0,
+       "status": "ok"
+      }
+     }
+    },
+    {
+     "id": "em",
+     "label": "Emerging markets (EEM, IEMG)",
+     "cells": {
+      "3Y": {
+       "flow": 40630666252,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 21567351457,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": 7373489919,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": 2692000002,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": 3664751296,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": 0,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "china",
+     "label": "China (MCHI, FXI, KWEB)",
+     "cells": {
+      "3Y": {
+       "flow": -2657308441,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": -4099820362,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": -2285453732,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": -496251955,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": -319322636,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": -354441934,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "india",
+     "label": "India (INDA)",
+     "cells": {
+      "3Y": {
+       "flow": 536227692,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": -1363761636,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": 422929270,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": 1046329367,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": 450377694,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": 26361973,
+       "status": "ok"
+      }
+     }
+    },
+    {
+     "id": "korea",
+     "label": "Korea (EWY)",
+     "cells": {
+      "3Y": {
+       "flow": 10489763321,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 8432674169,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": 4197862417,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": 600444816,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": 372171958,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": 19256552,
+       "status": "ok"
+      }
+     }
+    },
+    {
+     "id": "taiwan",
+     "label": "Taiwan (EWT)",
+     "cells": {
+      "3Y": {
+       "flow": 636123840,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": -1227858884,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": -916188633,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": -1409832696,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": -214363593,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": 163461738,
+       "status": "ok"
+      }
+     }
+    }
+   ],
+   "tops": {
+    "3Y": {
+     "in": [
+      {
+       "id": "us_large",
+       "label": "US large cap (SPY, IVV)",
+       "flow": 289107642583,
+       "status": "partial"
+      },
+      {
+       "id": "us_tech",
+       "label": "US tech / growth (QQQ, QQQM)",
+       "flow": 180592368606,
+       "status": "partial"
+      },
+      {
+       "id": "em",
+       "label": "Emerging markets (EEM, IEMG)",
+       "flow": 40630666252,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "china",
+       "label": "China (MCHI, FXI, KWEB)",
+       "flow": -2657308441,
+       "status": "partial"
+      },
+      {
+       "id": "europe",
+       "label": "Europe (EZU)",
+       "flow": -210628405,
+       "status": "partial"
+      }
+     ]
+    },
+    "1Y": {
+     "in": [
+      {
+       "id": "us_tech",
+       "label": "US tech / growth (QQQ, QQQM)",
+       "flow": 137711540206,
+       "status": "partial"
+      },
+      {
+       "id": "us_large",
+       "label": "US large cap (SPY, IVV)",
+       "flow": 83553133938,
+       "status": "partial"
+      },
+      {
+       "id": "em",
+       "label": "Emerging markets (EEM, IEMG)",
+       "flow": 21567351457,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "china",
+       "label": "China (MCHI, FXI, KWEB)",
+       "flow": -4099820362,
+       "status": "partial"
+      },
+      {
+       "id": "india",
+       "label": "India (INDA)",
+       "flow": -1363761636,
+       "status": "ok"
+      },
+      {
+       "id": "taiwan",
+       "label": "Taiwan (EWT)",
+       "flow": -1227858884,
+       "status": "ok"
+      }
+     ]
+    },
+    "6M": {
+     "in": [
+      {
+       "id": "us_tech",
+       "label": "US tech / growth (QQQ, QQQM)",
+       "flow": 124751016368,
+       "status": "partial"
+      },
+      {
+       "id": "us_large",
+       "label": "US large cap (SPY, IVV)",
+       "flow": 43062926428,
+       "status": "partial"
+      },
+      {
+       "id": "em",
+       "label": "Emerging markets (EEM, IEMG)",
+       "flow": 7373489919,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "china",
+       "label": "China (MCHI, FXI, KWEB)",
+       "flow": -2285453732,
+       "status": "partial"
+      },
+      {
+       "id": "taiwan",
+       "label": "Taiwan (EWT)",
+       "flow": -916188633,
+       "status": "ok"
+      }
+     ]
+    },
+    "3M": {
+     "in": [
+      {
+       "id": "us_large",
+       "label": "US large cap (SPY, IVV)",
+       "flow": 46537769874,
+       "status": "partial"
+      },
+      {
+       "id": "us_tech",
+       "label": "US tech / growth (QQQ, QQQM)",
+       "flow": 15099371864,
+       "status": "partial"
+      },
+      {
+       "id": "em",
+       "label": "Emerging markets (EEM, IEMG)",
+       "flow": 2692000002,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "taiwan",
+       "label": "Taiwan (EWT)",
+       "flow": -1409832696,
+       "status": "ok"
+      },
+      {
+       "id": "china",
+       "label": "China (MCHI, FXI, KWEB)",
+       "flow": -496251955,
+       "status": "partial"
+      },
+      {
+       "id": "europe",
+       "label": "Europe (EZU)",
+       "flow": -113639755,
+       "status": "ok"
+      }
+     ]
+    },
+    "1M": {
+     "in": [
+      {
+       "id": "us_large",
+       "label": "US large cap (SPY, IVV)",
+       "flow": 16401692067,
+       "status": "partial"
+      },
+      {
+       "id": "us_tech",
+       "label": "US tech / growth (QQQ, QQQM)",
+       "flow": 10192296328,
+       "status": "partial"
+      },
+      {
+       "id": "em",
+       "label": "Emerging markets (EEM, IEMG)",
+       "flow": 3664751296,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "japan",
+       "label": "Japan (EWJ)",
+       "flow": -663831002,
+       "status": "ok"
+      },
+      {
+       "id": "china",
+       "label": "China (MCHI, FXI, KWEB)",
+       "flow": -319322636,
+       "status": "partial"
+      },
+      {
+       "id": "taiwan",
+       "label": "Taiwan (EWT)",
+       "flow": -214363593,
+       "status": "ok"
+      }
+     ]
+    },
+    "1W": {
+     "in": [
+      {
+       "id": "us_large",
+       "label": "US large cap (SPY, IVV)",
+       "flow": 59948845501,
+       "status": "partial"
+      },
+      {
+       "id": "us_tech",
+       "label": "US tech / growth (QQQ, QQQM)",
+       "flow": 3290433642,
+       "status": "partial"
+      },
+      {
+       "id": "dev_exus",
+       "label": "Developed ex-US (EFA)",
+       "flow": 526200786,
+       "status": "ok"
+      }
+     ],
+     "out": [
+      {
+       "id": "china",
+       "label": "China (MCHI, FXI, KWEB)",
+       "flow": -354441934,
+       "status": "partial"
+      },
+      {
+       "id": "us_dow",
+       "label": "US Dow / value (DIA)",
+       "flow": -124466232,
+       "status": "partial"
+      },
+      {
+       "id": "japan",
+       "label": "Japan (EWJ)",
+       "flow": -107325721,
+       "status": "ok"
+      }
+     ]
+    }
+   }
+  },
+  "sectors": {
+   "name": "US sector buckets",
+   "rows": [
+    {
+     "id": "XLK",
+     "label": "Technology (XLK)",
+     "cells": {
+      "3Y": {
+       "flow": 11792724019,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 6609566215,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": 5657571794,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": 5624557368,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": 1463113165,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": -55474786,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "XLF",
+     "label": "Financials (XLF)",
+     "cells": {
+      "3Y": {
+       "flow": -257314930,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": -3237751155,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": -2213591658,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": -2136545135,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": -1139658848,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": -302402508,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "XLE",
+     "label": "Energy (XLE)",
+     "cells": {
+      "3Y": {
+       "flow": -11350022923,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 1199518004,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": -2892412644,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": -1275758330,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": -313503183,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": 44153597,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "XLV",
+     "label": "Health care (XLV)",
+     "cells": {
+      "3Y": {
+       "flow": -2749349636,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 579444666,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": 1096466878,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": 579888897,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": -270176261,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": 579459149,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "XLI",
+     "label": "Industrials (XLI)",
+     "cells": {
+      "3Y": {
+       "flow": 6794642686,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 2605701154,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": -268398945,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": 249740324,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": -5559651,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": -20846522,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "XLY",
+     "label": "Consumer discretionary (XLY)",
+     "cells": {
+      "3Y": {
+       "flow": -1052103196,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": -499870034,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": 416307075,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": -143524275,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": 391825362,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": 640561614,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "XLP",
+     "label": "Consumer staples (XLP)",
+     "cells": {
+      "3Y": {
+       "flow": -3017406723,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": -613918437,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": 1277370008,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": 856476286,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": 1039143361,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": 681660436,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "XLU",
+     "label": "Utilities (XLU)",
+     "cells": {
+      "3Y": {
+       "flow": 3887907724,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 600886875,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": 592554305,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": -132472193,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": -528548083,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": -186791576,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "XLB",
+     "label": "Materials (XLB)",
+     "cells": {
+      "3Y": {
+       "flow": 1701523232,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 1943499191,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": -130422058,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": -185015894,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": -40944255,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": 126178868,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "XLRE",
+     "label": "Real estate (XLRE)",
+     "cells": {
+      "3Y": {
+       "flow": 2685613865,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 397540964,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": 522986119,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": 449276320,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": 314530464,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": 190040673,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "XLC",
+     "label": "Communication services (XLC)",
+     "cells": {
+      "3Y": {
+       "flow": -449770136,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": -2350259633,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": -186859102,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": 484421860,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": 88521365,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": 606874749,
+       "status": "partial"
+      }
+     }
+    }
+   ],
+   "tops": {
+    "3Y": {
+     "in": [
+      {
+       "id": "XLK",
+       "label": "Technology (XLK)",
+       "flow": 11792724019,
+       "status": "partial"
+      },
+      {
+       "id": "XLI",
+       "label": "Industrials (XLI)",
+       "flow": 6794642686,
+       "status": "partial"
+      },
+      {
+       "id": "XLU",
+       "label": "Utilities (XLU)",
+       "flow": 3887907724,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "XLE",
+       "label": "Energy (XLE)",
+       "flow": -11350022923,
+       "status": "partial"
+      },
+      {
+       "id": "XLP",
+       "label": "Consumer staples (XLP)",
+       "flow": -3017406723,
+       "status": "partial"
+      },
+      {
+       "id": "XLV",
+       "label": "Health care (XLV)",
+       "flow": -2749349636,
+       "status": "partial"
+      }
+     ]
+    },
+    "1Y": {
+     "in": [
+      {
+       "id": "XLK",
+       "label": "Technology (XLK)",
+       "flow": 6609566215,
+       "status": "partial"
+      },
+      {
+       "id": "XLI",
+       "label": "Industrials (XLI)",
+       "flow": 2605701154,
+       "status": "partial"
+      },
+      {
+       "id": "XLB",
+       "label": "Materials (XLB)",
+       "flow": 1943499191,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "XLF",
+       "label": "Financials (XLF)",
+       "flow": -3237751155,
+       "status": "partial"
+      },
+      {
+       "id": "XLC",
+       "label": "Communication services (XLC)",
+       "flow": -2350259633,
+       "status": "partial"
+      },
+      {
+       "id": "XLP",
+       "label": "Consumer staples (XLP)",
+       "flow": -613918437,
+       "status": "partial"
+      }
+     ]
+    },
+    "6M": {
+     "in": [
+      {
+       "id": "XLK",
+       "label": "Technology (XLK)",
+       "flow": 5657571794,
+       "status": "partial"
+      },
+      {
+       "id": "XLP",
+       "label": "Consumer staples (XLP)",
+       "flow": 1277370008,
+       "status": "partial"
+      },
+      {
+       "id": "XLV",
+       "label": "Health care (XLV)",
+       "flow": 1096466878,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "XLE",
+       "label": "Energy (XLE)",
+       "flow": -2892412644,
+       "status": "partial"
+      },
+      {
+       "id": "XLF",
+       "label": "Financials (XLF)",
+       "flow": -2213591658,
+       "status": "partial"
+      },
+      {
+       "id": "XLI",
+       "label": "Industrials (XLI)",
+       "flow": -268398945,
+       "status": "partial"
+      }
+     ]
+    },
+    "3M": {
+     "in": [
+      {
+       "id": "XLK",
+       "label": "Technology (XLK)",
+       "flow": 5624557368,
+       "status": "partial"
+      },
+      {
+       "id": "XLP",
+       "label": "Consumer staples (XLP)",
+       "flow": 856476286,
+       "status": "partial"
+      },
+      {
+       "id": "XLV",
+       "label": "Health care (XLV)",
+       "flow": 579888897,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "XLF",
+       "label": "Financials (XLF)",
+       "flow": -2136545135,
+       "status": "partial"
+      },
+      {
+       "id": "XLE",
+       "label": "Energy (XLE)",
+       "flow": -1275758330,
+       "status": "partial"
+      },
+      {
+       "id": "XLB",
+       "label": "Materials (XLB)",
+       "flow": -185015894,
+       "status": "partial"
+      }
+     ]
+    },
+    "1M": {
+     "in": [
+      {
+       "id": "XLK",
+       "label": "Technology (XLK)",
+       "flow": 1463113165,
+       "status": "partial"
+      },
+      {
+       "id": "XLP",
+       "label": "Consumer staples (XLP)",
+       "flow": 1039143361,
+       "status": "partial"
+      },
+      {
+       "id": "XLY",
+       "label": "Consumer discretionary (XLY)",
+       "flow": 391825362,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "XLF",
+       "label": "Financials (XLF)",
+       "flow": -1139658848,
+       "status": "partial"
+      },
+      {
+       "id": "XLU",
+       "label": "Utilities (XLU)",
+       "flow": -528548083,
+       "status": "partial"
+      },
+      {
+       "id": "XLE",
+       "label": "Energy (XLE)",
+       "flow": -313503183,
+       "status": "partial"
+      }
+     ]
+    },
+    "1W": {
+     "in": [
+      {
+       "id": "XLP",
+       "label": "Consumer staples (XLP)",
+       "flow": 681660436,
+       "status": "partial"
+      },
+      {
+       "id": "XLY",
+       "label": "Consumer discretionary (XLY)",
+       "flow": 640561614,
+       "status": "partial"
+      },
+      {
+       "id": "XLC",
+       "label": "Communication services (XLC)",
+       "flow": 606874749,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "XLF",
+       "label": "Financials (XLF)",
+       "flow": -302402508,
+       "status": "partial"
+      },
+      {
+       "id": "XLU",
+       "label": "Utilities (XLU)",
+       "flow": -186791576,
+       "status": "partial"
+      },
+      {
+       "id": "XLK",
+       "label": "Technology (XLK)",
+       "flow": -55474786,
+       "status": "partial"
+      }
+     ]
+    }
+   }
+  },
+  "bond": {
+   "name": "Bond buckets",
+   "rows": [
+    {
+     "id": "cash",
+     "label": "Cash / T-bills (BIL, SGOV, SHV)",
+     "cells": {
+      "3Y": {
+       "flow": 127758680002,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 71087622306,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": 38298836803,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": 20741293126,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": 8217911669,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": 708148585,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "short_tsy",
+     "label": "Short Treasuries (SHY)",
+     "cells": {
+      "3Y": {
+       "flow": 67800571,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 3105560069,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": 1278882780,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": -28001783,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": -330988118,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": -332379433,
+       "status": "ok"
+      }
+     }
+    },
+    {
+     "id": "int_tsy",
+     "label": "Intermediate Treasuries (IEF)",
+     "cells": {
+      "3Y": {
+       "flow": 18802611027,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 2141401204,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": -518305800,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": 3204958049,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": 1926054875,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": -782222525,
+       "status": "ok"
+      }
+     }
+    },
+    {
+     "id": "long_tsy",
+     "label": "Long Treasuries (TLT)",
+     "cells": {
+      "3Y": {
+       "flow": 12703585670,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 8611405077,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": 15089884364,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": 7849114449,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": 5182822149,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": 2059725106,
+       "status": "ok"
+      }
+     }
+    },
+    {
+     "id": "agg",
+     "label": "US aggregate (AGG)",
+     "cells": {
+      "3Y": {
+       "flow": 46306063847,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 10689828464,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": 5597571726,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": 2434667431,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": 1219804410,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": 536146822,
+       "status": "ok"
+      }
+     }
+    },
+    {
+     "id": "ig",
+     "label": "IG corporate (LQD)",
+     "cells": {
+      "3Y": {
+       "flow": 16340454129,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 6689851650,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": 5121898278,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": 7370264965,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": 2268534351,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": 671673001,
+       "status": "ok"
+      }
+     }
+    },
+    {
+     "id": "hy",
+     "label": "High yield (HYG, JNK)",
+     "cells": {
+      "3Y": {
+       "flow": 5924892157,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": -1233840853,
+       "status": "partial"
+      },
+      "6M": {
+       "flow": 2653929214,
+       "status": "partial"
+      },
+      "3M": {
+       "flow": 3637379162,
+       "status": "partial"
+      },
+      "1M": {
+       "flow": 2341307877,
+       "status": "partial"
+      },
+      "1W": {
+       "flow": 1323503991,
+       "status": "partial"
+      }
+     }
+    },
+    {
+     "id": "tips",
+     "label": "TIPS (TIP)",
+     "cells": {
+      "3Y": {
+       "flow": -5430328725,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": 875280628,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": -127739736,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": -436839795,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": -80290489,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": 21199222,
+       "status": "ok"
+      }
+     }
+    },
+    {
+     "id": "intl_em",
+     "label": "International / EM bonds (EMB, IGOV)",
+     "cells": {
+      "3Y": {
+       "flow": 29677216,
+       "status": "partial"
+      },
+      "1Y": {
+       "flow": -3815427074,
+       "status": "ok"
+      },
+      "6M": {
+       "flow": -1721117604,
+       "status": "ok"
+      },
+      "3M": {
+       "flow": -1810560351,
+       "status": "ok"
+      },
+      "1M": {
+       "flow": -1338091129,
+       "status": "ok"
+      },
+      "1W": {
+       "flow": -529304295,
+       "status": "ok"
+      }
+     }
+    }
+   ],
+   "tops": {
+    "3Y": {
+     "in": [
+      {
+       "id": "cash",
+       "label": "Cash / T-bills (BIL, SGOV, SHV)",
+       "flow": 127758680002,
+       "status": "partial"
+      },
+      {
+       "id": "agg",
+       "label": "US aggregate (AGG)",
+       "flow": 46306063847,
+       "status": "partial"
+      },
+      {
+       "id": "int_tsy",
+       "label": "Intermediate Treasuries (IEF)",
+       "flow": 18802611027,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "tips",
+       "label": "TIPS (TIP)",
+       "flow": -5430328725,
+       "status": "partial"
+      }
+     ]
+    },
+    "1Y": {
+     "in": [
+      {
+       "id": "cash",
+       "label": "Cash / T-bills (BIL, SGOV, SHV)",
+       "flow": 71087622306,
+       "status": "partial"
+      },
+      {
+       "id": "agg",
+       "label": "US aggregate (AGG)",
+       "flow": 10689828464,
+       "status": "ok"
+      },
+      {
+       "id": "long_tsy",
+       "label": "Long Treasuries (TLT)",
+       "flow": 8611405077,
+       "status": "ok"
+      }
+     ],
+     "out": [
+      {
+       "id": "intl_em",
+       "label": "International / EM bonds (EMB, IGOV)",
+       "flow": -3815427074,
+       "status": "ok"
+      },
+      {
+       "id": "hy",
+       "label": "High yield (HYG, JNK)",
+       "flow": -1233840853,
+       "status": "partial"
+      }
+     ]
+    },
+    "6M": {
+     "in": [
+      {
+       "id": "cash",
+       "label": "Cash / T-bills (BIL, SGOV, SHV)",
+       "flow": 38298836803,
+       "status": "partial"
+      },
+      {
+       "id": "long_tsy",
+       "label": "Long Treasuries (TLT)",
+       "flow": 15089884364,
+       "status": "ok"
+      },
+      {
+       "id": "agg",
+       "label": "US aggregate (AGG)",
+       "flow": 5597571726,
+       "status": "ok"
+      }
+     ],
+     "out": [
+      {
+       "id": "intl_em",
+       "label": "International / EM bonds (EMB, IGOV)",
+       "flow": -1721117604,
+       "status": "ok"
+      },
+      {
+       "id": "int_tsy",
+       "label": "Intermediate Treasuries (IEF)",
+       "flow": -518305800,
+       "status": "ok"
+      },
+      {
+       "id": "tips",
+       "label": "TIPS (TIP)",
+       "flow": -127739736,
+       "status": "ok"
+      }
+     ]
+    },
+    "3M": {
+     "in": [
+      {
+       "id": "cash",
+       "label": "Cash / T-bills (BIL, SGOV, SHV)",
+       "flow": 20741293126,
+       "status": "partial"
+      },
+      {
+       "id": "long_tsy",
+       "label": "Long Treasuries (TLT)",
+       "flow": 7849114449,
+       "status": "ok"
+      },
+      {
+       "id": "ig",
+       "label": "IG corporate (LQD)",
+       "flow": 7370264965,
+       "status": "ok"
+      }
+     ],
+     "out": [
+      {
+       "id": "intl_em",
+       "label": "International / EM bonds (EMB, IGOV)",
+       "flow": -1810560351,
+       "status": "ok"
+      },
+      {
+       "id": "tips",
+       "label": "TIPS (TIP)",
+       "flow": -436839795,
+       "status": "ok"
+      },
+      {
+       "id": "short_tsy",
+       "label": "Short Treasuries (SHY)",
+       "flow": -28001783,
+       "status": "ok"
+      }
+     ]
+    },
+    "1M": {
+     "in": [
+      {
+       "id": "cash",
+       "label": "Cash / T-bills (BIL, SGOV, SHV)",
+       "flow": 8217911669,
+       "status": "partial"
+      },
+      {
+       "id": "long_tsy",
+       "label": "Long Treasuries (TLT)",
+       "flow": 5182822149,
+       "status": "ok"
+      },
+      {
+       "id": "hy",
+       "label": "High yield (HYG, JNK)",
+       "flow": 2341307877,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "intl_em",
+       "label": "International / EM bonds (EMB, IGOV)",
+       "flow": -1338091129,
+       "status": "ok"
+      },
+      {
+       "id": "short_tsy",
+       "label": "Short Treasuries (SHY)",
+       "flow": -330988118,
+       "status": "ok"
+      },
+      {
+       "id": "tips",
+       "label": "TIPS (TIP)",
+       "flow": -80290489,
+       "status": "ok"
+      }
+     ]
+    },
+    "1W": {
+     "in": [
+      {
+       "id": "long_tsy",
+       "label": "Long Treasuries (TLT)",
+       "flow": 2059725106,
+       "status": "ok"
+      },
+      {
+       "id": "hy",
+       "label": "High yield (HYG, JNK)",
+       "flow": 1323503991,
+       "status": "partial"
+      },
+      {
+       "id": "cash",
+       "label": "Cash / T-bills (BIL, SGOV, SHV)",
+       "flow": 708148585,
+       "status": "partial"
+      }
+     ],
+     "out": [
+      {
+       "id": "int_tsy",
+       "label": "Intermediate Treasuries (IEF)",
+       "flow": -782222525,
+       "status": "ok"
+      },
+      {
+       "id": "intl_em",
+       "label": "International / EM bonds (EMB, IGOV)",
+       "flow": -529304295,
+       "status": "ok"
+      },
+      {
+       "id": "short_tsy",
+       "label": "Short Treasuries (SHY)",
+       "flow": -332379433,
+       "status": "ok"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "crossTops": {
+  "3Y": {
+   "in": [
+    {
+     "id": "stocks",
+     "label": "Stocks (all equity buckets)",
+     "flow": 534306674963,
+     "status": "partial"
+    },
+    {
+     "id": "cash",
+     "label": "Cash / T-bills",
+     "flow": 127758680002,
+     "status": "partial"
+    },
+    {
+     "id": "bonds",
+     "label": "Bonds (bond buckets excl. cash)",
+     "flow": 94744755892,
+     "status": "partial"
+    }
+   ],
+   "out": []
+  },
+  "1Y": {
+   "in": [
+    {
+     "id": "stocks",
+     "label": "Stocks (all equity buckets)",
+     "flow": 254385801260,
+     "status": "partial"
+    },
+    {
+     "id": "cash",
+     "label": "Cash / T-bills",
+     "flow": 71087622306,
+     "status": "partial"
+    },
+    {
+     "id": "bonds",
+     "label": "Bonds (bond buckets excl. cash)",
+     "flow": 27064059165,
+     "status": "partial"
+    }
+   ],
+   "out": []
+  },
+  "6M": {
+   "in": [
+    {
+     "id": "stocks",
+     "label": "Stocks (all equity buckets)",
+     "flow": 182865827492,
+     "status": "partial"
+    },
+    {
+     "id": "cash",
+     "label": "Cash / T-bills",
+     "flow": 38298836803,
+     "status": "partial"
+    },
+    {
+     "id": "bonds",
+     "label": "Bonds (bond buckets excl. cash)",
+     "flow": 27375003222,
+     "status": "partial"
+    }
+   ],
+   "out": []
+  },
+  "3M": {
+   "in": [
+    {
+     "id": "stocks",
+     "label": "Stocks (all equity buckets)",
+     "flow": 69376554739,
+     "status": "partial"
+    },
+    {
+     "id": "bonds",
+     "label": "Bonds (bond buckets excl. cash)",
+     "flow": 22220982127,
+     "status": "partial"
+    },
+    {
+     "id": "cash",
+     "label": "Cash / T-bills",
+     "flow": 20741293126,
+     "status": "partial"
+    }
+   ],
+   "out": []
+  },
+  "1M": {
+   "in": [
+    {
+     "id": "stocks",
+     "label": "Stocks (all equity buckets)",
+     "flow": 33532028293,
+     "status": "partial"
+    },
+    {
+     "id": "bonds",
+     "label": "Bonds (bond buckets excl. cash)",
+     "flow": 11189153926,
+     "status": "partial"
+    },
+    {
+     "id": "cash",
+     "label": "Cash / T-bills",
+     "flow": 8217911669,
+     "status": "partial"
+    }
+   ],
+   "out": []
+  },
+  "1W": {
+   "in": [
+    {
+     "id": "stocks",
+     "label": "Stocks (all equity buckets)",
+     "flow": 63388326305,
+     "status": "partial"
+    },
+    {
+     "id": "bonds",
+     "label": "Bonds (bond buckets excl. cash)",
+     "flow": 2968341889,
+     "status": "partial"
+    },
+    {
+     "id": "cash",
+     "label": "Cash / T-bills",
+     "flow": 708148585,
+     "status": "partial"
+    }
+   ],
+   "out": []
+  }
+ },
+ "llm": {
+  "provider": "Groq",
+  "model": "openai/gpt-oss-120b",
+  "generatedAtUtc": "2026-12-24T04:36:51+00:00",
+  "generatedAtIST": "24 Dec 2026, 10:06 IST",
+  "calls": 1,
+  "groundingCheck": "passed",
+  "ungroundedFigures": [],
+  "output": {
+   "overall": {
+    "trend_summary": "Across all windows stocks consistently attracted the largest inflows, with +$534.31B over three years, +$254.39B over the past year, +$182.87B over six months, +$69.38B over three months, +$33.53B over one month and +$63.39B in the latest week. Bonds also saw positive flows but at much smaller magnitudes, ranging from +$94.74B to +$2.97B. Cash/T\u2011bill ETFs recorded steady inflows as well, from +$127.76B to +$708M. No outflows appear in the cross\u2011market totals at any horizon. The pattern shows continued preference for equity exposure over bonds and cash.",
+    "conclusion": "Right now money is flowing into stocks, with modest inflows into bonds and cash."
+   },
+   "equity": {
+    "trend_summary": "Over the three\u2011year window US large\u2011cap ETFs led inflows (+$289.11B) while China ETFs posted the biggest outflow (\u2011$2.66B). In the most recent year US tech/growth ETFs captured the top inflow (+$137.71B) and China again recorded the largest outflow (\u2011$4.10B). The six\u2011month period saw US tech/growth still dominant (+$124.75B) and China the leading outflow (\u2011$2.29B). In the last three months US large\u2011cap ETFs were the biggest inflow (+$46.54B) and Taiwan ETFs the biggest outflow (\u2011$1.41B), while the past month kept US large\u2011cap ahead (+$16.40B) and Japan the largest outflow (\u2011$664M). In the latest week US large\u2011cap ETFs saw the strongest inflow (+$59.95B) and China the biggest outflow (\u2011$354M).",
+    "conclusion": "Money is currently flowing into US large\u2011cap ETFs, with China experiencing the most recent outflow."
+   },
+   "sectors": {
+    "trend_summary": "Across the three\u2011year span Technology sector ETFs received the largest inflow (+$11.79B) and Energy the biggest outflow (\u2011$11.35B). In the past year Technology remained top inflow (+$6.61B) while Financials posted the largest outflow (\u2011$3.24B). Over six months Technology again led inflows (+$5.66B) and Energy the biggest outflow (\u2011$2.89B). In the three\u2011month window Technology continued to dominate inflows (+$5.62B) and Financials the largest outflow (\u2011$2.14B), while the one\u2011month period saw Technology as the top inflow (+$1.46B) and Financials as the biggest outflow (\u2011$1.14B). In the latest week Consumer staples recorded the strongest inflow (+$682M) and Financials the largest outflow (\u2011$302M).",
+    "conclusion": "Currently the sector receiving the most inflow is Consumer staples, while Financials are seeing the most outflow."
+   },
+   "bond": {
+    "trend_summary": "Over three years cash/T\u2011bill ETFs attracted the biggest inflow (+$127.76B) and TIPS the only outflow (\u2011$5.43B). In the past year cash again led inflows (+$71.09B) with International/EM bonds posting the largest outflow (\u2011$3.82B). The six\u2011month window saw cash as top inflow (+$38.30B) and International/EM bonds the biggest outflow (\u2011$1.72B). In the three\u2011month period cash remained the largest inflow (+$20.74B) and International/EM bonds the biggest outflow (\u2011$1.81B), while the one\u2011month window kept cash ahead (+$8.22B) and International/EM bonds the leading outflow (\u2011$1.34B). In the latest week Long Treasuries recorded the strongest inflow (+$2.06B) and Intermediate Treasuries the largest outflow (\u2011$782M).",
+    "conclusion": "Right now inflows are concentrated in Long Treasuries, with Intermediate Treasuries experiencing the most recent outflow."
+   }
+  }
+ },
+ "fundsBehindEnd": [
+  "BIL",
+  "DIA",
+  "IEMG",
+  "JNK",
+  "KWEB",
+  "QQQ",
+  "QQQM",
+  "SPY",
+  "XLB",
+  "XLC",
+  "XLE",
+  "XLF",
+  "XLI",
+  "XLK",
+  "XLP",
+  "XLRE",
+  "XLU",
+  "XLV",
+  "XLY"
+ ],
+ "sources": {
+  "etfiq": "https://etfiq.com/data/flows/funds/{ticker}.json",
+  "issuer": "iShares Data Download / SSGA navhist: flow = (shares_T - shares_prev) x NAV_prev",
+  "aum": "Yahoo Finance totalAssets (yfinance)"
+ }
+}

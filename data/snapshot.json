@@ -1,0 +1,2333 @@
+{
+ "generated_utc": "2026-12-12T04:21:53+00:00",
+ "wfe_month": "Oct'26",
+ "wfe_as_of": "2026-10-30",
+ "sources": {
+  "wfe": "https://focus.world-exchanges.org/issue/december-2026/market-statistics",
+  "lse": "https://docs.londonstockexchange.com/reports/main-market/Main%20Market%20factsheet%20October%202026.xlsx",
+  "nasdaq_screener": "https://www.nasdaq.com/market-activity/stocks/screener",
+  "sp500": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+  "ndx": "https://api.nasdaq.com/api/quote/list-type/nasdaq100",
+  "fred_gdp": "https://fred.stlouisfed.org/series/GDP",
+  "imf": "https://www.imf.org/external/datamapper/NGDPD@WEO",
+  "yahoo": "https://finance.yahoo.com"
+ },
+ "lse": {
+  "uk_gbp_m": 3092744.892761,
+  "international_gbp_m": 1059327.987411,
+  "gbpusd": 1.3378641605377197,
+  "uk_usd_m": 4137672.5
+ },
+ "slices": [
+  {
+   "id": "us_overlap",
+   "label": "US - Overlap (S&P 500 and Nasdaq)",
+   "country": "United States",
+   "source": "us",
+   "bucket": "overlap",
+   "proxy": "^IXIC",
+   "desc": "S&P 500 members whose shares are listed on Nasdaq (Apple, Nvidia, Microsoft, Alphabet, Amazon, Meta, Broadcom, Tesla...). Counted once.",
+   "base_usd_m": 35201332.4,
+   "base_date": "2026-12-11",
+   "official_usd_m": 35334541.8,
+   "proxy_base": 23587.9609375,
+   "proxy_base_date": "2026-12-11"
+  },
+  {
+   "id": "us_sp_only",
+   "label": "US - S&P 500 only (not Nasdaq-listed)",
+   "country": "United States",
+   "source": "us",
+   "bucket": "sp_only",
+   "proxy": "^NYA",
+   "desc": "S&P 500 members listed on NYSE or Cboe, not on Nasdaq (Eli Lilly, Berkshire, JPMorgan, Walmart, Visa...).",
+   "base_usd_m": 29263002.2,
+   "base_date": "2026-12-11",
+   "official_usd_m": 28261737.7,
+   "proxy_base": 23035.78125,
+   "proxy_base_date": "2026-12-11"
+  },
+  {
+   "id": "us_nasdaq_only",
+   "label": "US - Nasdaq only (not in S&P 500)",
+   "country": "United States",
+   "source": "us",
+   "bucket": "nasdaq_only",
+   "proxy": "^IXIC",
+   "desc": "US companies listed on Nasdaq that are not S&P 500 members (incl. 2026 listings such as SpaceX and Anthropic, plus thousands of small caps).",
+   "base_usd_m": 7348344.0,
+   "base_date": "2026-12-11",
+   "official_usd_m": 7376151.7,
+   "proxy_base": 23587.9609375,
+   "proxy_base_date": "2026-12-11"
+  },
+  {
+   "id": "us_other",
+   "label": "US - NYSE & others not in S&P 500",
+   "country": "United States",
+   "source": "us",
+   "bucket": "other",
+   "proxy": "^NYA",
+   "desc": "US companies on NYSE / NYSE American not in the S&P 500. Shown so the US total is complete; not part of the 3-way S&P/Nasdaq split.",
+   "base_usd_m": 5134244.5,
+   "base_date": "2026-12-11",
+   "official_usd_m": 4958570.9,
+   "proxy_base": 23035.78125,
+   "proxy_base_date": "2026-12-11"
+  },
+  {
+   "id": "cn_sh",
+   "label": "China - Shanghai (SSE Composite)",
+   "country": "China",
+   "source": "wfe",
+   "exchanges": [
+    "Shanghai Stock Exchange"
+   ],
+   "proxy": "000001.SS",
+   "fx": "CNYUSD=X",
+   "base_usd_m": 10549992.8,
+   "base_date": "2026-10-30",
+   "official_usd_m": 10549992.8,
+   "proxy_base": 3599.01708984375,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 0.1501276195049286,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "cn_sz",
+   "label": "China - Shenzhen (SZSE Component)",
+   "country": "China",
+   "source": "wfe",
+   "exchanges": [
+    "Shenzhen Stock Exchange"
+   ],
+   "proxy": "399001.SZ",
+   "fx": "CNYUSD=X",
+   "base_usd_m": 5463759.5,
+   "base_date": "2026-10-30",
+   "official_usd_m": 5463759.5,
+   "proxy_base": 10833.7802734375,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 0.1501276195049286,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "jp",
+   "label": "Japan - Tokyo (TOPIX / Nikkei 225)",
+   "country": "Japan",
+   "source": "wfe",
+   "exchanges": [
+    "Japan Exchange Group"
+   ],
+   "proxy": "^N225",
+   "fx": "JPYUSD=X",
+   "base_usd_m": 8544563.5,
+   "base_date": "2026-10-30",
+   "official_usd_m": 8544563.5,
+   "proxy_base": 63290.109375,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 0.006336974911391735,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "eu_next",
+   "label": "Euro area - Euronext (CAC 40 / AEX / MIB)",
+   "country": "Euro area",
+   "source": "wfe",
+   "exchanges": [
+    "Euronext"
+   ],
+   "proxy": "^N100",
+   "fx": "EURUSD=X",
+   "base_usd_m": 7905067.7,
+   "base_date": "2026-10-30",
+   "official_usd_m": 7905067.7,
+   "proxy_base": 1874.0699462890625,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 1.1182805299758911,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "hk",
+   "label": "Hong Kong - HKEX (Hang Seng)",
+   "country": "Hong Kong",
+   "source": "wfe",
+   "exchanges": [
+    "Hong Kong Exchanges and Clearing"
+   ],
+   "proxy": "^HSI",
+   "fx": "HKDUSD=X",
+   "base_usd_m": 5406012.7,
+   "base_date": "2026-10-30",
+   "official_usd_m": 5406012.7,
+   "proxy_base": 23294.419921875,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 0.1274583637714386,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "ca",
+   "label": "Canada - TMX (S&P/TSX)",
+   "country": "Canada",
+   "source": "wfe",
+   "exchanges": [
+    "TMX Group"
+   ],
+   "proxy": "^GSPTSE",
+   "fx": "CADUSD=X",
+   "base_usd_m": 5086611.2,
+   "base_date": "2026-10-30",
+   "official_usd_m": 5086611.2,
+   "proxy_base": 35620.0,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 0.7149802446365356,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "in",
+   "label": "India - NSE (Nifty 50 / Nifty 500)",
+   "country": "India",
+   "source": "wfe",
+   "exchanges": [
+    "National Stock Exchange of India"
+   ],
+   "proxy": "^CRSLDX",
+   "fx": "INRUSD=X",
+   "base_usd_m": 4860305.8,
+   "base_date": "2026-10-30",
+   "official_usd_m": 4860305.8,
+   "proxy_base": 21895.900390625,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 0.010509456507861614,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "tw",
+   "label": "Taiwan - TWSE (TAIEX)",
+   "country": "Taiwan",
+   "source": "wfe",
+   "exchanges": [
+    "Taiwan Stock Exchange"
+   ],
+   "proxy": "^TWII",
+   "fx": "TWDUSD=X",
+   "base_usd_m": 4535519.7,
+   "base_date": "2026-10-30",
+   "official_usd_m": 4535519.7,
+   "proxy_base": 45211.828125,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 0.030706025660037994,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "uk",
+   "label": "UK - LSE (FTSE 100 / All-Share)",
+   "country": "United Kingdom",
+   "source": "lse",
+   "proxy": "^FTAS",
+   "fx": "GBPUSD=X",
+   "base_usd_m": 4137672.5,
+   "base_date": "2026-10-30",
+   "official_usd_m": 4137672.5,
+   "proxy_base": 5784.2001953125,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 1.3378641605377197,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "kr",
+   "label": "South Korea - KRX (KOSPI / KOSDAQ)",
+   "country": "South Korea",
+   "source": "wfe",
+   "exchanges": [
+    "Korea Exchange"
+   ],
+   "proxy": "^KS11",
+   "fx": "KRWUSD=X",
+   "base_usd_m": 3848569.0,
+   "base_date": "2026-10-30",
+   "official_usd_m": 3848569.0,
+   "proxy_base": 5730.740234375,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 0.0007473953301087022,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "de",
+   "label": "Germany - Deutsche B\u00f6rse (DAX)",
+   "country": "Germany",
+   "source": "wfe",
+   "exchanges": [
+    "Deutsche Boerse AG"
+   ],
+   "proxy": "^GDAXI",
+   "fx": "EURUSD=X",
+   "base_usd_m": 2786010.7,
+   "base_date": "2026-10-30",
+   "official_usd_m": 2786010.7,
+   "proxy_base": 25818.2109375,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 1.1182805299758911,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "ch",
+   "label": "Switzerland - SIX (SMI)",
+   "country": "Switzerland",
+   "source": "wfe",
+   "exchanges": [
+    "SIX Swiss Exchange"
+   ],
+   "proxy": "^SSMI",
+   "fx": "CHFUSD=X",
+   "base_usd_m": 2755610.1,
+   "base_date": "2026-10-30",
+   "official_usd_m": 2755610.1,
+   "proxy_base": 14810.66015625,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 1.2141668796539307,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "sa",
+   "label": "Saudi Arabia - Tadawul (TASI)",
+   "country": "Saudi Arabia",
+   "source": "wfe",
+   "exchanges": [
+    "Saudi Exchange (Tadawul)"
+   ],
+   "fx": "SARUSD=X",
+   "note": "No Yahoo history for TASI; live view keeps the Oct-26 WFE value",
+   "base_usd_m": 2431564.0,
+   "base_date": "2026-10-30",
+   "official_usd_m": 2431564.0,
+   "fx_base": 0.2749180793762207,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "nordic",
+   "label": "Nordics - Nasdaq Nordic & Baltic (OMX)",
+   "country": "Nordics",
+   "source": "wfe",
+   "exchanges": [
+    "Nasdaq Nordic and Baltics"
+   ],
+   "proxy": "^OMX",
+   "fx": "SEKUSD=X",
+   "base_usd_m": 2370981.7,
+   "base_date": "2026-10-30",
+   "official_usd_m": 2370981.7,
+   "proxy_base": 3271.39990234375,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 0.10158317536115646,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "au",
+   "label": "Australia - ASX (S&P/ASX 200)",
+   "country": "Australia",
+   "source": "wfe",
+   "exchanges": [
+    "ASX Australian Securities Exchange"
+   ],
+   "proxy": "^AXJO",
+   "fx": "AUDUSD=X",
+   "base_usd_m": 2270762.0,
+   "base_date": "2026-10-30",
+   "official_usd_m": 2270762.0,
+   "proxy_base": 8908.099609375,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 0.7027001976966858,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "za",
+   "label": "South Africa - JSE (Top 40)",
+   "country": "South Africa",
+   "source": "wfe",
+   "exchanges": [
+    "Johannesburg Stock Exchange"
+   ],
+   "proxy": "^J203.JO",
+   "fx": "ZARUSD=X",
+   "base_usd_m": 1387415.7,
+   "base_date": "2026-10-30",
+   "official_usd_m": 1387415.7,
+   "proxy_base": 107621.703125,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 0.06021702289581299,
+   "fx_base_date": "2026-10-30"
+  },
+  {
+   "id": "es",
+   "label": "Spain - BME (IBEX 35)",
+   "country": "Spain",
+   "source": "wfe",
+   "exchanges": [
+    "BME Spanish Exchanges"
+   ],
+   "proxy": "^IBEX",
+   "fx": "EURUSD=X",
+   "base_usd_m": 1306351.5,
+   "base_date": "2026-10-30",
+   "official_usd_m": 1306351.5,
+   "proxy_base": 18652.900390625,
+   "proxy_base_date": "2026-10-30",
+   "fx_base": 1.1182805299758911,
+   "fx_base_date": "2026-10-30"
+  }
+ ],
+ "others": {
+  "Bermuda Stock Exchange": 2514.76,
+  "Bolsa de Comercio de Santiago": 265613.24,
+  "Bolsa de Valores de Colombia": 174640.89,
+  "Bolsa de Valores de Lima": 140511.14,
+  "Bolsa Electronica de Chile": 80914.29,
+  "Bolsa Latinoamericana de Valores (Latinex)": 39262.82,
+  "Bolsa Mexicana de Valores": 580934.78,
+  "Bolsa Nacional de Valores de Costa Rica": 4073.9,
+  "Canadian Securities Exchange": 14768.14,
+  "Jamaica Stock Exchange": 13935.54,
+  "Armenia Securities Exchange": 874.87,
+  "Astana International Exchange": 131473.26,
+  "Baku Stock Exchange": 2293.21,
+  "Bursa Malaysia": 490777.26,
+  "Colombo Stock Exchange": 22558.24,
+  "Dhaka Stock Exchange": 27053.71,
+  "Hochiminh Stock Exchange": 326233.46,
+  "Kazakhstan Stock Exchange": 105752.72,
+  "National Equities Exchange and Quotations": 64088.47,
+  "NZX Limited": 100361.43,
+  "Pakistan Stock Exchange": 66496.3,
+  "Philippine Stock Exchange": 203885.3,
+  "Royal Securities Exchange of Bhutan": 542.04,
+  "Singapore Exchange": 879515.27,
+  "Taipei Exchange": 380875.04,
+  "The Stock Exchange of Thailand": 573210.43,
+  "Abu Dhabi Securities Exchange": 676341.44,
+  "Amman Stock Exchange": 40789.0,
+  "Angolan Securities Exchange (BODIVA)": 6726.05,
+  "Athens Stock Exchange": 161394.35,
+  "Bahrain Bourse": 19017.51,
+  "Borsa Istanbul": 299735.8,
+  "Boursa Kuwait": 162784.69,
+  "Bratislava Stock Exchange": 3116.75,
+  "BRVM": 36890.79,
+  "Bucharest Stock Exchange": 98105.62,
+  "Budapest Stock Exchange": 72655.12,
+  "Bulgarian Stock Exchange": 15355.87,
+  "Cyprus Stock Exchange": 32547.51,
+  "Dubai Financial Market": 247670.43,
+  "Ghana Stock Exchange": 23011.51,
+  "Iran Fara Bourse Securities Exchange": 19433.92,
+  "Ljubljana Stock Exchange": 24186.57,
+  "Lusaka Securities Exchange": 13202.42,
+  "Luxembourg Stock Exchange": 78706.5,
+  "Malta Stock Exchange": 5629.08,
+  "Namibia Securities Exchange": 3698.49,
+  "Nigerian Exchange": 149831.23,
+  "Palestine Exchange": 5325.2,
+  "Prague Stock Exchange": 52719.21,
+  "Qatar Stock Exchange": 152756.87,
+  "Rwanda Stock Exchange": 4639.37,
+  "Stock Exchange of Mauritius": 7478.37,
+  "Tehran Stock Exchange": 117038.72,
+  "Tel-Aviv Stock Exchange": 914962.59,
+  "The Egyptian Exchange": 70412.25,
+  "Tunis Stock Exchange": 17543.5,
+  "Vienna Stock Exchange": 237166.5,
+  "Warsaw Stock Exchange": 371802.61,
+  "Zagreb Stock Exchange": 40221.6
+ },
+ "excluded": {
+  "BSE India Limited": "Same companies as NSE India (dual-listed); counted once via NSE",
+  "Nasdaq - US": "Replaced by the constituent-level US split",
+  "NYSE": "Replaced by the constituent-level US split"
+ },
+ "wfe_all": {
+  "Bermuda Stock Exchange": 2514.76,
+  "Bolsa de Comercio de Santiago": 265613.24,
+  "Bolsa de Valores de Colombia": 174640.89,
+  "Bolsa de Valores de Lima": 140511.14,
+  "Bolsa Electronica de Chile": 80914.29,
+  "Bolsa Latinoamericana de Valores (Latinex)": 39262.82,
+  "Bolsa Mexicana de Valores": 580934.78,
+  "Bolsa Nacional de Valores de Costa Rica": 4073.9,
+  "Canadian Securities Exchange": 14768.14,
+  "Jamaica Stock Exchange": 13935.54,
+  "Nasdaq - US": 42710693.5,
+  "NYSE": 33220308.62,
+  "TMX Group": 5086611.24,
+  "Armenia Securities Exchange": 874.87,
+  "Astana International Exchange": 131473.26,
+  "ASX Australian Securities Exchange": 2270762.05,
+  "Baku Stock Exchange": 2293.21,
+  "BSE India Limited": 4987675.83,
+  "Bursa Malaysia": 490777.26,
+  "Colombo Stock Exchange": 22558.24,
+  "Dhaka Stock Exchange": 27053.71,
+  "Hochiminh Stock Exchange": 326233.46,
+  "Hong Kong Exchanges and Clearing": 5406012.71,
+  "Japan Exchange Group": 8544563.53,
+  "Kazakhstan Stock Exchange": 105752.72,
+  "Korea Exchange": 3848568.99,
+  "National Equities Exchange and Quotations": 64088.47,
+  "National Stock Exchange of India": 4860305.79,
+  "NZX Limited": 100361.43,
+  "Pakistan Stock Exchange": 66496.3,
+  "Philippine Stock Exchange": 203885.3,
+  "Royal Securities Exchange of Bhutan": 542.04,
+  "Shanghai Stock Exchange": 10549992.81,
+  "Shenzhen Stock Exchange": 5463759.54,
+  "Singapore Exchange": 879515.27,
+  "Taipei Exchange": 380875.04,
+  "Taiwan Stock Exchange": 4535519.69,
+  "The Stock Exchange of Thailand": 573210.43,
+  "Abu Dhabi Securities Exchange": 676341.44,
+  "Amman Stock Exchange": 40789.0,
+  "Angolan Securities Exchange (BODIVA)": 6726.05,
+  "Athens Stock Exchange": 161394.35,
+  "Bahrain Bourse": 19017.51,
+  "BME Spanish Exchanges": 1306351.51,
+  "Borsa Istanbul": 299735.8,
+  "Boursa Kuwait": 162784.69,
+  "Bratislava Stock Exchange": 3116.75,
+  "BRVM": 36890.79,
+  "Bucharest Stock Exchange": 98105.62,
+  "Budapest Stock Exchange": 72655.12,
+  "Bulgarian Stock Exchange": 15355.87,
+  "Cyprus Stock Exchange": 32547.51,
+  "Deutsche Boerse AG": 2786010.71,
+  "Dubai Financial Market": 247670.43,
+  "Euronext": 7905067.68,
+  "Ghana Stock Exchange": 23011.51,
+  "Iran Fara Bourse Securities Exchange": 19433.92,
+  "Johannesburg Stock Exchange": 1387415.67,
+  "Ljubljana Stock Exchange": 24186.57,
+  "Lusaka Securities Exchange": 13202.42,
+  "Luxembourg Stock Exchange": 78706.5,
+  "Malta Stock Exchange": 5629.08,
+  "Namibia Securities Exchange": 3698.49,
+  "Nasdaq Nordic and Baltics": 2370981.69,
+  "Nigerian Exchange": 149831.23,
+  "Palestine Exchange": 5325.2,
+  "Prague Stock Exchange": 52719.21,
+  "Qatar Stock Exchange": 152756.87,
+  "Rwanda Stock Exchange": 4639.37,
+  "Saudi Exchange (Tadawul)": 2431563.99,
+  "SIX Swiss Exchange": 2755610.12,
+  "Stock Exchange of Mauritius": 7478.37,
+  "Tehran Stock Exchange": 117038.72,
+  "Tel-Aviv Stock Exchange": 914962.59,
+  "The Egyptian Exchange": 70412.25,
+  "Tunis Stock Exchange": 17543.5,
+  "Vienna Stock Exchange": 237166.5,
+  "Warsaw Stock Exchange": 371802.61,
+  "Zagreb Stock Exchange": 40221.6
+ },
+ "wfe_history": {
+  "Bermuda Stock Exchange": {
+   "Jan'26": 2292.34,
+   "Feb'26": 2318.77,
+   "Mar'26": 2287.55,
+   "Apr'26": 2436.15,
+   "May'26": 2428.81,
+   "Jun'26": 2568.6,
+   "Jul'26": 2581.65,
+   "Aug'26": 2576.46,
+   "Sept'26": 2575.19,
+   "Oct'26": 2514.76
+  },
+  "Bolsa de Comercio de Santiago": {
+   "Jan'26": 296267.41,
+   "Feb'26": 283920.81,
+   "Mar'26": 259303.79,
+   "Apr'26": 268864.56,
+   "May'26": 266759.57,
+   "Jun'26": 256429.41,
+   "Jul'26": 259251.44,
+   "Aug'26": 264842.01,
+   "Sept'26": 253274.92,
+   "Oct'26": 265613.24
+  },
+  "Bolsa de Valores de Colombia": {
+   "Jan'26": 154556.47,
+   "Feb'26": 143810.86,
+   "Mar'26": 152484.03,
+   "Apr'26": 145713.54,
+   "May'26": 144920.91,
+   "Jun'26": 156273.86,
+   "Jul'26": 174828.4,
+   "Aug'26": 172447.5,
+   "Sept'26": 173843.07,
+   "Oct'26": 174640.89
+  },
+  "Bolsa de Valores de Lima": {
+   "Jan'26": 122031.3,
+   "Feb'26": 127350.25,
+   "Mar'26": 118825.07,
+   "Apr'26": 115584.32,
+   "May'26": 119421.18,
+   "Jun'26": 126552.37,
+   "Jul'26": 131498.88,
+   "Aug'26": 135519.65,
+   "Sept'26": 133142.04,
+   "Oct'26": 140511.14
+  },
+  "Bolsa Electronica de Chile": {
+   "Jan'26": 198715.31,
+   "Feb'26": 175266.16,
+   "Mar'26": 171819.92,
+   "Apr'26": 192142.63,
+   "May'26": 163366.44,
+   "Jun'26": 202188.22,
+   "Jul'26": 161222.78,
+   "Aug'26": 180434.32,
+   "Sept'26": 203291.98,
+   "Oct'26": 80914.29
+  },
+  "Bolsa Latinoamericana de Valores (Latinex)": {
+   "Jan'26": 31906.0,
+   "Feb'26": 33148.0,
+   "Mar'26": 33028.0,
+   "Apr'26": 34036.0,
+   "May'26": 35010.0,
+   "Jun'26": 35149.0,
+   "Jul'26": 35707.0,
+   "Aug'26": 35743.0,
+   "Sept'26": 35928.0,
+   "Oct'26": 39262.82
+  },
+  "Bolsa Mexicana de Valores": {
+   "Jan'26": 591395.15,
+   "Feb'26": 636371.24,
+   "Mar'26": 592606.86,
+   "Apr'26": 599449.09,
+   "May'26": 612676.61,
+   "Jun'26": 590835.33,
+   "Jul'26": 601124.05,
+   "Aug'26": 604570.21,
+   "Sept'26": 561277.39,
+   "Oct'26": 580934.78
+  },
+  "Bolsa Nacional de Valores de Costa Rica": {
+   "Jan'26": 3698.04,
+   "Feb'26": 3868.69,
+   "Mar'26": 3920.72,
+   "Apr'26": 4061.42,
+   "May'26": 4053.28,
+   "Jun'26": 4050.48,
+   "Jul'26": 4068.5,
+   "Aug'26": 3303.37,
+   "Sept'26": 3385.7,
+   "Oct'26": 4073.9
+  },
+  "Canadian Securities Exchange": {
+   "Jan'26": 15572.32,
+   "Feb'26": 16202.11,
+   "Mar'26": 15363.61,
+   "Apr'26": 18068.16,
+   "May'26": 17145.74,
+   "Jun'26": 13728.26,
+   "Jul'26": 12954.21,
+   "Aug'26": 14868.63,
+   "Sept'26": 13502.4,
+   "Oct'26": 14768.14
+  },
+  "Jamaica Stock Exchange": {
+   "Jan'26": 12791.31,
+   "Feb'26": 12822.87,
+   "Mar'26": 12682.34,
+   "Apr'26": 12733.45,
+   "May'26": 12478.78,
+   "Jun'26": 12958.45,
+   "Jul'26": 13532.14,
+   "Aug'26": 13553.76,
+   "Sept'26": 13977.25,
+   "Oct'26": 13935.54
+  },
+  "Nasdaq - US": {
+   "Jan'26": 38041433.47,
+   "Feb'26": 36942114.76,
+   "Mar'26": 34998500.0,
+   "Apr'26": 39914180.29,
+   "May'26": 43737640.78,
+   "Jun'26": 43583062.09,
+   "Jul'26": 42481326.45,
+   "Aug'26": 44260543.84,
+   "Sept'26": 45117946.26,
+   "Oct'26": 42710693.5
+  },
+  "NYSE": {
+   "Jan'26": 29477187.7,
+   "Feb'26": 31861989.26,
+   "Mar'26": 30964048.55,
+   "Apr'26": 32220086.97,
+   "May'26": 32409170.05,
+   "Jun'26": 33289965.88,
+   "Jul'26": 33550090.49,
+   "Aug'26": 33605298.26,
+   "Sept'26": 33593016.5,
+   "Oct'26": 33220308.62
+  },
+  "TMX Group": {
+   "Jan'26": 4704096.84,
+   "Feb'26": 5025983.8,
+   "Mar'26": 4710982.4,
+   "Apr'26": 5000116.72,
+   "May'26": 5050520.59,
+   "Jun'26": 4911065.16,
+   "Jul'26": 5021712.05,
+   "Aug'26": 5245117.03,
+   "Sept'26": 4963725.58,
+   "Oct'26": 5086611.24
+  },
+  "Armenia Securities Exchange": {
+   "Jan'26": 718.74,
+   "Feb'26": 720.54,
+   "Mar'26": 710.38,
+   "Apr'26": 719.76,
+   "May'26": 747.98,
+   "Jun'26": 768.78,
+   "Jul'26": 585.18,
+   "Aug'26": 980.27,
+   "Sept'26": 971.39,
+   "Oct'26": 874.87
+  },
+  "Astana International Exchange": {
+   "Jan'26": 95458.9,
+   "Feb'26": 98459.21,
+   "Mar'26": 111788.81,
+   "Apr'26": 114438.18,
+   "May'26": 110876.72,
+   "Jun'26": 110300.26,
+   "Jul'26": 113774.95,
+   "Aug'26": 124549.14,
+   "Sept'26": 124375.54,
+   "Oct'26": 131473.26
+  },
+  "ASX Australian Securities Exchange": {
+   "Jan'26": 2174266.75,
+   "Feb'26": 2291049.06,
+   "Mar'26": 2049672.22,
+   "Apr'26": 2195154.64,
+   "May'26": 2208449.29,
+   "Jun'26": 2129727.45,
+   "Jul'26": 2206656.49,
+   "Aug'26": 2539185.49,
+   "Sept'26": 2103043.05,
+   "Oct'26": 2270762.05
+  },
+  "Baku Stock Exchange": {
+   "Jan'26": 1600.96,
+   "Feb'26": 1573.05,
+   "Mar'26": 1573.18,
+   "Apr'26": 1601.09,
+   "May'26": 1517.35,
+   "Jun'26": 2149.05,
+   "Jul'26": 2180.35,
+   "Aug'26": 2267.76,
+   "Sept'26": 2243.13,
+   "Oct'26": 2293.21
+  },
+  "BSE India Limited": {
+   "Jan'26": 4989042.09,
+   "Feb'26": 5082107.17,
+   "Mar'26": 4334396.98,
+   "Apr'26": 4877583.59,
+   "May'26": 4896826.37,
+   "Jun'26": 5007491.61,
+   "Jul'26": 5087730.32,
+   "Aug'26": 5153902.98,
+   "Sept'26": 4911150.59,
+   "Oct'26": 4987675.83
+  },
+  "Bursa Malaysia": {
+   "Jan'26": 520331.89,
+   "Feb'26": 521539.57,
+   "Mar'26": 493781.06,
+   "Apr'26": 522872.9,
+   "May'26": 520355.32,
+   "Jun'26": 496483.69,
+   "Jul'26": 510528.79,
+   "Aug'26": 522065.13,
+   "Sept'26": 497772.34,
+   "Oct'26": 490777.26
+  },
+  "Colombo Stock Exchange": {
+   "Jan'26": 25515.52,
+   "Feb'26": 24331.24,
+   "Mar'26": 23864.98,
+   "Apr'26": 25577.64,
+   "May'26": 24649.61,
+   "Jun'26": 23990.23,
+   "Jul'26": 22918.07,
+   "Aug'26": 23551.66,
+   "Sept'26": 22842.13,
+   "Oct'26": 22558.24
+  },
+  "Dhaka Stock Exchange": {
+   "Jan'26": 27722.02,
+   "Feb'26": 29551.4,
+   "Mar'26": 27198.13,
+   "Apr'26": 27561.55,
+   "May'26": 27796.17,
+   "Jun'26": 29165.08,
+   "Jul'26": 29560.67,
+   "Aug'26": 28297.57,
+   "Sept'26": 28027.21,
+   "Oct'26": 27053.71
+  },
+  "Hochiminh Stock Exchange": {
+   "Jan'26": 306455.77,
+   "Feb'26": 338852.92,
+   "Mar'26": 298935.91,
+   "Apr'26": 331034.52,
+   "May'26": 334140.14,
+   "Jun'26": 333922.48,
+   "Jul'26": 312722.02,
+   "Aug'26": 339177.45,
+   "Sept'26": 329141.86,
+   "Oct'26": 326233.46
+  },
+  "Hong Kong Exchanges and Clearing": {
+   "Jan'26": 6496776.28,
+   "Feb'26": 6375567.05,
+   "Mar'26": 5859852.86,
+   "Apr'26": 6130433.51,
+   "May'26": 6007218.45,
+   "Jun'26": 5523975.11,
+   "Jul'26": 5972829.68,
+   "Aug'26": 6016162.32,
+   "Sept'26": 5795895.06,
+   "Oct'26": 5406012.71
+  },
+  "Japan Exchange Group": {
+   "Jan'26": 7705441.91,
+   "Feb'26": 8794504.56,
+   "Mar'26": 7643430.36,
+   "Apr'26": 8261408.84,
+   "May'26": 8643825.06,
+   "Jun'26": 8517137.75,
+   "Jul'26": 8560330.74,
+   "Aug'26": 8854050.58,
+   "Sept'26": 8872885.93,
+   "Oct'26": 8544563.53
+  },
+  "Kazakhstan Stock Exchange": {
+   "Jan'26": 87284.05,
+   "Feb'26": 89801.36,
+   "Mar'26": 97191.81,
+   "Apr'26": 101832.14,
+   "May'26": 97736.05,
+   "Jun'26": 99288.49,
+   "Jul'26": 100637.59,
+   "Aug'26": 108876.2,
+   "Sept'26": 109175.47,
+   "Oct'26": 105752.72
+  },
+  "Korea Exchange": {
+   "Jan'26": 3424044.28,
+   "Feb'26": 4017797.67,
+   "Mar'26": 3111037.77,
+   "Apr'26": 4110138.78,
+   "May'26": 4986040.36,
+   "Jun'26": 4804195.51,
+   "Jul'26": 4042004.88,
+   "Aug'26": 4442280.94,
+   "Sept'26": 4501110.15,
+   "Oct'26": 3848568.99
+  },
+  "National Equities Exchange and Quotations": {
+   "Jan'26": 53312.4,
+   "Feb'26": 54429.55,
+   "Mar'26": 54711.37,
+   "Apr'26": 55773.04,
+   "May'26": 61584.93,
+   "Jun'26": 66230.13,
+   "Jul'26": 65532.44,
+   "Aug'26": 64797.01,
+   "Sept'26": 64354.28,
+   "Oct'26": 64088.47
+  },
+  "National Stock Exchange of India": {
+   "Jan'26": 4980370.66,
+   "Feb'26": 5075425.56,
+   "Mar'26": 4336638.96,
+   "Apr'26": 4891578.71,
+   "May'26": 4900720.79,
+   "Jun'26": 5017810.64,
+   "Jul'26": 5087279.61,
+   "Aug'26": 5143584.75,
+   "Sept'26": 4874268.66,
+   "Oct'26": 4860305.79
+  },
+  "NZX Limited": {
+   "Jan'26": 107176.42,
+   "Feb'26": 108607.58,
+   "Mar'26": 98359.64,
+   "Apr'26": 100398.69,
+   "May'26": 104085.96,
+   "Jun'26": 100744.55,
+   "Jul'26": 104194.11,
+   "Aug'26": 106002.82,
+   "Sept'26": 99716.87,
+   "Oct'26": 100361.43
+  },
+  "Pakistan Stock Exchange": {
+   "Jan'26": 74423.65,
+   "Feb'26": 67713.73,
+   "Mar'26": 59196.72,
+   "Apr'26": 64685.9,
+   "May'26": 68864.17,
+   "Jun'26": 74680.92,
+   "Jul'26": 71158.42,
+   "Aug'26": 71503.85,
+   "Sept'26": 68348.01,
+   "Oct'26": 66496.3
+  },
+  "Philippine Stock Exchange": {
+   "Jan'26": 238968.52,
+   "Feb'26": 247983.18,
+   "Mar'26": 216047.46,
+   "Apr'26": 212427.46,
+   "May'26": 209219.39,
+   "Jun'26": 212106.22,
+   "Jul'26": 217634.47,
+   "Aug'26": 209369.6,
+   "Sept'26": 199941.46,
+   "Oct'26": 203885.3
+  },
+  "Royal Securities Exchange of Bhutan": {
+   "Jan'26": 652.02,
+   "Feb'26": 571.45,
+   "Mar'26": 586.46,
+   "Apr'26": 579.89,
+   "May'26": 552.46,
+   "Jun'26": 549.05,
+   "Jul'26": 516.95,
+   "Aug'26": 512.29,
+   "Sept'26": 507.42,
+   "Oct'26": 542.04
+  },
+  "Shanghai Stock Exchange": {
+   "Jan'26": 9671757.02,
+   "Feb'26": 9942364.88,
+   "Mar'26": 9275495.57,
+   "Apr'26": 9979661.21,
+   "May'26": 10030669.18,
+   "Jun'26": 10120368.45,
+   "Jul'26": 9966589.93,
+   "Aug'26": 10520334.45,
+   "Sept'26": 10174142.45,
+   "Oct'26": 10549992.81
+  },
+  "Shenzhen Stock Exchange": {
+   "Jan'26": 6649614.77,
+   "Feb'26": 6952011.81,
+   "Mar'26": 6362336.18,
+   "Apr'26": 7061675.64,
+   "May'26": 7200249.97,
+   "Jun'26": 7294916.53,
+   "Jul'26": 6291131.73,
+   "Aug'26": 6705389.8,
+   "Sept'26": 6326912.32,
+   "Oct'26": 5463759.54
+  },
+  "Singapore Exchange": {
+   "Jan'26": 867151.97,
+   "Feb'26": 888880.35,
+   "Mar'26": 851365.52,
+   "Apr'26": 880041.83,
+   "May'26": 880454.76,
+   "Jun'26": 872806.27,
+   "Jul'26": 937071.17,
+   "Aug'26": 952781.79,
+   "Sept'26": 927048.94,
+   "Oct'26": 879515.27
+  },
+  "Taipei Exchange": {
+   "Jan'26": 252665.98,
+   "Feb'26": 267910.13,
+   "Mar'26": 254435.16,
+   "Apr'26": 323700.63,
+   "May'26": 376740.89,
+   "Jun'26": 360719.78,
+   "Jul'26": 289699.65,
+   "Aug'26": 340992.99,
+   "Sept'26": 357218.12,
+   "Oct'26": 380875.04
+  },
+  "Taiwan Stock Exchange": {
+   "Jan'26": 3321461.01,
+   "Feb'26": 3695845.8,
+   "Mar'26": 3234970.49,
+   "Apr'26": 4018373.46,
+   "May'26": 4641882.76,
+   "Jun'26": 4730119.85,
+   "Jul'26": 4360219.77,
+   "Aug'26": 4754056.47,
+   "Sept'26": 4915156.93,
+   "Oct'26": 4535519.69
+  },
+  "The Stock Exchange of Thailand": {
+   "Jan'26": 538985.07,
+   "Feb'26": 628929.91,
+   "Mar'26": 561758.34,
+   "Apr'26": 587239.79,
+   "May'26": 615495.82,
+   "Jun'26": 611461.16,
+   "Jul'26": 620504.69,
+   "Aug'26": 613513.07,
+   "Sept'26": 591574.57,
+   "Oct'26": 573210.43
+  },
+  "Abu Dhabi Securities Exchange": {
+   "Jan'26": 853380.43,
+   "Feb'26": 854225.13,
+   "Mar'26": 753339.02,
+   "Apr'26": 770952.1,
+   "May'26": 771864.89,
+   "Jun'26": 784137.53,
+   "Jul'26": 786616.16,
+   "Aug'26": 793209.38,
+   "Sept'26": 718210.86,
+   "Oct'26": 676341.44
+  },
+  "Amman Stock Exchange": {
+   "Jan'26": 36969.97,
+   "Feb'26": 38141.99,
+   "Mar'26": 39200.89,
+   "Apr'26": 41338.28,
+   "May'26": 42982.74,
+   "Jun'26": 39456.73,
+   "Jul'26": 40415.39,
+   "Aug'26": 41223.13,
+   "Sept'26": 42745.6,
+   "Oct'26": 40789.0
+  },
+  "Angolan Securities Exchange (BODIVA)": {
+   "Jan'26": 4325.66,
+   "Feb'26": 4391.88,
+   "Mar'26": 5076.51,
+   "Apr'26": 4828.29,
+   "May'26": 4665.26,
+   "Jun'26": 4483.35,
+   "Jul'26": 6864.41,
+   "Aug'26": 6254.67,
+   "Sept'26": 6832.72,
+   "Oct'26": 6726.05
+  },
+  "Athens Stock Exchange": {
+   "Jan'26": 140432.56,
+   "Feb'26": 135742.17,
+   "Mar'26": 121753.79,
+   "Apr'26": 137816.38,
+   "May'26": 153726.59,
+   "Jun'26": 155678.58,
+   "Jul'26": 162543.96,
+   "Aug'26": 171167.75,
+   "Sept'26": 171255.59,
+   "Oct'26": 161394.35
+  },
+  "Bahrain Bourse": {
+   "Jan'26": 21033.87,
+   "Feb'26": 21204.96,
+   "Mar'26": 19490.93,
+   "Apr'26": 20239.87,
+   "May'26": 20377.82,
+   "Jun'26": 21031.78,
+   "Jul'26": 20143.9,
+   "Aug'26": 19958.46,
+   "Sept'26": 19668.06,
+   "Oct'26": 19017.51
+  },
+  "BME Spanish Exchanges": {
+   "Jan'26": 1332529.25,
+   "Feb'26": 1363406.08,
+   "Mar'26": 1248852.1,
+   "Apr'26": 1318958.71,
+   "May'26": 1348093.59,
+   "Jun'26": 1389409.69,
+   "Jul'26": 1422709.72,
+   "Aug'26": 1454429.52,
+   "Sept'26": 1375321.12,
+   "Oct'26": 1306351.51
+  },
+  "Borsa Istanbul": {
+   "Jan'26": 472387.7,
+   "Feb'26": 468156.31,
+   "Mar'26": 440687.45,
+   "Apr'26": 503458.02,
+   "May'26": 474490.68,
+   "Jun'26": 480415.21,
+   "Jul'26": 465061.44,
+   "Aug'26": 472856.98,
+   "Sept'26": 357520.51,
+   "Oct'26": 299735.8
+  },
+  "Boursa Kuwait": {
+   "Jan'26": 167041.69,
+   "Feb'26": 166770.33,
+   "Mar'26": 163365.7,
+   "Apr'26": 172845.28,
+   "May'26": 170853.72,
+   "Jun'26": 168254.84,
+   "Jul'26": 169627.83,
+   "Aug'26": 173012.01,
+   "Sept'26": 170169.45,
+   "Oct'26": 162784.69
+  },
+  "Bratislava Stock Exchange": {
+   "Jan'26": 2910.72,
+   "Feb'26": 2898.6,
+   "Mar'26": 3593.22,
+   "Apr'26": 3682.18,
+   "May'26": 3103.55,
+   "Jun'26": 3539.55,
+   "Jul'26": 3364.39,
+   "Aug'26": 3388.9,
+   "Sept'26": 3308.91,
+   "Oct'26": 3116.75
+  },
+  "BRVM": {
+   "Jan'26": 25419.44,
+   "Feb'26": 29001.87,
+   "Mar'26": 27723.19,
+   "Apr'26": 27844.65,
+   "May'26": 29155.11,
+   "Jun'26": 30393.38,
+   "Jul'26": 32696.21,
+   "Aug'26": 36261.89,
+   "Sept'26": 37129.91,
+   "Oct'26": 36890.79
+  },
+  "Bucharest Stock Exchange": {
+   "Jan'26": 79176.97,
+   "Feb'26": 80848.8,
+   "Mar'26": 79024.32,
+   "Apr'26": 80562.5,
+   "May'26": 84064.02,
+   "Jun'26": 89222.89,
+   "Jul'26": 99451.54,
+   "Aug'26": 94240.15,
+   "Sept'26": 84859.27,
+   "Oct'26": 98105.62
+  },
+  "Budapest Stock Exchange": {
+   "Jan'26": 71644.23,
+   "Feb'26": 70700.06,
+   "Mar'26": 63912.5,
+   "Apr'26": 75424.19,
+   "May'26": 76722.34,
+   "Jun'26": 77102.66,
+   "Jul'26": 78924.82,
+   "Aug'26": 79238.91,
+   "Sept'26": 74108.69,
+   "Oct'26": 72655.12
+  },
+  "Bulgarian Stock Exchange": {
+   "Jan'26": 12469.14,
+   "Feb'26": 12008.04,
+   "Mar'26": 11295.43,
+   "Apr'26": 11613.53,
+   "May'26": 11742.05,
+   "Jun'26": 11933.23,
+   "Jul'26": 12035.78,
+   "Aug'26": 12788.64,
+   "Sept'26": 12944.43,
+   "Oct'26": 15355.87
+  },
+  "Cyprus Stock Exchange": {
+   "Jan'26": 32012.41,
+   "Feb'26": 30649.74,
+   "Mar'26": 26407.24,
+   "Apr'26": 29491.31,
+   "May'26": 30555.12,
+   "Jun'26": 31926.64,
+   "Jul'26": 33413.74,
+   "Aug'26": 34105.76,
+   "Sept'26": 35311.8,
+   "Oct'26": 32547.51
+  },
+  "Deutsche Boerse AG": {
+   "Jan'26": 2940851.99,
+   "Feb'26": 3020733.49,
+   "Mar'26": 2661100.88,
+   "Apr'26": 2849016.95,
+   "May'26": 2907728.45,
+   "Jun'26": 2764249.92,
+   "Jul'26": 2865898.02,
+   "Aug'26": 2968490.36,
+   "Sept'26": 2774757.47,
+   "Oct'26": 2786010.71
+  },
+  "Dubai Financial Market": {
+   "Jan'26": 275744.27,
+   "Feb'26": 280027.71,
+   "Mar'26": 235680.14,
+   "Apr'26": 257236.92,
+   "May'26": 243722.61,
+   "Jun'26": 253734.3,
+   "Jul'26": 248198.26,
+   "Aug'26": 251298.81,
+   "Sept'26": 256654.42,
+   "Oct'26": 247670.43
+  },
+  "Euronext": {
+   "Jan'26": 8158227.8,
+   "Feb'26": 8448152.02,
+   "Mar'26": 7668520.53,
+   "Apr'26": 8072542.01,
+   "May'26": 8221737.21,
+   "Jun'26": 8232530.24,
+   "Jul'26": 8356163.15,
+   "Aug'26": 8402155.26,
+   "Sept'26": 7973738.97,
+   "Oct'26": 7905067.68
+  },
+  "Ghana Stock Exchange": {
+   "Jan'26": 16350.53,
+   "Feb'26": 22129.24,
+   "Mar'26": 22252.73,
+   "Apr'26": 25577.07,
+   "May'26": 22468.85,
+   "Jun'26": 25460.46,
+   "Jul'26": 25020.46,
+   "Aug'26": 17035.51,
+   "Sept'26": 23112.98,
+   "Oct'26": 23011.51
+  },
+  "Iran Fara Bourse Securities Exchange": {
+   "Jan'26": 15079.5,
+   "Feb'26": 12088.53,
+   "Mar'26": 13877.83,
+   "Apr'26": 12460.52,
+   "May'26": 13213.26,
+   "Jun'26": 15956.62,
+   "Jul'26": 21876.81,
+   "Aug'26": 17299.23,
+   "Sept'26": 19116.49,
+   "Oct'26": 19433.92
+  },
+  "Johannesburg Stock Exchange": {
+   "Jan'26": 1475119.22,
+   "Feb'26": 1589785.73,
+   "Mar'26": 1380619.32,
+   "Apr'26": 1440696.52,
+   "May'26": 1507840.72,
+   "Jun'26": 1455863.77,
+   "Jul'26": 1485471.64,
+   "Aug'26": 1542968.97,
+   "Sept'26": 1414126.72,
+   "Oct'26": 1387415.67
+  },
+  "Ljubljana Stock Exchange": {
+   "Jan'26": 23172.8,
+   "Feb'26": 24894.47,
+   "Mar'26": 22993.13,
+   "Apr'26": 25163.92,
+   "May'26": 25246.34,
+   "Jun'26": 24799.46,
+   "Jul'26": 26701.71,
+   "Aug'26": 26703.01,
+   "Sept'26": 25311.64,
+   "Oct'26": 24186.57
+  },
+  "Lusaka Securities Exchange": {
+   "Jan'26": 16851.9,
+   "Feb'26": 17817.49,
+   "Mar'26": 17780.96,
+   "Apr'26": 18063.35,
+   "May'26": 18071.89,
+   "Jun'26": 18459.39,
+   "Jul'26": 17824.91,
+   "Aug'26": 17591.44,
+   "Sept'26": 64.33,
+   "Oct'26": 13202.42
+  },
+  "Luxembourg Stock Exchange": {
+   "Jan'26": 77415.4,
+   "Feb'26": 86085.49,
+   "Mar'26": 76092.27,
+   "Apr'26": 83183.51,
+   "May'26": 92655.94,
+   "Jun'26": 82402.69,
+   "Jul'26": 89782.19,
+   "Aug'26": 93200.79,
+   "Sept'26": 85316.58,
+   "Oct'26": 78706.5
+  },
+  "Malta Stock Exchange": {
+   "Jan'26": 5371.46,
+   "Feb'26": 5584.98,
+   "Mar'26": 5511.09,
+   "Apr'26": 5587.63,
+   "May'26": 5510.9,
+   "Jun'26": 5621.02,
+   "Jul'26": 5595.97,
+   "Aug'26": 5880.89,
+   "Sept'26": 5874.59,
+   "Oct'26": 5629.08
+  },
+  "Namibia Securities Exchange": {
+   "Jan'26": 3395.74,
+   "Feb'26": 3459.59,
+   "Mar'26": 3264.51,
+   "Apr'26": 3398.91,
+   "May'26": 3516.38,
+   "Jun'26": 3497.37,
+   "Jul'26": 3496.43,
+   "Aug'26": 3601.48,
+   "Sept'26": 3651.56,
+   "Oct'26": 3698.49
+  },
+  "Nasdaq Nordic and Baltics": {
+   "Jan'26": 2489952.78,
+   "Feb'26": 2454551.15,
+   "Mar'26": 2210257.81,
+   "Apr'26": 2356683.04,
+   "May'26": 2447034.52,
+   "Jun'26": 2353321.31,
+   "Jul'26": 2417972.77,
+   "Aug'26": 2473368.83,
+   "Sept'26": 2334520.01,
+   "Oct'26": 2370981.69
+  },
+  "Nigerian Exchange": {
+   "Jan'26": 95398.7,
+   "Feb'26": 110340.16,
+   "Mar'26": 111889.3,
+   "Apr'26": 136076.93,
+   "May'26": 141185.83,
+   "Jun'26": 129847.67,
+   "Jul'26": 140403.43,
+   "Aug'26": 117977.31,
+   "Sept'26": 123164.88,
+   "Oct'26": 149831.23
+  },
+  "Palestine Exchange": {
+   "Jan'26": 5009.19,
+   "Feb'26": 4856.25,
+   "Mar'26": 4868.31,
+   "Apr'26": 4918.81,
+   "May'26": 4931.47,
+   "Jun'26": 5081.38,
+   "Jul'26": 5045.09,
+   "Aug'26": 5277.53,
+   "Sept'26": 5412.06,
+   "Oct'26": 5325.2
+  },
+  "Prague Stock Exchange": {
+   "Jan'26": 54260.22,
+   "Feb'26": 53020.08,
+   "Mar'26": 50807.77,
+   "Apr'26": 52605.57,
+   "May'26": 53157.31,
+   "Jun'26": 51083.47,
+   "Jul'26": 55384.75,
+   "Aug'26": 56994.08,
+   "Sept'26": 53060.94,
+   "Oct'26": 52719.21
+  },
+  "Qatar Stock Exchange": {
+   "Jan'26": 185569.38,
+   "Feb'26": 180769.57,
+   "Mar'26": 164902.5,
+   "Apr'26": 171556.04,
+   "May'26": 173495.93,
+   "Jun'26": 169288.51,
+   "Jul'26": 163236.86,
+   "Aug'26": 161905.28,
+   "Sept'26": 153374.25,
+   "Oct'26": 152756.87
+  },
+  "Rwanda Stock Exchange": {
+   "Jan'26": 3226.15,
+   "Feb'26": 3279.56,
+   "Mar'26": 3314.69,
+   "Apr'26": 3370.08,
+   "May'26": 4451.77,
+   "Jun'26": 4446.24,
+   "Jul'26": 4462.36,
+   "Aug'26": 4511.03,
+   "Sept'26": 4564.63,
+   "Oct'26": 4639.37
+  },
+  "Saudi Exchange (Tadawul)": {
+   "Jan'26": 2557183.05,
+   "Feb'26": 2441965.97,
+   "Mar'26": 2635675.13,
+   "Apr'26": 2656356.2,
+   "May'26": 2633519.68,
+   "Jun'26": 2517306.31,
+   "Jul'26": 2521780.38,
+   "Aug'26": 2545201.6,
+   "Sept'26": 2433595.44,
+   "Oct'26": 2431563.99
+  },
+  "SIX Swiss Exchange": {
+   "Jan'26": 2611455.71,
+   "Feb'26": 2764796.31,
+   "Mar'26": 2448722.51,
+   "Apr'26": 2577113.18,
+   "May'26": 2674573.74,
+   "Jun'26": 2670488.63,
+   "Jul'26": 2682097.85,
+   "Aug'26": 2685162.87,
+   "Sept'26": 2526434.32,
+   "Oct'26": 2755610.12
+  },
+  "Stock Exchange of Mauritius": {
+   "Jan'26": 8873.76,
+   "Feb'26": 8632.21,
+   "Mar'26": 8225.37,
+   "Apr'26": 8405.43,
+   "May'26": 8278.42,
+   "Jun'26": 8308.91,
+   "Jul'26": 8503.28,
+   "Aug'26": 8389.81,
+   "Sept'26": 7492.37,
+   "Oct'26": 7478.37
+  },
+  "Tehran Stock Exchange": {
+   "Jan'26": 100950.11,
+   "Feb'26": 80726.68,
+   "Mar'26": null,
+   "Apr'26": null,
+   "May'26": 89585.25,
+   "Jun'26": 109420.92,
+   "Jul'26": 141400.7,
+   "Aug'26": 115902.45,
+   "Sept'26": 124646.47,
+   "Oct'26": 117038.72
+  },
+  "Tel-Aviv Stock Exchange": {
+   "Jan'26": 623643.27,
+   "Feb'26": 751543.08,
+   "Mar'26": 744756.91,
+   "Apr'26": 843814.84,
+   "May'26": 961067.68,
+   "Jun'26": 926394.17,
+   "Jul'26": 919750.28,
+   "Aug'26": 964329.82,
+   "Sept'26": 954384.43,
+   "Oct'26": 914962.59
+  },
+  "The Egyptian Exchange": {
+   "Jan'26": 67240.84,
+   "Feb'26": 67764.46,
+   "Mar'26": 59268.87,
+   "Apr'26": 68336.09,
+   "May'26": 71986.22,
+   "Jun'26": 74892.89,
+   "Jul'26": 76959.01,
+   "Aug'26": 84355.1,
+   "Sept'26": 78106.68,
+   "Oct'26": 70412.25
+  },
+  "Tunis Stock Exchange": {
+   "Jan'26": 13074.02,
+   "Feb'26": 13819.58,
+   "Mar'26": 13650.51,
+   "Apr'26": 14493.93,
+   "May'26": 15610.38,
+   "Jun'26": 16546.13,
+   "Jul'26": 16689.03,
+   "Aug'26": 16460.34,
+   "Sept'26": 15293.78,
+   "Oct'26": 17543.5
+  },
+  "Vienna Stock Exchange": {
+   "Jan'26": 223948.87,
+   "Feb'26": 226105.69,
+   "Mar'26": 209049.42,
+   "Apr'26": 225192.59,
+   "May'26": 235124.5,
+   "Jun'26": 239568.44,
+   "Jul'26": 244295.34,
+   "Aug'26": 257113.66,
+   "Sept'26": 252899.82,
+   "Oct'26": 237166.5
+  },
+  "Warsaw Stock Exchange": {
+   "Jan'26": 340157.87,
+   "Feb'26": 344535.2,
+   "Mar'26": 321874.64,
+   "Apr'26": 343238.5,
+   "May'26": 362184.73,
+   "Jun'26": 340697.43,
+   "Jul'26": 372137.54,
+   "Aug'26": 382628.96,
+   "Sept'26": 381706.67,
+   "Oct'26": 371802.61
+  },
+  "Zagreb Stock Exchange": {
+   "Jan'26": 39049.49,
+   "Feb'26": 38841.74,
+   "Mar'26": 36988.6,
+   "Apr'26": 38850.54,
+   "May'26": 39301.76,
+   "Jun'26": 40707.27,
+   "Jul'26": 40384.63,
+   "Aug'26": 40774.6,
+   "Sept'26": 40256.27,
+   "Oct'26": 40221.6
+  }
+ },
+ "months": [
+  "Jan'26",
+  "Feb'26",
+  "Mar'26",
+  "Apr'26",
+  "May'26",
+  "Jun'26",
+  "Jul'26",
+  "Aug'26",
+  "Sept'26",
+  "Oct'26"
+ ],
+ "us_split": {
+  "nasdaq_only": {
+   "usd_m": 7348344.0,
+   "companies": 2355,
+   "top": [
+    {
+     "ticker": "SPCX",
+     "name": "Space Exploration Technologies Corp.",
+     "usd_b": 1890.1
+    },
+    {
+     "ticker": "ANT",
+     "name": "Anthropic PBC",
+     "usd_b": 1534.3
+    },
+    {
+     "ticker": "MDLN",
+     "name": "Medline Inc.",
+     "usd_b": 52.3
+    },
+    {
+     "ticker": "TRI",
+     "name": "Thomson Reuters Corporation Common Shares",
+     "usd_b": 46.1
+    },
+    {
+     "ticker": "ZS",
+     "name": "Zscaler Inc.",
+     "usd_b": 43.1
+    },
+    {
+     "ticker": "NTRA",
+     "name": "Natera Inc.",
+     "usd_b": 41.1
+    },
+    {
+     "ticker": "RPRX",
+     "name": "Royalty Pharma plc",
+     "usd_b": 40.5
+    },
+    {
+     "ticker": "RVMD",
+     "name": "Revolution Medicines Inc.",
+     "usd_b": 39.1
+    }
+   ]
+  },
+  "other": {
+   "usd_m": 5134244.5,
+   "companies": 1417,
+   "top": [
+    {
+     "ticker": "CCZ",
+     "name": "Comcast Holdings ZONES",
+     "usd_b": 218.8
+    },
+    {
+     "ticker": "SCCO",
+     "name": "Southern Copper Corporation",
+     "usd_b": 121.8
+    },
+    {
+     "ticker": "NET",
+     "name": "Cloudflare Inc.",
+     "usd_b": 118.5
+    },
+    {
+     "ticker": "SNOW",
+     "name": "Snowflake Inc.",
+     "usd_b": 99.5
+    },
+    {
+     "ticker": "EPD",
+     "name": "Enterprise Products Partners L.P.",
+     "usd_b": 79.7
+    },
+    {
+     "ticker": "LNG",
+     "name": "Cheniere Energy Inc.",
+     "usd_b": 65.5
+    },
+    {
+     "ticker": "RBLX",
+     "name": "Roblox Corporation",
+     "usd_b": 49.9
+    },
+    {
+     "ticker": "HEI",
+     "name": "Heico Corporation",
+     "usd_b": 49.4
+    }
+   ]
+  },
+  "overlap": {
+   "usd_m": 35201332.4,
+   "companies": 156,
+   "top": [
+    {
+     "ticker": "AAPL",
+     "name": "Apple Inc.",
+     "usd_b": 4961.1
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet Inc.",
+     "usd_b": 3342.7
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft Corporation",
+     "usd_b": 3277.0
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA Corporation",
+     "usd_b": 3012.2
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon.com Inc.",
+     "usd_b": 2702.2
+    },
+    {
+     "ticker": "META",
+     "name": "Meta Platforms Inc.",
+     "usd_b": 1659.9
+    },
+    {
+     "ticker": "AVGO",
+     "name": "Broadcom Inc.",
+     "usd_b": 1538.3
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla Inc.",
+     "usd_b": 1374.8
+    }
+   ]
+  },
+  "sp_only": {
+   "usd_m": 29263002.2,
+   "companies": 344,
+   "top": [
+    {
+     "ticker": "LLY",
+     "name": "Eli Lilly and Company",
+     "usd_b": 1288.6
+    },
+    {
+     "ticker": "BRK.B",
+     "name": "Berkshire Hathaway Inc.",
+     "usd_b": 1243.5
+    },
+    {
+     "ticker": "JPM",
+     "name": "JP Morgan Chase & Co.",
+     "usd_b": 805.1
+    },
+    {
+     "ticker": "V",
+     "name": "Visa Inc.",
+     "usd_b": 775.7
+    },
+    {
+     "ticker": "XOM",
+     "name": "ExxonMobil Holdings Corporation",
+     "usd_b": 656.8
+    },
+    {
+     "ticker": "JNJ",
+     "name": "Johnson & Johnson",
+     "usd_b": 619.0
+    },
+    {
+     "ticker": "MA",
+     "name": "Mastercard Incorporated",
+     "usd_b": 578.0
+    },
+    {
+     "ticker": "ABBV",
+     "name": "AbbVie Inc.",
+     "usd_b": 517.8
+    }
+   ]
+  }
+ },
+ "us_meta": {
+  "as_of": "2026-12-11",
+  "note": "Nasdaq.com screener market caps reflect the previous US close",
+  "sp500_members_matched": 500,
+  "sp500_total_usd_m": 64464334.6,
+  "ndx_overlap_usd_m": 33238308.4,
+  "ndx_members_matched": 92,
+  "nasdaq_listed_us_usd_m": 42549676.4,
+  "nyse_other_us_usd_m": 34397246.7,
+  "total_us_usd_m": 76946923.1,
+  "missing_from_screener_filled_by_yfinance": [
+   "CBOE"
+  ]
+ },
+ "gdp": {
+  "us_gdp_saar_usd_b": 33056.203,
+  "us_gdp_quarter": "2026-07-01",
+  "fred_series": "GDP",
+  "imf": {
+   "USA": {
+    "2024": 29381.025,
+    "2025": 30861.3,
+    "2026": 32642.373
+   },
+   "CHN": {
+    "2024": 18928.994,
+    "2025": 19626.191,
+    "2026": 21546.403
+   },
+   "JPN": {
+    "2024": 4207.63,
+    "2025": 4453.094,
+    "2026": 4341.986
+   },
+   "IND": {
+    "2024": 3759.774,
+    "2025": 3908.964,
+    "2026": 4060.207
+   },
+   "GBR": {
+    "2024": 3713.618,
+    "2025": 4012.224,
+    "2026": 4268.446
+   },
+   "DEU": {
+    "2024": 4746.909,
+    "2025": 5115.594,
+    "2026": 5471.299
+   },
+   "WEOWORLD": {
+    "2024": 111906.375,
+    "2025": 118485.328,
+    "2026": 128003.776
+   }
+  }
+ },
+ "mmf_retail_fred": {
+  "series": "WRMFNS",
+  "points": [
+   [
+    "2024-01-01",
+    2252.0
+   ],
+   [
+    "2024-01-08",
+    2290.1
+   ],
+   [
+    "2024-01-15",
+    2294.7
+   ],
+   [
+    "2024-01-22",
+    2296.2
+   ],
+   [
+    "2024-01-29",
+    2302.8
+   ],
+   [
+    "2024-02-05",
+    2311.5
+   ],
+   [
+    "2024-02-12",
+    2325.2
+   ],
+   [
+    "2024-02-19",
+    2327.2
+   ],
+   [
+    "2024-02-26",
+    2330.9
+   ],
+   [
+    "2024-03-04",
+    2334.1
+   ],
+   [
+    "2024-03-11",
+    2348.6
+   ],
+   [
+    "2024-03-18",
+    2355.5
+   ],
+   [
+    "2024-03-25",
+    2364.7
+   ],
+   [
+    "2024-04-01",
+    2369.2
+   ],
+   [
+    "2024-04-08",
+    2394.5
+   ],
+   [
+    "2024-04-15",
+    2381.1
+   ],
+   [
+    "2024-04-22",
+    2364.5
+   ],
+   [
+    "2024-04-29",
+    2364.8
+   ],
+   [
+    "2024-05-06",
+    2376.7
+   ],
+   [
+    "2024-05-13",
+    2384.5
+   ],
+   [
+    "2024-05-20",
+    2389.5
+   ],
+   [
+    "2024-05-27",
+    2395.5
+   ],
+   [
+    "2024-06-03",
+    2397.2
+   ],
+   [
+    "2024-06-10",
+    2411.3
+   ],
+   [
+    "2024-06-17",
+    2412.1
+   ],
+   [
+    "2024-06-24",
+    2418.9
+   ],
+   [
+    "2024-07-01",
+    2415.2
+   ],
+   [
+    "2024-07-08",
+    2433.0
+   ],
+   [
+    "2024-07-15",
+    2435.9
+   ],
+   [
+    "2024-07-22",
+    2442.6
+   ],
+   [
+    "2024-07-29",
+    2440.9
+   ],
+   [
+    "2024-08-05",
+    2447.9
+   ],
+   [
+    "2024-08-12",
+    2461.2
+   ],
+   [
+    "2024-08-19",
+    2462.8
+   ],
+   [
+    "2024-08-26",
+    2473.8
+   ],
+   [
+    "2024-09-02",
+    2476.7
+   ],
+   [
+    "2024-09-09",
+    2498.8
+   ],
+   [
+    "2024-09-16",
+    2499.7
+   ],
+   [
+    "2024-09-23",
+    2503.9
+   ],
+   [
+    "2024-09-30",
+    2511.6
+   ],
+   [
+    "2024-10-07",
+    2535.2
+   ],
+   [
+    "2024-10-14",
+    2543.4
+   ],
+   [
+    "2024-10-21",
+    2551.2
+   ],
+   [
+    "2024-10-28",
+    2560.9
+   ],
+   [
+    "2024-11-04",
+    2565.4
+   ],
+   [
+    "2024-11-11",
+    2594.0
+   ],
+   [
+    "2024-11-18",
+    2597.0
+   ],
+   [
+    "2024-11-25",
+    2605.7
+   ],
+   [
+    "2024-12-02",
+    2606.5
+   ],
+   [
+    "2024-12-09",
+    2627.8
+   ],
+   [
+    "2024-12-16",
+    2626.6
+   ],
+   [
+    "2024-12-23",
+    2630.7
+   ],
+   [
+    "2024-12-30",
+    2646.9
+   ],
+   [
+    "2025-01-06",
+    2669.1
+   ],
+   [
+    "2025-01-13",
+    2690.9
+   ],
+   [
+    "2025-01-20",
+    2690.9
+   ],
+   [
+    "2025-01-27",
+    2696.8
+   ],
+   [
+    "2025-02-03",
+    2690.1
+   ],
+   [
+    "2025-02-10",
+    2714.6
+   ],
+   [
+    "2025-02-17",
+    2717.3
+   ],
+   [
+    "2025-02-24",
+    2729.2
+   ],
+   [
+    "2025-03-03",
+    2742.3
+   ],
+   [
+    "2025-03-10",
+    2771.6
+   ],
+   [
+    "2025-03-17",
+    2788.2
+   ],
+   [
+    "2025-03-24",
+    2796.3
+   ],
+   [
+    "2025-03-31",
+    2796.2
+   ],
+   [
+    "2025-04-07",
+    2813.2
+   ],
+   [
+    "2025-04-14",
+    2804.5
+   ],
+   [
+    "2025-04-21",
+    2775.5
+   ],
+   [
+    "2025-04-28",
+    2781.3
+   ],
+   [
+    "2025-05-05",
+    2777.5
+   ],
+   [
+    "2025-05-12",
+    2799.7
+   ],
+   [
+    "2025-05-19",
+    2797.0
+   ],
+   [
+    "2025-05-26",
+    2800.5
+   ],
+   [
+    "2025-06-02",
+    2799.4
+   ],
+   [
+    "2025-06-09",
+    2817.4
+   ],
+   [
+    "2025-06-16",
+    2816.3
+   ],
+   [
+    "2025-06-23",
+    2820.7
+   ],
+   [
+    "2025-06-30",
+    2825.7
+   ],
+   [
+    "2025-07-07",
+    2837.8
+   ],
+   [
+    "2025-07-14",
+    2840.0
+   ],
+   [
+    "2025-07-21",
+    2844.2
+   ],
+   [
+    "2025-07-28",
+    2843.8
+   ],
+   [
+    "2025-08-04",
+    2843.9
+   ],
+   [
+    "2025-08-11",
+    2860.1
+   ],
+   [
+    "2025-08-18",
+    2870.8
+   ],
+   [
+    "2025-08-25",
+    2878.9
+   ],
+   [
+    "2025-09-01",
+    2875.6
+   ],
+   [
+    "2025-09-08",
+    2894.3
+   ],
+   [
+    "2025-09-15",
+    2895.7
+   ],
+   [
+    "2025-09-22",
+    2890.7
+   ],
+   [
+    "2025-09-29",
+    2890.1
+   ],
+   [
+    "2025-10-06",
+    2907.2
+   ],
+   [
+    "2025-10-13",
+    2917.0
+   ],
+   [
+    "2025-10-20",
+    2915.0
+   ],
+   [
+    "2025-10-27",
+    2927.3
+   ],
+   [
+    "2025-11-03",
+    2934.6
+   ],
+   [
+    "2025-11-10",
+    2948.3
+   ],
+   [
+    "2025-11-17",
+    2953.3
+   ],
+   [
+    "2025-11-24",
+    2961.3
+   ],
+   [
+    "2025-12-01",
+    2963.7
+   ],
+   [
+    "2025-12-08",
+    2980.8
+   ],
+   [
+    "2025-12-15",
+    2979.3
+   ],
+   [
+    "2025-12-22",
+    2980.3
+   ],
+   [
+    "2025-12-29",
+    2997.5
+   ],
+   [
+    "2026-01-05",
+    3007.1
+   ],
+   [
+    "2026-01-12",
+    3029.2
+   ],
+   [
+    "2026-01-19",
+    3010.7
+   ],
+   [
+    "2026-01-26",
+    3004.7
+   ],
+   [
+    "2026-02-02",
+    2995.5
+   ],
+   [
+    "2026-02-09",
+    3006.9
+   ],
+   [
+    "2026-02-16",
+    3009.3
+   ],
+   [
+    "2026-02-23",
+    3011.9
+   ],
+   [
+    "2026-03-02",
+    3001.6
+   ],
+   [
+    "2026-03-09",
+    3013.1
+   ],
+   [
+    "2026-03-16",
+    3023.7
+   ],
+   [
+    "2026-03-23",
+    3034.0
+   ],
+   [
+    "2026-03-30",
+    3040.2
+   ],
+   [
+    "2026-04-06",
+    3046.9
+   ],
+   [
+    "2026-04-13",
+    3041.4
+   ],
+   [
+    "2026-04-20",
+    3003.8
+   ],
+   [
+    "2026-04-27",
+    3000.8
+   ],
+   [
+    "2026-05-04",
+    2996.3
+   ],
+   [
+    "2026-05-11",
+    3015.0
+   ],
+   [
+    "2026-05-18",
+    3015.5
+   ],
+   [
+    "2026-05-25",
+    3019.2
+   ],
+   [
+    "2026-06-01",
+    3023.5
+   ],
+   [
+    "2026-06-08",
+    3030.8
+   ],
+   [
+    "2026-06-15",
+    3025.9
+   ],
+   [
+    "2026-06-22",
+    3016.0
+   ],
+   [
+    "2026-06-29",
+    3014.2
+   ],
+   [
+    "2026-07-06",
+    3017.8
+   ],
+   [
+    "2026-07-13",
+    3022.8
+   ],
+   [
+    "2026-07-20",
+    3015.5
+   ],
+   [
+    "2026-07-27",
+    3015.2
+   ],
+   [
+    "2026-08-03",
+    3009.1
+   ],
+   [
+    "2026-08-10",
+    3030.2
+   ],
+   [
+    "2026-08-17",
+    3034.8
+   ],
+   [
+    "2026-08-24",
+    3037.4
+   ],
+   [
+    "2026-08-31",
+    3034.0
+   ],
+   [
+    "2026-09-07",
+    3045.0
+   ],
+   [
+    "2026-09-14",
+    3046.0
+   ],
+   [
+    "2026-09-21",
+    3043.6
+   ],
+   [
+    "2026-09-28",
+    3043.3
+   ],
+   [
+    "2026-10-05",
+    3037.0
+   ],
+   [
+    "2026-10-12",
+    3050.9
+   ],
+   [
+    "2026-10-19",
+    3049.9
+   ],
+   [
+    "2026-10-26",
+    3047.4
+   ],
+   [
+    "2026-11-02",
+    3037.6
+   ]
+  ]
+ }
+}

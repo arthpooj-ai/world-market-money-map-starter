@@ -1,0 +1,66 @@
+{
+ "source": "Investment Company Institute, Release: Money Market Fund Assets (weekly)",
+ "url": "https://www.ici.org/research/stats/mmf",
+ "release_date": "2026-12-17",
+ "retrieved": "2026-12-19",
+ "note": "Entered by hand from the ICI release page (ici.org blocks automated downloads). Latest: the 17 Dec 2026 release for the week ended Wed 16 Dec. Billions of USD. Earlier weeks are unchanged in the 17 Dec table (9 Dec total 8,090.79; 2 Dec 8,075.61).",
+ "weeks": [
+  {
+   "week_ended": "2026-11-11",
+   "total": 7980.02,
+   "government": 6589.63,
+   "prime": 1230.49,
+   "tax_exempt": 159.9,
+   "retail": 3114.88,
+   "institutional": 4865.14
+  },
+  {
+   "week_ended": "2026-11-18",
+   "total": 7976.44,
+   "government": 6588.39,
+   "prime": 1226.39,
+   "tax_exempt": 161.66,
+   "retail": 3112.37,
+   "institutional": 4864.07
+  },
+  {
+   "week_ended": "2026-11-24",
+   "total": 7978.88,
+   "government": 6593.34,
+   "prime": 1224.13,
+   "tax_exempt": 161.4,
+   "retail": 3111.57,
+   "institutional": 4867.31
+  },
+  {
+   "week_ended": "2026-12-02",
+   "total": 8075.61,
+   "government": 6686.45,
+   "prime": 1227.75,
+   "tax_exempt": 161.41,
+   "retail": 3114.98,
+   "institutional": 4960.64,
+   "period_note": "Eight-day period ended Wednesday 2 Dec (ICI's wording), change vs 24 Nov"
+  },
+  {
+   "week_ended": "2026-12-09",
+   "total": 8090.79,
+   "government": 6705.49,
+   "prime": 1224.4,
+   "tax_exempt": 160.9,
+   "retail": 3126.82,
+   "institutional": 4963.98,
+   "period_note": "Week ended Wed 9 Dec per ICI release of 10 Dec 2026; +$15.18B vs 2 Dec"
+  },
+  {
+   "week_ended": "2026-12-16",
+   "total": 8067.57,
+   "government": 6676.04,
+   "prime": 1227.19,
+   "tax_exempt": 164.33,
+   "retail": 3130.29,
+   "institutional": 4937.28,
+   "period_note": "Week ended Wed 16 Dec per ICI release of 17 Dec 2026; -$23.22B vs 9 Dec"
+  }
+ ]
+}
