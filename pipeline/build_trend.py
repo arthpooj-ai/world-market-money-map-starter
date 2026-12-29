@@ -89,7 +89,7 @@ SCHEMA = {'type': 'json_schema', 'json_schema': {'name': 'trend_conclusion', 'st
 
 def groq(messages, model):
     key = os.environ.get('GROQ_API_KEY')
-    if not key: raise SystemExit('GROQ_API_KEY not set')
+    if not key: raise RuntimeError('GROQ_API_KEY not set')
     body = json.dumps({'model': model, 'messages': messages, 'temperature': 0.2, 'max_completion_tokens': 12000, 'reasoning_effort': 'medium', 'response_format': SCHEMA}).encode()
     req = urllib.request.Request(URL, data=body, headers={'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json', 'User-Agent': 'world-market-money-map/1.0'})
     with urllib.request.urlopen(req, timeout=120) as r:
@@ -103,7 +103,26 @@ def main():
         os.makedirs(os.path.dirname(os.path.abspath(prompt_dump)), exist_ok=True)
         open(prompt_dump, 'w').write(data_text)
     msgs = [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': data_text}]
-    model = MODEL; calls = 0; out = None; bad = []
+    model = MODEL; calls = 0; out = None; bad = []; used_model = None
+    if not os.environ.get('GROQ_API_KEY'):
+        now = datetime.datetime.now(datetime.timezone.utc)
+        ist = now + datetime.timedelta(hours=5, minutes=30)
+        partial_funds = sorted(t for t, f in TF['funds'].items() if f.get('daily') and f['daily'][-1][0] < T['end'])
+        trend = {
+            'builtAtUtc': now.isoformat(timespec='seconds'),
+            'latestFlowDate': T['end'], 'starts': T['starts'], 'order': TREND_ORDER,
+            'cross': [{'id': r['id'], 'label': r['label'], 'cells': {p: {'flow': r['wins'][p]['flow'], 'status': r['wins'][p]['status']} for p in TREND_ORDER}} for r in T['cross']],
+            'groups': {g: {'name': GROUP_NAMES[g],
+                           'rows': [{'id': r['id'], 'label': r['label'], 'cells': {p: {'flow': r['wins'][p]['flow'], 'status': r['wins'][p]['status']} for p in TREND_ORDER}} for r in rows],
+                           'tops': horizon_tops(rows)} for g, rows in T['groups'].items()},
+            'crossTops': horizon_tops(T['cross']),
+            'llm': {'status': 'pending', 'reason': 'summary not generated — add GROQ_API_KEY', 'provider': 'Groq', 'model': None, 'generatedAtIST': None, 'output': None},
+            'fundsBehindEnd': partial_funds,
+            'sources': TF.get('sources'),
+        }
+        json.dump(trend, open(os.path.join(ROOT, 'data', 'trend.json'), 'w'), indent=1)
+        print('GROQ_API_KEY not set; wrote tables and pending LLM state')
+        return
     for attempt in range(4):
         try:
             resp = groq(msgs, model)

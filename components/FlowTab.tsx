@@ -23,7 +23,8 @@ export default function FlowTab({ data }: { data: AllData }) {
   const flowAsOf = Object.values(F).map((f) => f.asOf).filter(Boolean).sort().pop() as string | undefined;
   const reg = useRegime(data);
 
-  const [wid, setWid] = useState<string>(wins[0]?.id ?? 'week');
+  const publishedWin = [...wins].reverse().find((win) => FLOW_ETFS.some((e) => fundFlow(F[e.t], win.days).flow != null));
+  const [wid, setWid] = useState<string>(publishedWin?.id ?? wins[0]?.id ?? 'week');
   const [mapMode, setMapMode] = useState<'measured' | 'A' | 'B' | 'C'>('measured');
   useEffect(() => {
     const q = new URLSearchParams(window.location.search).get('window');

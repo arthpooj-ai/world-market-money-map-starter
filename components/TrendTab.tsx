@@ -67,8 +67,13 @@ function Timeline({ tops, title }: { tops: Tops; title: string }) {
 }
 
 function Summary({ k, title }: { k: string; title: string }) {
+  if (!T.llm?.output) return (
+    <div className="pending-banner" style={{ marginTop: 12 }}><b>summary not generated — add GROQ_API_KEY</b></div>
+  );
   const o = T.llm.output[k];
-  if (!o) return null;
+  if (!o) return (
+    <div className="pending-banner" style={{ marginTop: 12 }}><b>summary not generated — add GROQ_API_KEY</b></div>
+  );
   return (
     <div className="trend-sum">
       <div className="card" style={{ background: '#f8fafc' }}>

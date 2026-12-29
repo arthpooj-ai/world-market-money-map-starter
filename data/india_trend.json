@@ -1,0 +1,340 @@
+{
+ "builtAtUtc": "2026-12-29T09:06:10+00:00",
+ "builtAtIST": "29 Dec 2026, 14:36 IST",
+ "tables": {
+  "amfiLatest": "2026-11",
+  "rows": [
+   {
+    "id": "large",
+    "label": "large",
+    "cells": {
+     "1M": {
+      "flow": -3520.84094089,
+      "status": "ok",
+      "note": "2026-11 to 2026-11"
+     },
+     "3M": {
+      "flow": -1628.9822628400013,
+      "status": "ok",
+      "note": "2026-09 to 2026-11"
+     },
+     "6M": {
+      "flow": -2030.5492504800015,
+      "status": "ok",
+      "note": "2026-06 to 2026-11"
+     },
+     "1Y": {
+      "flow": 10768.904279869988,
+      "status": "ok",
+      "note": "2025-12 to 2026-11"
+     },
+     "3Y": {
+      "flow": null,
+      "status": "na",
+      "note": "only 17 published AMFI months"
+     },
+     "1W": {
+      "flow": null,
+      "status": "na",
+      "note": "AMFI category flows are monthly; 1W is n/a"
+     }
+    }
+   },
+   {
+    "id": "mid",
+    "label": "mid",
+    "cells": {
+     "1M": {
+      "flow": 3800.97325081,
+      "status": "ok",
+      "note": "2026-11 to 2026-11"
+     },
+     "3M": {
+      "flow": 16528.44073664,
+      "status": "ok",
+      "note": "2026-09 to 2026-11"
+     },
+     "6M": {
+      "flow": 35800.31684465,
+      "status": "ok",
+      "note": "2026-06 to 2026-11"
+     },
+     "1Y": {
+      "flow": 64164.58844042,
+      "status": "ok",
+      "note": "2025-12 to 2026-11"
+     },
+     "3Y": {
+      "flow": null,
+      "status": "na",
+      "note": "only 17 published AMFI months"
+     },
+     "1W": {
+      "flow": null,
+      "status": "na",
+      "note": "AMFI category flows are monthly; 1W is n/a"
+     }
+    }
+   },
+   {
+    "id": "small",
+    "label": "small",
+    "cells": {
+     "1M": {
+      "flow": 5258.28730483,
+      "status": "ok",
+      "note": "2026-11 to 2026-11"
+     },
+     "3M": {
+      "flow": 20704.35388352001,
+      "status": "ok",
+      "note": "2026-09 to 2026-11"
+     },
+     "6M": {
+      "flow": 42047.14324790001,
+      "status": "ok",
+      "note": "2026-06 to 2026-11"
+     },
+     "1Y": {
+      "flow": 70789.17249699,
+      "status": "ok",
+      "note": "2025-12 to 2026-11"
+     },
+     "3Y": {
+      "flow": null,
+      "status": "na",
+      "note": "only 17 published AMFI months"
+     },
+     "1W": {
+      "flow": null,
+      "status": "na",
+      "note": "AMFI category flows are monthly; 1W is n/a"
+     }
+    }
+   },
+   {
+    "id": "gilt",
+    "label": "gilt",
+    "cells": {
+     "1M": {
+      "flow": -64.70155920000002,
+      "status": "ok",
+      "note": "2026-11 to 2026-11"
+     },
+     "3M": {
+      "flow": -364.14054039999985,
+      "status": "ok",
+      "note": "2026-09 to 2026-11"
+     },
+     "6M": {
+      "flow": -3491.49517562,
+      "status": "ok",
+      "note": "2026-06 to 2026-11"
+     },
+     "1Y": {
+      "flow": -11535.5774218,
+      "status": "ok",
+      "note": "2025-12 to 2026-11"
+     },
+     "3Y": {
+      "flow": null,
+      "status": "na",
+      "note": "only 17 published AMFI months"
+     },
+     "1W": {
+      "flow": null,
+      "status": "na",
+      "note": "AMFI category flows are monthly; 1W is n/a"
+     }
+    }
+   },
+   {
+    "id": "corp",
+    "label": "corp",
+    "cells": {
+     "1M": {
+      "flow": -1900.89434399,
+      "status": "ok",
+      "note": "2026-11 to 2026-11"
+     },
+     "3M": {
+      "flow": -9696.05851660001,
+      "status": "ok",
+      "note": "2026-09 to 2026-11"
+     },
+     "6M": {
+      "flow": -21228.25453294001,
+      "status": "ok",
+      "note": "2026-06 to 2026-11"
+     },
+     "1Y": {
+      "flow": -58528.70592876,
+      "status": "ok",
+      "note": "2025-12 to 2026-11"
+     },
+     "3Y": {
+      "flow": null,
+      "status": "na",
+      "note": "only 17 published AMFI months"
+     },
+     "1W": {
+      "flow": null,
+      "status": "na",
+      "note": "AMFI category flows are monthly; 1W is n/a"
+     }
+    }
+   },
+   {
+    "id": "liquid",
+    "label": "liquid",
+    "cells": {
+     "1M": {
+      "flow": -6653.908161030602,
+      "status": "ok",
+      "note": "2026-11 to 2026-11"
+     },
+     "3M": {
+      "flow": 15748.487186300117,
+      "status": "ok",
+      "note": "2026-09 to 2026-11"
+     },
+     "6M": {
+      "flow": 111634.05679059842,
+      "status": "ok",
+      "note": "2026-06 to 2026-11"
+     },
+     "1Y": {
+      "flow": 162717.01499099858,
+      "status": "ok",
+      "note": "2025-12 to 2026-11"
+     },
+     "3Y": {
+      "flow": null,
+      "status": "na",
+      "note": "only 17 published AMFI months"
+     },
+     "1W": {
+      "flow": null,
+      "status": "na",
+      "note": "AMFI category flows are monthly; 1W is n/a"
+     }
+    }
+   },
+   {
+    "id": "gold",
+    "label": "gold",
+    "cells": {
+     "1M": {
+      "flow": 9076.7702449,
+      "status": "ok",
+      "note": "2026-11 to 2026-11"
+     },
+     "3M": {
+      "flow": 17001.40683154,
+      "status": "ok",
+      "note": "2026-09 to 2026-11"
+     },
+     "6M": {
+      "flow": 24600.08329441,
+      "status": "ok",
+      "note": "2026-06 to 2026-11"
+     },
+     "1Y": {
+      "flow": 70122.69286223999,
+      "status": "ok",
+      "note": "2025-12 to 2026-11"
+     },
+     "3Y": {
+      "flow": null,
+      "status": "na",
+      "note": "only 17 published AMFI months"
+     },
+     "1W": {
+      "flow": null,
+      "status": "na",
+      "note": "AMFI category flows are monthly; 1W is n/a"
+     }
+    }
+   },
+   {
+    "id": "silver",
+    "label": "silver",
+    "cells": {
+     "1M": {
+      "flow": 9278.28168291,
+      "status": "ok",
+      "note": "2026-11 to 2026-11"
+     },
+     "3M": {
+      "flow": 14344.817315659999,
+      "status": "ok",
+      "note": "2026-09 to 2026-11"
+     },
+     "6M": {
+      "flow": null,
+      "status": "na",
+      "note": "category missing in a month"
+     },
+     "1Y": {
+      "flow": null,
+      "status": "na",
+      "note": "category missing in a month"
+     },
+     "3Y": {
+      "flow": null,
+      "status": "na",
+      "note": "only 17 published AMFI months"
+     },
+     "1W": {
+      "flow": null,
+      "status": "na",
+      "note": "AMFI category flows are monthly; 1W is n/a"
+     }
+    }
+   },
+   {
+    "id": "fii",
+    "label": "FII equity (NSDL)",
+    "cells": {
+     "1W": {
+      "flow": null,
+      "status": "na",
+      "note": "NSDL history shorter than this window"
+     },
+     "1M": {
+      "flow": null,
+      "status": "na",
+      "note": "NSDL history shorter than this window"
+     },
+     "3M": {
+      "flow": null,
+      "status": "na",
+      "note": "NSDL history shorter than this window"
+     },
+     "6M": {
+      "flow": null,
+      "status": "na",
+      "note": "NSDL history shorter than this window"
+     },
+     "1Y": {
+      "flow": null,
+      "status": "na",
+      "note": "NSDL history shorter than this window"
+     },
+     "3Y": {
+      "flow": null,
+      "status": "na",
+      "note": "NSDL history shorter than this window"
+     }
+    }
+   }
+  ]
+ },
+ "llm": {
+  "status": "pending",
+  "reason": "summary not generated \u2014 add GROQ_API_KEY",
+  "provider": "Groq",
+  "model": null,
+  "output": null
+ }
+}
