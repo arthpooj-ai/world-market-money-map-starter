@@ -11,7 +11,9 @@ h3 { font-size: 15px; margin: 0 0 10px; display: flex; align-items: center; gap:
 .title { font-weight: 700; font-size: 16px; } .sub { font-size: 12px; color: var(--mute); }
 .tabs { display: flex; gap: 4px; background: #eceef2; padding: 4px; border-radius: 12px; flex-wrap: wrap; }
 .tabs button, .seg button { border: 0; background: transparent; padding: 8px 14px; border-radius: 9px; font: inherit; font-weight: 550; color: var(--ink2); cursor: pointer; }
-.tabs button.on, .seg button.on { background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(15,23,42,.08), 0 0 0 1px rgba(15,23,42,.04); }
+.tabs button.on, .seg button.on, .seg a.on { background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(15,23,42,.08), 0 0 0 1px rgba(15,23,42,.04); }
+.seg a { display: inline-block; padding: 8px 14px; border-radius: 9px; font-weight: 550; color: var(--ink2); text-decoration: none; }
+.edition { margin-left: auto; }
 .seg { display: inline-flex; gap: 2px; background: #eceef2; padding: 3px; border-radius: 10px; align-items: center; flex-wrap: wrap; }
 .seg.small button { padding: 6px 10px; font-size: 12.5px; }
 .tab-body { padding-top: 22px; display: flex; flex-direction: column; gap: 18px; }

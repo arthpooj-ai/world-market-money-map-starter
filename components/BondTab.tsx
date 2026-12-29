@@ -63,7 +63,8 @@ export default function BondTab({ data }: { data: AllData }) {
 
   /* ---------- 3. flows ---------- */
   const { wins } = useMemo(() => buildWindows(data), [data]);
-  const [wid, setWid] = useState<string>(wins[0]?.id ?? 'week');
+  const publishedWin = [...wins].reverse().find((win) => BOND_BUCKETS.some((b) => b.etfs.some((e) => fundFlow(F[e.t], win.days).flow != null)));
+  const [wid, setWid] = useState<string>(publishedWin?.id ?? wins[0]?.id ?? 'week');
   useEffect(() => { const q = new URLSearchParams(window.location.search).get('window'); if (q && wins.some((x) => x.id === q)) setWid(q); }, [wins]);
   const w = wins.find((x) => x.id === wid) ?? wins[0];
   const buckets = useMemo(() => BOND_BUCKETS.map((b) => {
